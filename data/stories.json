@@ -1,5 +1,21 @@
 [
   {
+    "id": "S123",
+    "url": "https://www.quiverquant.com/news/Representative+George+Whitesides+introduces+H.R.+11127%3A+Cyber+Resilience+for+Critical+Infrastructure+Act",
+    "published": "2026-11-28T15:43:00Z",
+    "category": "Policy",
+    "source": "Quiver Quantitative",
+    "sector": "Cross-sector",
+    "title": "Representative George Whitesides introduces H.R. 11127: Cyber Resilience for Critical Infrastructure Act",
+    "summary": "US Representative George Whitesides introduced H.R. 11127, the Cyber Resilience for Critical Infrastructure Act, proposing new cybersecurity requirements for critical infrastructure operators.",
+    "score": 7,
+    "source_type": "media",
+    "is_primary": true,
+    "vendor_key": null,
+    "origin": "query:ci-policy",
+    "added_at": "2026-11-28T20:57:49Z"
+  },
+  {
     "id": "S122",
     "url": "https://www.socialnetlink.org/2026/11/27/senegal-law-2026-20-critical-information-infrastructure-digital-security/",
     "published": "2026-11-27T13:48:06Z",
