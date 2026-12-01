@@ -6,7 +6,47 @@
     <description>The OT security news aggregator</description>
     <language>en-us</language>
     <atom:link href="https://otnewswire.com/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 30 Nov 2026 22:00:04 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 19:15:38 +0000</lastBuildDate>
+    <item>
+      <title>CISA warns of 'numerous' AI attacks on US government, critical infrastructure systems</title>
+      <link>https://www.theregister.com/security/2026/12/01/cisa-warns-of-numerous-ai-attacks-on-us-government-critical-infrastructure-systems/5313752</link>
+      <guid isPermaLink="true">https://www.theregister.com/security/2026/12/01/cisa-warns-of-numerous-ai-attacks-on-us-government-critical-infrastructure-systems/5313752</guid>
+      <pubDate>Tue, 01 Dec 2026 19:15:38 +0000</pubDate>
+      <category>Advisory</category>
+      <description>CISA reports numerous AI-enabled attacks against US government and critical infrastructure systems, raising the urgency of AI-related defenses for OT operators. (Source: The Register)</description>
+    </item>
+    <item>
+      <title>13 Ways to Break Secure OT Remote Access</title>
+      <link>https://waterfall-security.com/ot-insights-center/ot-cybersecurity-insights-center/13-ways-to-break-secure-ot-remote-access/</link>
+      <guid isPermaLink="true">https://waterfall-security.com/ot-insights-center/ot-cybersecurity-insights-center/13-ways-to-break-secure-ot-remote-access/</guid>
+      <pubDate>Tue, 01 Dec 2026 15:39:24 +0000</pubDate>
+      <category>Research</category>
+      <description>Waterfall Security walks through 13 attacks against the four secure OT remote access architectures in common use, comparing how each holds up. (Source: Waterfall Security)</description>
+    </item>
+    <item>
+      <title>ARTEX, Cairn and friends: How to defend against agentic offensive frameworks</title>
+      <link>https://www.helpnetsecurity.com/2026/12/01/defend-against-agentic-offensive-frameworks/</link>
+      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/01/defend-against-agentic-offensive-frameworks/</guid>
+      <pubDate>Tue, 01 Dec 2026 13:51:20 +0000</pubDate>
+      <category>Advisory</category>
+      <description>CISA and partner agencies warn that attackers are using agentic offensive frameworks such as ARTEX, Cairn and PentAGI against government and critical infrastructure, and publish defensive guidance. (Source: Help Net Security)</description>
+    </item>
+    <item>
+      <title>Peninsula Energy cyber incident disrupts Wyoming uranium operations as Osaki Electric prepares staged production restart</title>
+      <link>https://industrialcyber.co/critical-infrastructure/peninsula-energy-cyber-incident-disrupts-wyoming-uranium-operations-as-osaki-electric-prepares-staged-production-restart/</link>
+      <guid isPermaLink="true">https://industrialcyber.co/critical-infrastructure/peninsula-energy-cyber-incident-disrupts-wyoming-uranium-operations-as-osaki-electric-prepares-staged-production-restart/</guid>
+      <pubDate>Tue, 01 Dec 2026 08:21:19 +0000</pubDate>
+      <category>Incidents</category>
+      <description>Peninsula Energy reports a cybersecurity incident that disrupted operations at its Lance uranium project in Wyoming, delaying a staged production restart. (Source: Industrial Cyber)</description>
+    </item>
+    <item>
+      <title>Waterfall, Cloudcomputing, MSF Partner on OT Security</title>
+      <link>https://wisevoter.com/world/2026/12/01/waterfall-cloudcomputing-msf-ot-security-partnership</link>
+      <guid isPermaLink="true">https://wisevoter.com/world/2026/12/01/waterfall-cloudcomputing-msf-ot-security-partnership</guid>
+      <pubDate>Tue, 01 Dec 2026 08:19:53 +0000</pubDate>
+      <category>Technology</category>
+      <description>Waterfall Security, Cloudcomputing and MSF announce a European partnership to protect OT networks across critical infrastructure. (Source: Wisevoter)</description>
+    </item>
     <item>
       <title>The Evolution of CyberAv3ngers Water and Wastewater Systems Targeting</title>
       <link>https://unit42.paloaltonetworks.com/cyberav3ngers-ics-attacks/</link>
