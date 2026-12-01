@@ -6,7 +6,31 @@
     <description>The OT security news aggregator</description>
     <language>en-us</language>
     <atom:link href="https://otnewswire.com/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sat, 28 Nov 2026 15:43:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 22:00:04 +0000</lastBuildDate>
+    <item>
+      <title>The Evolution of CyberAv3ngers Water and Wastewater Systems Targeting</title>
+      <link>https://unit42.paloaltonetworks.com/cyberav3ngers-ics-attacks/</link>
+      <guid isPermaLink="true">https://unit42.paloaltonetworks.com/cyberav3ngers-ics-attacks/</guid>
+      <pubDate>Mon, 30 Nov 2026 22:00:04 +0000</pubDate>
+      <category>Research</category>
+      <description>Unit 42 analyzes the evolution of a CyberAv3ngers campaign targeting internet-exposed industrial control systems in water and wastewater systems. (Source: Unit 42)</description>
+    </item>
+    <item>
+      <title>Booba ransomware spreads from water plant to local government network</title>
+      <link>https://www.scworld.com/brief/booba-ransomware-spreads-from-water-plant-to-local-government-network</link>
+      <guid isPermaLink="true">https://www.scworld.com/brief/booba-ransomware-spreads-from-water-plant-to-local-government-network</guid>
+      <pubDate>Mon, 30 Nov 2026 15:14:07 +0000</pubDate>
+      <category>Incidents</category>
+      <description>Booba ransomware reportedly moved from a water treatment plant into a local government network, showing how OT-adjacent intrusions can spread into municipal IT. (Source: SC Media)</description>
+    </item>
+    <item>
+      <title>Japan’s economic security law draws on ISA/IEC 62443 to strengthen cybersecurity oversight of critical infrastructure</title>
+      <link>https://industrialcyber.co/threats-attacks/japans-economic-security-law-draws-on-isa-iec-62443-to-strengthen-cybersecurity-oversight-of-critical-infrastructure/</link>
+      <guid isPermaLink="true">https://industrialcyber.co/threats-attacks/japans-economic-security-law-draws-on-isa-iec-62443-to-strengthen-cybersecurity-oversight-of-critical-infrastructure/</guid>
+      <pubDate>Mon, 30 Nov 2026 13:21:18 +0000</pubDate>
+      <category>Policy</category>
+      <description>Japan's Economic Security Promotion Act draws on ISA/IEC 62443 to set cybersecurity oversight expectations for critical infrastructure operators. (Source: Industrial Cyber)</description>
+    </item>
     <item>
       <title>Representative George Whitesides introduces H.R. 11127: Cyber Resilience for Critical Infrastructure Act</title>
       <link>https://www.quiverquant.com/news/Representative+George+Whitesides+introduces+H.R.+11127%3A+Cyber+Resilience+for+Critical+Infrastructure+Act</link>
