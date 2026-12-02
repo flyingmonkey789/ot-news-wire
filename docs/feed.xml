@@ -6,14 +6,46 @@
     <description>The OT security news aggregator</description>
     <language>en-us</language>
     <atom:link href="https://otnewswire.com/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 01 Dec 2026 19:15:38 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 15:45:00 +0000</lastBuildDate>
     <item>
-      <title>CISA warns of 'numerous' AI attacks on US government, critical infrastructure systems</title>
-      <link>https://www.theregister.com/security/2026/12/01/cisa-warns-of-numerous-ai-attacks-on-us-government-critical-infrastructure-systems/5313752</link>
-      <guid isPermaLink="true">https://www.theregister.com/security/2026/12/01/cisa-warns-of-numerous-ai-attacks-on-us-government-critical-infrastructure-systems/5313752</guid>
+      <title>Russian hackers target Kyiv electric utility website amid widespread power outages</title>
+      <link>https://therecord.media/russia-kyiv-cyberattack-electricity</link>
+      <guid isPermaLink="true">https://therecord.media/russia-kyiv-cyberattack-electricity</guid>
+      <pubDate>Wed, 02 Dec 2026 15:45:00 +0000</pubDate>
+      <category>Incidents</category>
+      <description>Russian hackers targeted the website of Kyiv's electricity distributor during prolonged outages, disrupting a customer-facing service used to navigate blackouts. (Source: The Record)</description>
+    </item>
+    <item>
+      <title>Neural Override: The Evolution of a Python RAT That Uses AI to Plan Its Own Attacks and Target SCADA Systems</title>
+      <link>https://unit42.paloaltonetworks.com/neural-override-ai-telegram-rat/</link>
+      <guid isPermaLink="true">https://unit42.paloaltonetworks.com/neural-override-ai-telegram-rat/</guid>
+      <pubDate>Wed, 02 Dec 2026 15:00:42 +0000</pubDate>
+      <category>Research</category>
+      <description>Unit 42 analyzes Neural Override, an AI-assisted Python RAT that runs ransomware, DDoS and credential theft and includes SCADA-targeting commands, raising the threat to industrial environments. (Source: Unit 42)</description>
+    </item>
+    <item>
+      <title>The United States is investigating cyber attacks on LNG tankers</title>
+      <link>https://en.ilsole24ore.com/art/the-us-is-investigating-cyber-attacks-on-lng-carriers-AJxvquTC</link>
+      <guid isPermaLink="true">https://en.ilsole24ore.com/art/the-us-is-investigating-cyber-attacks-on-lng-carriers-AJxvquTC</guid>
+      <pubDate>Wed, 02 Dec 2026 05:40:53 +0000</pubDate>
+      <category>Incidents</category>
+      <description>Reports say US authorities are investigating cyber attacks against LNG tankers, a potential operational disruption to energy shipping. (Source: Il Sole 24 ORE)</description>
+    </item>
+    <item>
+      <title>Army, Seven Federal Agencies Release Defense Critical Infrastructure Guide at JBLM Summit</title>
+      <link>https://www.army.mil/article-amp/297177/army_seven_federal_agencies_release_defense_critical_infrastructure_guide_at_jblm_summit</link>
+      <guid isPermaLink="true">https://www.army.mil/article-amp/297177/army_seven_federal_agencies_release_defense_critical_infrastructure_guide_at_jblm_summit</guid>
+      <pubDate>Wed, 02 Dec 2026 03:57:36 +0000</pubDate>
+      <category>Policy</category>
+      <description>The US Army and seven federal agencies released a defense critical infrastructure guide, offering protection guidance for critical infrastructure operators. (Source: Army.mil)</description>
+    </item>
+    <item>
+      <title>CISA warns agentic offensive frameworks accelerate cyber intrusions, urging stronger defenses across critical infrastructure</title>
+      <link>https://industrialcyber.co/cisa/cisa-warns-agentic-offensive-frameworks-accelerate-cyber-intrusions-urging-stronger-defenses-across-critical-infrastructure/</link>
+      <guid isPermaLink="true">https://industrialcyber.co/cisa/cisa-warns-agentic-offensive-frameworks-accelerate-cyber-intrusions-urging-stronger-defenses-across-critical-infrastructure/</guid>
       <pubDate>Tue, 01 Dec 2026 19:15:38 +0000</pubDate>
       <category>Advisory</category>
-      <description>CISA reports numerous AI-enabled attacks against US government and critical infrastructure systems, raising the urgency of AI-related defenses for OT operators. (Source: The Register)</description>
+      <description>CISA reports numerous AI-enabled attacks against US government and critical infrastructure systems, raising the urgency of AI-related defenses for OT operators. (Source: Industrial Cyber)</description>
     </item>
     <item>
       <title>13 Ways to Break Secure OT Remote Access</title>
