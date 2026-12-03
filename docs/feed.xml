@@ -6,7 +6,55 @@
     <description>The OT security news aggregator</description>
     <language>en-us</language>
     <atom:link href="https://otnewswire.com/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 02 Dec 2026 15:45:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 17:43:10 +0000</lastBuildDate>
+    <item>
+      <title>Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password</title>
+      <link>https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html</link>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html</guid>
+      <pubDate>Thu, 03 Dec 2026 17:43:10 +0000</pubDate>
+      <category>Advisory</category>
+      <description>A critical unauthenticated remote code execution flaw in CODESYS Control runtime affects PLCs from many manufacturers, with 13 of 26 affected products having fixes available. (Source: The Hacker News)</description>
+    </item>
+    <item>
+      <title>UK to enact ransomware payments ban for public sector and critical infrastructure</title>
+      <link>https://www.cybersecuritydive.com/news/uk-ransomware-payments-ban-public-sector-critical-infrastructure/876283/</link>
+      <guid isPermaLink="true">https://www.cybersecuritydive.com/news/uk-ransomware-payments-ban-public-sector-critical-infrastructure/876283/</guid>
+      <pubDate>Thu, 03 Dec 2026 15:47:02 +0000</pubDate>
+      <category>Policy</category>
+      <description>The UK will ban ransomware payments by public sector bodies and critical infrastructure operators, with mandatory attack reporting planned for large and medium businesses. (Source: Cybersecurity Dive)</description>
+    </item>
+    <item>
+      <title>Foxconn confirms cyberattack following threat actor breach claim</title>
+      <link>https://www.cybersecuritydive.com/news/foxconn-cyberattack-threat-actor-breach-claim/876277/</link>
+      <guid isPermaLink="true">https://www.cybersecuritydive.com/news/foxconn-cyberattack-threat-actor-breach-claim/876277/</guid>
+      <pubDate>Thu, 03 Dec 2026 15:24:14 +0000</pubDate>
+      <category>Incidents</category>
+      <description>Foxconn confirmed a cyberattack after a threat actor claimed a breach, stating no material impact on operations or finances. (Source: Cybersecurity Dive)</description>
+    </item>
+    <item>
+      <title>RoviSys and Nozomi Networks Partner to Strengthen Industrial Cybersecurity</title>
+      <link>https://www.prnewswire.com/news-releases/rovisys-and-nozomi-networks-partner-to-strengthen-industrial-cybersecurity-302955774.html</link>
+      <guid isPermaLink="true">https://www.prnewswire.com/news-releases/rovisys-and-nozomi-networks-partner-to-strengthen-industrial-cybersecurity-302955774.html</guid>
+      <pubDate>Thu, 03 Dec 2026 12:45:00 +0000</pubDate>
+      <category>Technology</category>
+      <description>RoviSys and Nozomi Networks announced a partnership to strengthen industrial cybersecurity for customers. (Source: PR Newswire)</description>
+    </item>
+    <item>
+      <title>Iran-Linked Hackers Escalate Campaign Targeting U.S. and U.K. Water and Energy Systems</title>
+      <link>https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html</link>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html</guid>
+      <pubDate>Thu, 03 Dec 2026 05:44:47 +0000</pubDate>
+      <category>Incidents</category>
+      <description>Unit 42 links a pro-Iranian cluster, TGR-STA-1128 (also Cyber Av3ngers), to a sustained campaign against internet-exposed ICS in U.S. and U.K. water, wastewater and energy organizations. (Source: The Hacker News)</description>
+    </item>
+    <item>
+      <title>Attackers use AI to target Linux systems at key firms</title>
+      <link>https://www.cybersecuritydive.com/news/cyberattacks-ai-linux-critical-infrastructure-microsoft/876150/</link>
+      <guid isPermaLink="true">https://www.cybersecuritydive.com/news/cyberattacks-ai-linux-critical-infrastructure-microsoft/876150/</guid>
+      <pubDate>Wed, 02 Dec 2026 16:13:32 +0000</pubDate>
+      <category>Research</category>
+      <description>Reports that attackers are using AI to target Linux systems at major firms, with the OS widely deployed in critical infrastructure. (Source: Cybersecurity Dive)</description>
+    </item>
     <item>
       <title>Russian hackers target Kyiv electric utility website amid widespread power outages</title>
       <link>https://therecord.media/russia-kyiv-cyberattack-electricity</link>
