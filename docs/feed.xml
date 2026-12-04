@@ -6,7 +6,15 @@
     <description>The OT security news aggregator</description>
     <language>en-us</language>
     <atom:link href="https://otnewswire.com/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 04 Dec 2026 05:30:57 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 12:03:04 +0000</lastBuildDate>
+    <item>
+      <title>Critical PLC2Shell Vulnerability Lets Hackers Take Control of Industrial PLCs Without Authentication</title>
+      <link>https://gbhackers.com/critical-plc2shell-vulnerability/</link>
+      <guid isPermaLink="true">https://gbhackers.com/critical-plc2shell-vulnerability/</guid>
+      <pubDate>Fri, 04 Dec 2026 12:03:04 +0000</pubDate>
+      <category>Advisory</category>
+      <description>A critical unauthenticated flaw in PLC2Shell affects industrial PLCs, allowing attackers to take control without credentials; defenders should check exposure and patch status. (Source: GBHackers News)</description>
+    </item>
     <item>
       <title>AI has ended the assumption that an obscure OT device is a safe one</title>
       <link>https://www.helpnetsecurity.com/2026/12/04/sans-ot-security-ai-threats-report/</link>
@@ -88,12 +96,12 @@
       <description>Reports say US authorities are investigating cyber attacks against LNG tankers, a potential operational disruption to energy shipping. (Source: Il Sole 24 ORE)</description>
     </item>
     <item>
-      <title>Army, Seven Federal Agencies Release Defense Critical Infrastructure Guide at JBLM Summit</title>
-      <link>https://www.army.mil/article-amp/297177/army_seven_federal_agencies_release_defense_critical_infrastructure_guide_at_jblm_summit</link>
-      <guid isPermaLink="true">https://www.army.mil/article-amp/297177/army_seven_federal_agencies_release_defense_critical_infrastructure_guide_at_jblm_summit</guid>
+      <title>US Army, CISA outline five-step framework to strengthen defense infrastructure resilience against cyber threats</title>
+      <link>https://industrialcyber.co/critical-infrastructure/us-army-cisa-outline-five-step-framework-to-strengthen-defense-infrastructure-resilience-against-cyber-threats/</link>
+      <guid isPermaLink="true">https://industrialcyber.co/critical-infrastructure/us-army-cisa-outline-five-step-framework-to-strengthen-defense-infrastructure-resilience-against-cyber-threats/</guid>
       <pubDate>Wed, 02 Dec 2026 03:57:36 +0000</pubDate>
       <category>Policy</category>
-      <description>The US Army and seven federal agencies released a defense critical infrastructure guide, offering protection guidance for critical infrastructure operators. (Source: Army.mil)</description>
+      <description>The US Army and seven federal agencies released a defense critical infrastructure guide, offering protection guidance for critical infrastructure operators. (Source: Industrial Cyber)</description>
     </item>
     <item>
       <title>CISA warns agentic offensive frameworks accelerate cyber intrusions, urging stronger defenses across critical infrastructure</title>

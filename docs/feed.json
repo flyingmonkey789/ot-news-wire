@@ -1,5 +1,14 @@
 [
   {
+    "url": "https://gbhackers.com/critical-plc2shell-vulnerability/",
+    "published": "2026-12-04T12:03:04Z",
+    "category": "Advisory",
+    "source": "GBHackers News",
+    "sector": "Manufacturing",
+    "title": "Critical PLC2Shell Vulnerability Lets Hackers Take Control of Industrial PLCs Without Authentication",
+    "summary": "A critical unauthenticated flaw in PLC2Shell affects industrial PLCs, allowing attackers to take control without credentials; defenders should check exposure and patch status."
+  },
+  {
     "url": "https://www.helpnetsecurity.com/2026/12/04/sans-ot-security-ai-threats-report/",
     "published": "2026-12-04T05:30:57Z",
     "category": "Research",
@@ -90,12 +99,12 @@
     "summary": "Reports say US authorities are investigating cyber attacks against LNG tankers, a potential operational disruption to energy shipping."
   },
   {
-    "url": "https://www.army.mil/article-amp/297177/army_seven_federal_agencies_release_defense_critical_infrastructure_guide_at_jblm_summit",
+    "url": "https://industrialcyber.co/critical-infrastructure/us-army-cisa-outline-five-step-framework-to-strengthen-defense-infrastructure-resilience-against-cyber-threats/",
     "published": "2026-12-02T03:57:36Z",
     "category": "Policy",
-    "source": "Army.mil",
+    "source": "Industrial Cyber",
     "sector": "Government",
-    "title": "Army, Seven Federal Agencies Release Defense Critical Infrastructure Guide at JBLM Summit",
+    "title": "US Army, CISA outline five-step framework to strengthen defense infrastructure resilience against cyber threats",
     "summary": "The US Army and seven federal agencies released a defense critical infrastructure guide, offering protection guidance for critical infrastructure operators."
   },
   {
