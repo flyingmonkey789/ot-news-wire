@@ -6,7 +6,15 @@
     <description>The OT security news aggregator</description>
     <language>en-us</language>
     <atom:link href="https://otnewswire.com/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 03 Dec 2026 17:43:10 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 05:30:57 +0000</lastBuildDate>
+    <item>
+      <title>AI has ended the assumption that an obscure OT device is a safe one</title>
+      <link>https://www.helpnetsecurity.com/2026/12/04/sans-ot-security-ai-threats-report/</link>
+      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/04/sans-ot-security-ai-threats-report/</guid>
+      <pubDate>Fri, 04 Dec 2026 05:30:57 +0000</pubDate>
+      <category>Research</category>
+      <description>SANS 2026 survey finds internet-reachable OT devices are a growing initial attack vector, with 39% reporting automated scanning and exploitation of exposed OT devices. (Source: Help Net Security)</description>
+    </item>
     <item>
       <title>Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password</title>
       <link>https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html</link>
@@ -16,12 +24,12 @@
       <description>A critical unauthenticated remote code execution flaw in CODESYS Control runtime affects PLCs from many manufacturers, with 13 of 26 affected products having fixes available. (Source: The Hacker News)</description>
     </item>
     <item>
-      <title>UK to enact ransomware payments ban for public sector and critical infrastructure</title>
-      <link>https://www.cybersecuritydive.com/news/uk-ransomware-payments-ban-public-sector-critical-infrastructure/876283/</link>
-      <guid isPermaLink="true">https://www.cybersecuritydive.com/news/uk-ransomware-payments-ban-public-sector-critical-infrastructure/876283/</guid>
+      <title>U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs</title>
+      <link>https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html</link>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html</guid>
       <pubDate>Thu, 03 Dec 2026 15:47:02 +0000</pubDate>
       <category>Policy</category>
-      <description>The UK will ban ransomware payments by public sector bodies and critical infrastructure operators, with mandatory attack reporting planned for large and medium businesses. (Source: Cybersecurity Dive)</description>
+      <description>The UK will ban ransomware payments by public sector bodies and critical infrastructure operators, with mandatory attack reporting planned for large and medium businesses. (Source: The Hacker News)</description>
     </item>
     <item>
       <title>Foxconn confirms cyberattack following threat actor breach claim</title>
@@ -104,12 +112,12 @@
       <description>Waterfall Security walks through 13 attacks against the four secure OT remote access architectures in common use, comparing how each holds up. (Source: Waterfall Security)</description>
     </item>
     <item>
-      <title>ARTEX, Cairn and friends: How to defend against agentic offensive frameworks</title>
-      <link>https://www.helpnetsecurity.com/2026/12/01/defend-against-agentic-offensive-frameworks/</link>
-      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/01/defend-against-agentic-offensive-frameworks/</guid>
+      <title>AI-Enabled Attacks Against Switzerland: What Agentic Tools Like ARTEX Mean for Critical Infrastructure</title>
+      <link>https://www.nozominetworks.com/blog/ai-enabled-attacks-against-switzerland-what-agentic-tools-like-artex-mean-for-critical-infrastructure</link>
+      <guid isPermaLink="true">https://www.nozominetworks.com/blog/ai-enabled-attacks-against-switzerland-what-agentic-tools-like-artex-mean-for-critical-infrastructure</guid>
       <pubDate>Tue, 01 Dec 2026 13:51:20 +0000</pubDate>
       <category>Advisory</category>
-      <description>CISA and partner agencies warn that attackers are using agentic offensive frameworks such as ARTEX, Cairn and PentAGI against government and critical infrastructure, and publish defensive guidance. (Source: Help Net Security)</description>
+      <description>CISA and partner agencies warn that attackers are using agentic offensive frameworks such as ARTEX, Cairn and PentAGI against government and critical infrastructure, and publish defensive guidance. (Source: Nozomi Networks)</description>
     </item>
     <item>
       <title>Peninsula Energy cyber incident disrupts Wyoming uranium operations as Osaki Electric prepares staged production restart</title>

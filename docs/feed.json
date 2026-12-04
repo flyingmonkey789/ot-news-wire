@@ -1,5 +1,14 @@
 [
   {
+    "url": "https://www.helpnetsecurity.com/2026/12/04/sans-ot-security-ai-threats-report/",
+    "published": "2026-12-04T05:30:57Z",
+    "category": "Research",
+    "source": "Help Net Security",
+    "sector": "Cross-sector",
+    "title": "AI has ended the assumption that an obscure OT device is a safe one",
+    "summary": "SANS 2026 survey finds internet-reachable OT devices are a growing initial attack vector, with 39% reporting automated scanning and exploitation of exposed OT devices."
+  },
+  {
     "url": "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html",
     "published": "2026-12-03T17:43:10Z",
     "category": "Advisory",
@@ -9,12 +18,12 @@
     "summary": "A critical unauthenticated remote code execution flaw in CODESYS Control runtime affects PLCs from many manufacturers, with 13 of 26 affected products having fixes available."
   },
   {
-    "url": "https://www.cybersecuritydive.com/news/uk-ransomware-payments-ban-public-sector-critical-infrastructure/876283/",
+    "url": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html",
     "published": "2026-12-03T15:47:02Z",
     "category": "Policy",
-    "source": "Cybersecurity Dive",
+    "source": "The Hacker News",
     "sector": "Cross-sector",
-    "title": "UK to enact ransomware payments ban for public sector and critical infrastructure",
+    "title": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
     "summary": "The UK will ban ransomware payments by public sector bodies and critical infrastructure operators, with mandatory attack reporting planned for large and medium businesses."
   },
   {
@@ -108,12 +117,12 @@
     "summary": "Waterfall Security walks through 13 attacks against the four secure OT remote access architectures in common use, comparing how each holds up."
   },
   {
-    "url": "https://www.helpnetsecurity.com/2026/12/01/defend-against-agentic-offensive-frameworks/",
+    "url": "https://www.nozominetworks.com/blog/ai-enabled-attacks-against-switzerland-what-agentic-tools-like-artex-mean-for-critical-infrastructure",
     "published": "2026-12-01T13:51:20Z",
     "category": "Advisory",
-    "source": "Help Net Security",
+    "source": "Nozomi Networks",
     "sector": "Cross-sector",
-    "title": "ARTEX, Cairn and friends: How to defend against agentic offensive frameworks",
+    "title": "AI-Enabled Attacks Against Switzerland: What Agentic Tools Like ARTEX Mean for Critical Infrastructure",
     "summary": "CISA and partner agencies warn that attackers are using agentic offensive frameworks such as ARTEX, Cairn and PentAGI against government and critical infrastructure, and publish defensive guidance."
   },
   {
