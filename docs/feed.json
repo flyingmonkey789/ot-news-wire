@@ -1,5 +1,14 @@
 [
   {
+    "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+    "published": "2026-12-05T17:28:53Z",
+    "category": "Research",
+    "source": "The Hacker News",
+    "sector": "Cross-sector",
+    "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
+    "summary": "The FBI warns that attackers are using autonomous AI frameworks against government and critical infrastructure organizations since at least October, with human operators directing the automated intrusion steps."
+  },
+  {
     "url": "https://gbhackers.com/critical-plc2shell-vulnerability/",
     "published": "2026-12-04T12:03:04Z",
     "category": "Advisory",
