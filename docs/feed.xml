@@ -6,7 +6,15 @@
     <description>The OT security news aggregator</description>
     <language>en-us</language>
     <atom:link href="https://otnewswire.com/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sat, 05 Dec 2026 17:28:53 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 01:08:53 +0000</lastBuildDate>
+    <item>
+      <title>Iranian hackers integrate AI into cyberattacks targeting critical infrastructure in the West</title>
+      <link>https://www.ynetnews.com/tech-and-digital/article/rk7qg4ml7e</link>
+      <guid isPermaLink="true">https://www.ynetnews.com/tech-and-digital/article/rk7qg4ml7e</guid>
+      <pubDate>Sun, 06 Dec 2026 01:08:53 +0000</pubDate>
+      <category>Incidents</category>
+      <description>Iranian hackers are reported to be integrating AI tools into attacks on Western critical infrastructure, extending the ongoing campaign against water and energy systems. (Source: Ynetnews)</description>
+    </item>
     <item>
       <title>FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure</title>
       <link>https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html</link>
