@@ -6,7 +6,23 @@
     <description>The OT security news aggregator</description>
     <language>en-us</language>
     <atom:link href="https://otnewswire.com/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sun, 06 Dec 2026 01:08:53 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 16:33:04 +0000</lastBuildDate>
+    <item>
+      <title>Major cyberattack in South Africa / State-owned port operator Transnet declared force majeure after five container terminals were paralyzed</title>
+      <link>https://informat.ro/en/international/transnet-declares-force-majeure-after-cyberattack-151236</link>
+      <guid isPermaLink="true">https://informat.ro/en/international/transnet-declares-force-majeure-after-cyberattack-151236</guid>
+      <pubDate>Sun, 06 Dec 2026 16:33:04 +0000</pubDate>
+      <category>Incidents</category>
+      <description>State-owned port operator Transnet declared force majeure after a cyberattack paralyzed five container terminals, disrupting South African freight logistics. (Source: Informat.ro)</description>
+    </item>
+    <item>
+      <title>Pentagon Pushes Cybersecurity for Weapon Systems and Critical Infrastructure</title>
+      <link>https://www.israeldefense.co.il/en/node/73676</link>
+      <guid isPermaLink="true">https://www.israeldefense.co.il/en/node/73676</guid>
+      <pubDate>Sun, 06 Dec 2026 12:00:26 +0000</pubDate>
+      <category>Policy</category>
+      <description>Pentagon initiative pushes stronger cybersecurity requirements for weapon systems and critical infrastructure, signaling tighter federal expectations for defense-linked industrial assets. (Source: Israel Defense)</description>
+    </item>
     <item>
       <title>Iranian hackers integrate AI into cyberattacks targeting critical infrastructure in the West</title>
       <link>https://www.ynetnews.com/tech-and-digital/article/rk7qg4ml7e</link>
@@ -16,12 +32,12 @@
       <description>Iranian hackers are reported to be integrating AI tools into attacks on Western critical infrastructure, extending the ongoing campaign against water and energy systems. (Source: Ynetnews)</description>
     </item>
     <item>
-      <title>FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure</title>
-      <link>https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html</link>
-      <guid isPermaLink="true">https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html</guid>
+      <title>FBI Warns Hackers Use Autonomous AI Frameworks Against Government and Critical Infrastructure</title>
+      <link>https://news.lavx.hu/article/fbi-warns-hackers-use-autonomous-ai-frameworks-against-government-and-critical-infrastructure</link>
+      <guid isPermaLink="true">https://news.lavx.hu/article/fbi-warns-hackers-use-autonomous-ai-frameworks-against-government-and-critical-infrastructure</guid>
       <pubDate>Sat, 05 Dec 2026 17:28:53 +0000</pubDate>
       <category>Research</category>
-      <description>The FBI warns that attackers are using autonomous AI frameworks against government and critical infrastructure organizations since at least October, with human operators directing the automated intrusion steps. (Source: The Hacker News)</description>
+      <description>The FBI warns that attackers are using autonomous AI frameworks against government and critical infrastructure organizations since at least October, with human operators directing the automated intrusion steps. (Source: news.lavx.hu)</description>
     </item>
     <item>
       <title>Critical PLC2Shell Vulnerability Lets Hackers Take Control of Industrial PLCs Without Authentication</title>

@@ -1,5 +1,23 @@
 [
   {
+    "url": "https://informat.ro/en/international/transnet-declares-force-majeure-after-cyberattack-151236",
+    "published": "2026-12-06T16:33:04Z",
+    "category": "Incidents",
+    "source": "Informat.ro",
+    "sector": "Transportation",
+    "title": "Major cyberattack in South Africa / State-owned port operator Transnet declared force majeure after five container terminals were paralyzed",
+    "summary": "State-owned port operator Transnet declared force majeure after a cyberattack paralyzed five container terminals, disrupting South African freight logistics."
+  },
+  {
+    "url": "https://www.israeldefense.co.il/en/node/73676",
+    "published": "2026-12-06T12:00:26Z",
+    "category": "Policy",
+    "source": "Israel Defense",
+    "sector": "Government",
+    "title": "Pentagon Pushes Cybersecurity for Weapon Systems and Critical Infrastructure",
+    "summary": "Pentagon initiative pushes stronger cybersecurity requirements for weapon systems and critical infrastructure, signaling tighter federal expectations for defense-linked industrial assets."
+  },
+  {
     "url": "https://www.ynetnews.com/tech-and-digital/article/rk7qg4ml7e",
     "published": "2026-12-06T01:08:53Z",
     "category": "Incidents",
@@ -9,12 +27,12 @@
     "summary": "Iranian hackers are reported to be integrating AI tools into attacks on Western critical infrastructure, extending the ongoing campaign against water and energy systems."
   },
   {
-    "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+    "url": "https://news.lavx.hu/article/fbi-warns-hackers-use-autonomous-ai-frameworks-against-government-and-critical-infrastructure",
     "published": "2026-12-05T17:28:53Z",
     "category": "Research",
-    "source": "The Hacker News",
+    "source": "news.lavx.hu",
     "sector": "Cross-sector",
-    "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
+    "title": "FBI Warns Hackers Use Autonomous AI Frameworks Against Government and Critical Infrastructure",
     "summary": "The FBI warns that attackers are using autonomous AI frameworks against government and critical infrastructure organizations since at least October, with human operators directing the automated intrusion steps."
   },
   {
