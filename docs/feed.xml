@@ -6,7 +6,15 @@
     <description>The OT security news aggregator</description>
     <language>en-us</language>
     <atom:link href="https://otnewswire.com/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sun, 06 Dec 2026 16:33:04 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 01:47:12 +0000</lastBuildDate>
+    <item>
+      <title>LG Energy Solution: "Global Production Halted Worldwide by Cyberattack" (Updated)</title>
+      <link>https://www.asiae.co.kr/en/article/enterprise-CEO/2026120710471246816</link>
+      <guid isPermaLink="true">https://www.asiae.co.kr/en/article/enterprise-CEO/2026120710471246816</guid>
+      <pubDate>Mon, 07 Dec 2026 01:47:12 +0000</pubDate>
+      <category>Incidents</category>
+      <description>LG Energy Solution reports a cyberattack halted production at all its sites worldwide, with restart timing unclear. (Source: 아시아경제)</description>
+    </item>
     <item>
       <title>Major cyberattack in South Africa / State-owned port operator Transnet declared force majeure after five container terminals were paralyzed</title>
       <link>https://informat.ro/en/international/transnet-declares-force-majeure-after-cyberattack-151236</link>
