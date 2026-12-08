@@ -6,7 +6,31 @@
     <description>The OT security news aggregator</description>
     <language>en-us</language>
     <atom:link href="https://otnewswire.com/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 07 Dec 2026 11:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 23:08:34 +0000</lastBuildDate>
+    <item>
+      <title>DOW’s Ryan McArthur Outlines Hurdles in Securing Operational Technology</title>
+      <link>https://www.executivegov.com/articles/ryan-mcarthur-dow-operational-technology-zero-trust</link>
+      <guid isPermaLink="true">https://www.executivegov.com/articles/ryan-mcarthur-dow-operational-technology-zero-trust</guid>
+      <pubDate>Mon, 07 Dec 2026 23:08:34 +0000</pubDate>
+      <category>Policy</category>
+      <description>A Pentagon official outlines the challenges of securing operational technology across defense and industrial environments. (Source: ExecutiveGov)</description>
+    </item>
+    <item>
+      <title>Rockwell Automation Advances Secure Agentic AI With NVIDIA</title>
+      <link>https://finance.yahoo.com/technology/ai/articles/rockwell-automation-advances-secure-agentic-144800754.html</link>
+      <guid isPermaLink="true">https://finance.yahoo.com/technology/ai/articles/rockwell-automation-advances-secure-agentic-144800754.html</guid>
+      <pubDate>Mon, 07 Dec 2026 14:48:00 +0000</pubDate>
+      <category>Technology</category>
+      <description>Rockwell Automation announces secure agentic AI capabilities built with NVIDIA for industrial automation, a product-direction announcement relevant to OT security teams. (Source: Yahoo Finance)</description>
+    </item>
+    <item>
+      <title>U.S. energy utilities in crosshairs of Iran-linked hackers</title>
+      <link>https://www.utilitydive.com/news/iran-linked-hackers-renew-targeting-of-water-energy-utilities/876574/</link>
+      <guid isPermaLink="true">https://www.utilitydive.com/news/iran-linked-hackers-renew-targeting-of-water-energy-utilities/876574/</guid>
+      <pubDate>Mon, 07 Dec 2026 14:00:00 +0000</pubDate>
+      <category>Incidents</category>
+      <description>Palo Alto Networks reports that CyberAv3ngers, linked to earlier attacks on US water utilities, has launched a new campaign targeting the energy sector. (Source: Utility Dive)</description>
+    </item>
     <item>
       <title>UK to Ban Ransomware Payments for Public Sector and Critical Infrastructure, Mandate Incident Reporting</title>
       <link>https://www.cpomagazine.com/cyber-security/uk-to-ban-ransomware-payments-for-public-sector-and-critical-infrastructure-mandate-incident-reporting/</link>
