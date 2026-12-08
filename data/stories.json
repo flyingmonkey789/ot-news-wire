@@ -1,5 +1,21 @@
 [
   {
+    "id": "S159",
+    "url": "https://www.vitallaw.com/news/house-bill-would-empower-epa-to-enforce-cyber-standards-for-water-wastewater-sectors/cspd015e20e3c6215a44afa44e76eb5d2a8dc4",
+    "published": "2026-12-08T04:35:11Z",
+    "category": "Policy",
+    "source": "VitalLaw.com",
+    "sector": "Water",
+    "title": "House Bill Would Empower EPA to Enforce Cyber Standards for Water, Wastewater Sectors (Dec 7, 2026)",
+    "summary": "A House bill would give EPA authority to enforce cybersecurity standards across the water and wastewater sectors, a proposed shift in federal oversight for utilities.",
+    "score": 7,
+    "source_type": "media",
+    "is_primary": true,
+    "vendor_key": null,
+    "origin": "query:water",
+    "added_at": "2026-12-08T13:19:05Z"
+  },
+  {
     "id": "S157",
     "url": "https://www.executivegov.com/articles/ryan-mcarthur-dow-operational-technology-zero-trust",
     "published": "2026-12-07T23:08:34Z",
@@ -14,6 +30,22 @@
     "vendor_key": null,
     "origin": "query:ot-security-market",
     "added_at": "2026-12-08T02:07:35Z"
+  },
+  {
+    "id": "S160",
+    "url": "https://businessjournaldaily.com/cyberattack-leaves-ultium-lordstown-plant-offline-survey-finds-steady-business-confidence/",
+    "published": "2026-12-07T18:30:00Z",
+    "category": "Incidents",
+    "source": "Business Journal Daily",
+    "sector": "Manufacturing",
+    "title": "Cyberattack Leaves Ultium Lordstown Plant Offline; Survey Finds Steady Business Confidence",
+    "summary": "A cyberattack left the Ultium Lordstown battery plant offline, disrupting production operations.",
+    "score": 6,
+    "source_type": "media",
+    "is_primary": false,
+    "vendor_key": null,
+    "origin": "query:manufacturing",
+    "added_at": "2026-12-08T13:19:05Z"
   },
   {
     "id": "S158",
