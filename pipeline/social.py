@@ -21,6 +21,12 @@ import requests
 from .util import DATA, ROOT, load_json, load_yaml, local_day, log, now_utc, parse_iso, save_json
 
 STATE_PATH = DATA / "social.json"
+
+
+def fail(msg: str):
+    # "::error::" makes GitHub show the reason on the run's summary page.
+    print("::error::" + msg.replace("\n", " "), flush=True)
+    raise SystemExit(msg)
 UA = ("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/130.0 Safari/537.36")
 
@@ -133,7 +139,7 @@ def _rich(text: str) -> list[dict]:
 def notion_create(cfg: dict, story: dict, day: str, draft: dict, notes: str) -> str:
     token = os.environ.get("NOTION_TOKEN")
     if not token:
-        raise SystemExit("NOTION_TOKEN is not set.")
+        fail("NOTION_TOKEN is not set. Add it under Settings > Secrets and variables > Actions.")
     props = {
         "Headline": {"title": _rich(story["title"][:200])},
         "Date": {"date": {"start": day}},
@@ -220,8 +226,8 @@ def main(argv=None) -> None:
             log(f"  ! Notion write failed for {s['id']}: {ex}")
             errors.append(f"notion: {ex}")
             if "401" in str(ex) or "403" in str(ex) or "404" in str(ex):
-                raise SystemExit("Notion rejected the request. Check NOTION_TOKEN and that the "
-                                 "'OT Social Posts' page is shared with the integration.")
+                fail(f"Notion rejected the request ({ex}). Check NOTION_TOKEN and that the "
+                     "'OT Social Posts' page is connected to the integration.")
             continue
         state[s["id"]] = {"page": page, "drafted_at": now.isoformat(timespec="seconds")}
         done += 1
@@ -230,7 +236,7 @@ def main(argv=None) -> None:
     log(f"Drafted {done} posts")
     if errors and not done and not args.dry_run:
         # Nothing got through: fail the run so GitHub reports it instead of passing quietly.
-        raise SystemExit("No posts were drafted. First error:\n" + errors[0])
+        fail("No posts were drafted. First error: " + errors[0])
 
 
 if __name__ == "__main__":
