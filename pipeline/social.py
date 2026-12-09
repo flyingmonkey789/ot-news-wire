@@ -186,7 +186,7 @@ def main(argv=None) -> None:
         return
 
     writer = Writer(cfg, mock=args.mock)
-    done = 0
+    done, errors = 0, []
     for s in todo:
         day = local_day(parse_iso(s["added_at"]), tz)
         article = fetch_article(s["url"])
@@ -194,6 +194,7 @@ def main(argv=None) -> None:
             draft = writer.draft(s, article)
         except Exception as ex:  # noqa: BLE001
             log(f"  ! draft failed for {s['id']}: {type(ex).__name__}: {ex}")
+            errors.append(f"draft: {type(ex).__name__}: {ex}")
             continue
         notes = []
         if not article:
@@ -213,6 +214,7 @@ def main(argv=None) -> None:
             page = notion_create(cfg, s, day, draft, note_text)
         except Exception as ex:  # noqa: BLE001
             log(f"  ! Notion write failed for {s['id']}: {ex}")
+            errors.append(f"notion: {ex}")
             if "401" in str(ex) or "403" in str(ex) or "404" in str(ex):
                 raise SystemExit("Notion rejected the request. Check NOTION_TOKEN and that the "
                                  "'OT Social Posts' page is shared with the integration.")
@@ -222,6 +224,9 @@ def main(argv=None) -> None:
         log(f"  + {s['title'][:80]}")
         save_json(STATE_PATH, state)  # save as we go so a failure never drafts twice
     log(f"Drafted {done} posts")
+    if errors and not done and not args.dry_run:
+        # Nothing got through: fail the run so GitHub reports it instead of passing quietly.
+        raise SystemExit("No posts were drafted. First error:\n" + errors[0])
 
 
 if __name__ == "__main__":
