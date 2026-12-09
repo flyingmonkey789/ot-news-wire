@@ -154,3 +154,10 @@ def test_regroup_to_better_source(repo, monkeypatch):
     assert len(after) == len(feed)  # merged, not added
     s = next(x for x in after if x["url"] == "https://gov.example/steel")
     assert s["source"] == "National CERT"
+
+
+def test_social_quote_check():
+    from pipeline.social import unverified_quotes
+    art = 'He said the platform "gives operators visibility into every PLC" today.'
+    assert unverified_quotes('X said "gives operators visibility into every PLC".', art) == []
+    assert unverified_quotes('X said “this is a quote that was invented”.', art)

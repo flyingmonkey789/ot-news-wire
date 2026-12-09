@@ -146,3 +146,17 @@ tests/           offline tests with fixture feeds
   if the weekly near-miss list shows consistent misjudgments.
 - **The repo is public**, so `data/` (scores and decision logs) is visible. It contains
   only headlines, links and scores.
+
+## Daily LinkedIn drafts
+
+Every weekday at about 5pm ET, the **Social posts** workflow drafts one LinkedIn post per
+story published that day and adds it to the Notion database **OT Social Posts → Post Drafts**
+(Status = Draft). Review there, edit, set Status to Approved or Skipped, then Posted.
+
+- Style: `social-style.md` (voice, structure, examples). Edit it to change how posts sound.
+- Model and Notion target: `social:` in `config.yaml`.
+- Facts and quotes come only from the article; any quote not found word for word is flagged
+  in Notes, and so is any story whose article could not be read. Suggested @-tags are in Notes.
+- Backfill: Actions → Social posts → Run workflow → days = 7.
+- Needs repo secret `NOTION_TOKEN` (a Notion internal integration with access to the
+  OT Social Posts page).

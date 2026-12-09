@@ -1,0 +1,48 @@
+name: Social posts
+
+on:
+  schedule:
+    - cron: "47 21 * * 1-5"   # weekdays ~4:47pm ET (5:47pm in summer)
+  workflow_dispatch:
+    inputs:
+      days:
+        description: "Draft stories from the last N days (1 = today)"
+        default: "1"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-feed          # shares the lock with the feed so commits never collide
+  cancel-in-progress: false
+
+jobs:
+  draft:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Draft posts
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          ANTHROPIC_WORKSPACE_ID: ${{ secrets.ANTHROPIC_WORKSPACE_ID }}
+          NOTION_TOKEN: ${{ secrets.NOTION_TOKEN }}
+        run: python -m pipeline.social --days "${{ github.event.inputs.days || '1' }}"
+      - name: Commit draft log
+        if: always()
+        run: |
+          git config user.name "ot-wire-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/social.json 2>/dev/null || true
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Social drafts $(date -u +'%Y-%m-%d')"
+          for i in 1 2 3; do
+            git pull --rebase origin "${GITHUB_REF_NAME}" && git push && exit 0
+            sleep 5
+          done
+          exit 1

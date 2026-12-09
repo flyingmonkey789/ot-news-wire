@@ -61,3 +61,11 @@ review:
 state:
   seen_retention_days: 30
   decisions_retention_days: 21
+
+social:
+  # Daily LinkedIn drafts written to Notion (pipeline/social.py, style in social-style.md)
+  model: claude-sonnet-5-5
+  style_file: social-style.md
+  max_per_run: 30
+  notion_data_source_id: 431e5953-72dc-8109-839a-000bf0cc6b67   # "Post Drafts" in OT Social Posts
+  notion_version: "2025-09-03"
