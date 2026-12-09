@@ -110,12 +110,16 @@ class Writer:
             max_tokens=1500,
             system=SYSTEM + self.style,
             tools=[TOOL],
-            tool_choice={"type": "tool", "name": TOOL["name"]},
-            messages=[{"role": "user", "content": msg}],
+            # This model rejects a forced tool_choice, so ask for the tool and fall back to text.
+            tool_choice={"type": "auto"},
+            messages=[{"role": "user", "content": msg + "\n\nReturn the draft by calling draft_post."}],
         )
         for block in resp.content:
             if block.type == "tool_use":
                 return block.input
+        text = "\n".join(b.text for b in resp.content if b.type == "text").strip()
+        if len(text) > 200:
+            return {"post": text, "tags": [], "notes": "Returned as plain text; check formatting."}
         raise ValueError("no draft returned")
 
 
