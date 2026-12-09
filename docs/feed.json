@@ -1,5 +1,32 @@
 [
   {
+    "url": "https://wisevoter.com/world/us/2026/12/09/comptia-launches-secot-operational-technology-certification",
+    "published": "2026-12-09T12:29:00Z",
+    "category": "Technology",
+    "source": "Wisevoter",
+    "sector": "Cross-sector",
+    "title": "CompTIA Launches SecOT+, Its First Certification for Securing Operational Technology",
+    "summary": "CompTIA launched SecOT+, its first vendor-neutral certification focused on securing operational technology, aimed at closing the industrial workforce skills gap."
+  },
+  {
+    "url": "https://industrialcyber.co/reports/cytur-identifies-growing-ransomware-risks-exposed-satellite-systems-network-segmentation-gaps-across-maritime/",
+    "published": "2026-12-09T12:09:17Z",
+    "category": "Research",
+    "source": "Industrial Cyber",
+    "sector": "Manufacturing",
+    "title": "CYTUR identifies growing ransomware risks, exposed satellite systems, network segmentation gaps across maritime",
+    "summary": "CYTUR reports maritime ransomware attacks on shipping lines, ports and shipyards rose from 21 to 68 in 2026, with exposed satellite systems and segmentation gaps flagged."
+  },
+  {
+    "url": "https://www.tvcnews.tv/cyberattack-120km-h-winds-disrupt-south-africas-cape-town-port-threaten-fruit-exports/",
+    "published": "2026-12-09T07:09:00Z",
+    "category": "Incidents",
+    "source": "TVC News",
+    "sector": "Transportation",
+    "title": "Cyberattack, 120km/h Winds Disrupt South Africa’s Cape Town Port, Threaten Fruit Exports",
+    "summary": "A cyberattack alongside severe winds disrupted operations at Cape Town port, raising risk to South African fruit export logistics."
+  },
+  {
     "url": "https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders/",
     "published": "2026-12-08T21:55:55Z",
     "category": "Incidents",
@@ -7,6 +34,15 @@
     "sector": "Manufacturing",
     "title": "AGCO cyberattack disrupts manufacturing, delays customer orders",
     "summary": "AGCO disclosed a cyberattack that disrupted manufacturing at its PTx precision agriculture business, delaying customer orders; the company reported it to the SEC."
+  },
+  {
+    "url": "https://www.paloaltonetworks.com/blog/network-security/securing-critical-infrastructure-in-the-ai-era-a-deep-dive-into-our-newly-released-ot-security-capabilities/",
+    "published": "2026-12-08T19:48:08Z",
+    "category": "Technology",
+    "source": "Palo Alto Networks",
+    "sector": "Cross-sector",
+    "title": "Securing Critical Infrastructure in the AI Era: A Deep Dive into our Newly Released OT Security Capabilities",
+    "summary": "Palo Alto Networks has released new OT security capabilities for critical infrastructure, detailed in a deep-dive on AI-era protections."
   },
   {
     "url": "https://dailycaller.com/2026/12/08/gm-lg-energy-solution-ultium-cells-warren-ohio-battery-plant-restarts-cyberattack/",
@@ -25,6 +61,15 @@
     "sector": "Electric",
     "title": "Neural Override AI RAT Targets SCADA Systems",
     "summary": "A newly reported AI-enabled remote access trojan, Neural Override, targets SCADA systems, raising the threat level for industrial control environments."
+  },
+  {
+    "url": "https://gbhackers.com/fbi-warns-of-artex-and-super-intelligence-driven-attacks/",
+    "published": "2026-12-08T13:58:29Z",
+    "category": "Advisory",
+    "source": "GBHackers News",
+    "sector": "Cross-sector",
+    "title": "FBI Warns of ARTEX and Super Intelligence-Driven Attacks Targeting Critical Infrastructure",
+    "summary": "The FBI has warned of ARTEX and AI-driven attacks targeting critical infrastructure organizations."
   },
   {
     "url": "https://www.vitallaw.com/news/house-bill-would-empower-epa-to-enforce-cyber-standards-for-water-wastewater-sectors/cspd015e20e3c6215a44afa44e76eb5d2a8dc4",

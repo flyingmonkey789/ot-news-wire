@@ -1,5 +1,3 @@
-{"ts": "2026-11-18T02:55:35Z", "fetched": 1291, "new": 44, "prefiltered_out": 37, "reviewed": 7, "published": 1, "regrouped": 1, "failing_feeds": 2, "api_calls": 1, "input_tokens": 3898, "output_tokens": 583, "feed_size": 81}
-{"ts": "2026-11-18T11:49:01Z", "fetched": 1296, "new": 75, "prefiltered_out": 56, "reviewed": 19, "published": 3, "regrouped": 0, "failing_feeds": 2, "api_calls": 1, "input_tokens": 5801, "output_tokens": 1387, "feed_size": 84}
 {"ts": "2026-11-18T20:36:47Z", "fetched": 1300, "new": 96, "prefiltered_out": 86, "reviewed": 10, "published": 1, "regrouped": 0, "failing_feeds": 2, "api_calls": 1, "input_tokens": 4415, "output_tokens": 718, "feed_size": 85}
 {"ts": "2026-11-19T02:36:15Z", "fetched": 1304, "new": 61, "prefiltered_out": 43, "reviewed": 18, "published": 0, "regrouped": 0, "failing_feeds": 2, "api_calls": 1, "input_tokens": 4869, "output_tokens": 1252, "feed_size": 85}
 {"ts": "2026-11-19T11:45:47Z", "fetched": 1309, "new": 90, "prefiltered_out": 78, "reviewed": 12, "published": 1, "regrouped": 0, "failing_feeds": 2, "api_calls": 1, "input_tokens": 4606, "output_tokens": 798, "feed_size": 86}
@@ -56,3 +54,4 @@
 {"ts": "2026-12-09T01:19:51Z", "fetched": 1332, "new": 5, "prefiltered_out": 2, "reviewed": 3, "published": 0, "regrouped": 0, "failing_feeds": 3, "api_calls": 1, "input_tokens": 4022, "output_tokens": 257, "feed_size": 162}
 {"ts": "2026-12-09T01:26:39Z", "fetched": 1330, "new": 2, "prefiltered_out": 2, "reviewed": 0, "published": 0, "regrouped": 0, "failing_feeds": 3, "api_calls": 0, "input_tokens": 0, "output_tokens": 0, "feed_size": 162}
 {"ts": "2026-12-09T01:33:46Z", "fetched": 1333, "new": 5, "prefiltered_out": 4, "reviewed": 1, "published": 0, "regrouped": 0, "failing_feeds": 3, "api_calls": 1, "input_tokens": 3888, "output_tokens": 93, "feed_size": 162}
+{"ts": "2026-12-09T12:51:17Z", "fetched": 1434, "new": 148, "prefiltered_out": 128, "reviewed": 20, "published": 5, "regrouped": 0, "failing_feeds": 2, "api_calls": 1, "input_tokens": 6231, "output_tokens": 1646, "feed_size": 167}

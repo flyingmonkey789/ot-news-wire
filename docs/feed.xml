@@ -6,7 +6,31 @@
     <description>The OT security news aggregator</description>
     <language>en-us</language>
     <atom:link href="https://otnewswire.com/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 08 Dec 2026 21:55:55 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 12:29:00 +0000</lastBuildDate>
+    <item>
+      <title>CompTIA Launches SecOT+, Its First Certification for Securing Operational Technology</title>
+      <link>https://wisevoter.com/world/us/2026/12/09/comptia-launches-secot-operational-technology-certification</link>
+      <guid isPermaLink="true">https://wisevoter.com/world/us/2026/12/09/comptia-launches-secot-operational-technology-certification</guid>
+      <pubDate>Wed, 09 Dec 2026 12:29:00 +0000</pubDate>
+      <category>Technology</category>
+      <description>CompTIA launched SecOT+, its first vendor-neutral certification focused on securing operational technology, aimed at closing the industrial workforce skills gap. (Source: Wisevoter)</description>
+    </item>
+    <item>
+      <title>CYTUR identifies growing ransomware risks, exposed satellite systems, network segmentation gaps across maritime</title>
+      <link>https://industrialcyber.co/reports/cytur-identifies-growing-ransomware-risks-exposed-satellite-systems-network-segmentation-gaps-across-maritime/</link>
+      <guid isPermaLink="true">https://industrialcyber.co/reports/cytur-identifies-growing-ransomware-risks-exposed-satellite-systems-network-segmentation-gaps-across-maritime/</guid>
+      <pubDate>Wed, 09 Dec 2026 12:09:17 +0000</pubDate>
+      <category>Research</category>
+      <description>CYTUR reports maritime ransomware attacks on shipping lines, ports and shipyards rose from 21 to 68 in 2026, with exposed satellite systems and segmentation gaps flagged. (Source: Industrial Cyber)</description>
+    </item>
+    <item>
+      <title>Cyberattack, 120km/h Winds Disrupt South Africa’s Cape Town Port, Threaten Fruit Exports</title>
+      <link>https://www.tvcnews.tv/cyberattack-120km-h-winds-disrupt-south-africas-cape-town-port-threaten-fruit-exports/</link>
+      <guid isPermaLink="true">https://www.tvcnews.tv/cyberattack-120km-h-winds-disrupt-south-africas-cape-town-port-threaten-fruit-exports/</guid>
+      <pubDate>Wed, 09 Dec 2026 07:09:00 +0000</pubDate>
+      <category>Incidents</category>
+      <description>A cyberattack alongside severe winds disrupted operations at Cape Town port, raising risk to South African fruit export logistics. (Source: TVC News)</description>
+    </item>
     <item>
       <title>AGCO cyberattack disrupts manufacturing, delays customer orders</title>
       <link>https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders/</link>
@@ -14,6 +38,14 @@
       <pubDate>Tue, 08 Dec 2026 21:55:55 +0000</pubDate>
       <category>Incidents</category>
       <description>AGCO disclosed a cyberattack that disrupted manufacturing at its PTx precision agriculture business, delaying customer orders; the company reported it to the SEC. (Source: BleepingComputer)</description>
+    </item>
+    <item>
+      <title>Securing Critical Infrastructure in the AI Era: A Deep Dive into our Newly Released OT Security Capabilities</title>
+      <link>https://www.paloaltonetworks.com/blog/network-security/securing-critical-infrastructure-in-the-ai-era-a-deep-dive-into-our-newly-released-ot-security-capabilities/</link>
+      <guid isPermaLink="true">https://www.paloaltonetworks.com/blog/network-security/securing-critical-infrastructure-in-the-ai-era-a-deep-dive-into-our-newly-released-ot-security-capabilities/</guid>
+      <pubDate>Tue, 08 Dec 2026 19:48:08 +0000</pubDate>
+      <category>Technology</category>
+      <description>Palo Alto Networks has released new OT security capabilities for critical infrastructure, detailed in a deep-dive on AI-era protections. (Source: Palo Alto Networks)</description>
     </item>
     <item>
       <title>Ohio Factory Whirs Back To Life After Cyberattack</title>
@@ -30,6 +62,14 @@
       <pubDate>Tue, 08 Dec 2026 15:51:39 +0000</pubDate>
       <category>Research</category>
       <description>A newly reported AI-enabled remote access trojan, Neural Override, targets SCADA systems, raising the threat level for industrial control environments. (Source: SOC Prime)</description>
+    </item>
+    <item>
+      <title>FBI Warns of ARTEX and Super Intelligence-Driven Attacks Targeting Critical Infrastructure</title>
+      <link>https://gbhackers.com/fbi-warns-of-artex-and-super-intelligence-driven-attacks/</link>
+      <guid isPermaLink="true">https://gbhackers.com/fbi-warns-of-artex-and-super-intelligence-driven-attacks/</guid>
+      <pubDate>Tue, 08 Dec 2026 13:58:29 +0000</pubDate>
+      <category>Advisory</category>
+      <description>The FBI has warned of ARTEX and AI-driven attacks targeting critical infrastructure organizations. (Source: GBHackers News)</description>
     </item>
     <item>
       <title>House Bill Would Empower EPA to Enforce Cyber Standards for Water, Wastewater Sectors (Dec 7, 2026)</title>
