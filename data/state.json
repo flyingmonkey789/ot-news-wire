@@ -12727,7 +12727,17 @@
     "u:2901ab626f9bd8ec": "2026-12-09T01:26:39Z",
     "t:f98b2923853c8efc": "2026-12-09T01:26:39Z",
     "u:e090ac472f8153e1": "2026-12-09T01:26:39Z",
-    "t:f08425ee82111e84": "2026-12-09T01:26:39Z"
+    "t:f08425ee82111e84": "2026-12-09T01:26:39Z",
+    "t:90b7e957623456db": "2026-12-09T01:33:46Z",
+    "u:08bc52377e917231": "2026-12-09T01:33:46Z",
+    "u:4bf41c64dd40759c": "2026-12-09T01:33:46Z",
+    "t:c774720ce6803982": "2026-12-09T01:33:46Z",
+    "u:617b334e3e4aaff1": "2026-12-09T01:33:46Z",
+    "t:9ef9403e24253c3e": "2026-12-09T01:33:46Z",
+    "u:7bd578fa6f220d43": "2026-12-09T01:33:46Z",
+    "t:3726b8c57ad1ad5d": "2026-12-09T01:33:46Z",
+    "t:d18f58df4d589aec": "2026-12-09T01:33:46Z",
+    "u:967961725edccb3f": "2026-12-09T01:33:46Z"
   },
   "gnews_cache": {
     "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOQlBINzZ1OGFfLV82N1h5Yk1PcWJ3SXNBcWpTQXF0cXNheFJKWEJSLXJkQVRnQUR0R0VtbjFVaGs5ekdiRVNNN3VtdUVObnNWaWpwZm5YcXNBSklVaWF1a3o0MUR1Vzc0ZDhtaUpTUGd5emw4bFVhUkRRM1JSTHR1cDh0TzI3bnRXWERLSmgzMmRJbkJidmtUR3d4cDI5UkEyLWQ3bW5COHZKQXRsajBfNkRvWE05czJkLTdQMjcxbzB6U3pUUXBjd1F6MkJzR0MtTUNoeXZsd3ZLVUVmWWdBSkJsRTZJSk9u?oc=5": "https://www.vitallaw.com/news/house-bill-would-empower-epa-to-enforce-cyber-standards-for-water-wastewater-sectors/cspd015e20e3c6215a44afa44e76eb5d2a8dc4",
@@ -12736,27 +12746,27 @@
   },
   "feeds": {
     "feed:cisa-ics": {
-      "last_success": "2026-12-09T01:26:39Z",
+      "last_success": "2026-12-09T01:33:46Z",
       "last_count": 30
     },
     "feed:cisa-advisories": {
-      "last_success": "2026-12-09T01:26:39Z",
+      "last_success": "2026-12-09T01:33:46Z",
       "last_count": 10
     },
     "feed:cisa-alerts": {
-      "last_success": "2026-12-09T01:26:39Z",
+      "last_success": "2026-12-09T01:33:46Z",
       "last_count": 30
     },
     "feed:cisa-news": {
-      "last_success": "2026-12-09T01:26:39Z",
+      "last_success": "2026-12-09T01:33:46Z",
       "last_count": 10
     },
     "feed:ncsc-uk": {
-      "last_success": "2026-12-09T01:26:39Z",
+      "last_success": "2026-12-09T01:33:46Z",
       "last_count": 20
     },
     "feed:cccs": {
-      "last_success": "2026-12-09T01:26:39Z",
+      "last_success": "2026-12-09T01:33:46Z",
       "last_count": 50
     },
     "feed:acsc-alerts": {
@@ -12770,35 +12780,35 @@
       "issue": 2
     },
     "feed:cert-eu": {
-      "last_success": "2026-12-09T01:26:39Z",
+      "last_success": "2026-12-09T01:33:46Z",
       "last_count": 10
     },
     "feed:ms-isac": {
-      "last_success": "2026-12-09T01:26:39Z",
+      "last_success": "2026-12-09T01:33:46Z",
       "last_count": 50
     },
     "feed:forescout": {
-      "last_success": "2026-12-09T01:26:39Z",
+      "last_success": "2026-12-09T01:33:46Z",
       "last_count": 10
     },
     "feed:kaspersky-ics": {
-      "last_success": "2026-12-09T01:26:39Z",
+      "last_success": "2026-12-09T01:33:46Z",
       "last_count": 476
     },
     "feed:waterfall": {
-      "last_success": "2026-12-09T01:26:39Z",
+      "last_success": "2026-12-09T01:33:46Z",
       "last_count": 10
     },
     "feed:talos": {
-      "last_success": "2026-12-09T01:26:39Z",
+      "last_success": "2026-12-09T01:33:46Z",
       "last_count": 15
     },
     "feed:unit42": {
-      "last_success": "2026-12-09T01:26:39Z",
+      "last_success": "2026-12-09T01:33:46Z",
       "last_count": 15
     },
     "feed:microsoft-security": {
-      "last_success": "2026-12-09T01:26:39Z",
+      "last_success": "2026-12-09T01:33:46Z",
       "last_count": 10
     },
     "feed:eset": {
@@ -12808,127 +12818,127 @@
       "failing_since": "2026-12-09T00:46:31Z"
     },
     "feed:rapid7": {
-      "last_success": "2026-12-09T01:26:39Z",
+      "last_success": "2026-12-09T01:33:46Z",
       "last_count": 20
     },
     "feed:industrial-cyber": {
-      "last_success": "2026-12-09T01:26:39Z",
+      "last_success": "2026-12-09T01:33:46Z",
       "last_count": 9
     },
     "feed:securityweek-ics": {
-      "last_success": "2026-12-09T01:26:39Z",
+      "last_success": "2026-12-09T01:33:46Z",
       "last_count": 10
     },
     "feed:the-record": {
-      "last_success": "2026-12-09T01:26:39Z",
+      "last_success": "2026-12-09T01:33:46Z",
       "last_count": 5
     },
     "feed:bleepingcomputer": {
-      "last_success": "2026-12-09T01:26:39Z",
+      "last_success": "2026-12-09T01:33:46Z",
       "last_count": 15
     },
     "feed:dark-reading": {
-      "last_success": "2026-12-09T01:26:39Z",
+      "last_success": "2026-12-09T01:33:46Z",
       "last_count": 50
     },
     "feed:cybersecurity-dive": {
-      "last_success": "2026-12-09T01:26:39Z",
+      "last_success": "2026-12-09T01:33:46Z",
       "last_count": 10
     },
     "feed:utility-dive": {
-      "last_success": "2026-12-09T01:26:39Z",
+      "last_success": "2026-12-09T01:33:46Z",
       "last_count": 10
     },
     "feed:helpnetsecurity": {
-      "last_success": "2026-12-09T01:26:39Z",
+      "last_success": "2026-12-09T01:33:46Z",
       "last_count": 10
     },
     "feed:the-hacker-news": {
-      "last_success": "2026-12-09T01:26:39Z",
+      "last_success": "2026-12-09T01:33:46Z",
       "last_count": 50
     },
     "feed:security-affairs": {
-      "last_success": "2026-12-09T01:26:39Z",
+      "last_success": "2026-12-09T01:33:46Z",
       "last_count": 10
     },
     "query:ot-security": {
-      "last_success": "2026-12-09T01:26:39Z",
-      "last_count": 10
+      "last_success": "2026-12-09T01:33:46Z",
+      "last_count": 9
     },
     "query:operational-technology": {
-      "last_success": "2026-12-09T01:26:39Z",
+      "last_success": "2026-12-09T01:33:46Z",
       "last_count": 9
     },
     "query:ics-scada": {
-      "last_success": "2026-12-09T01:26:39Z",
+      "last_success": "2026-12-09T01:33:46Z",
       "last_count": 3
     },
     "query:plc": {
-      "last_success": "2026-12-09T01:26:39Z",
+      "last_success": "2026-12-09T01:33:46Z",
       "last_count": 0
     },
     "query:cyber-physical": {
-      "last_success": "2026-12-09T01:26:39Z",
+      "last_success": "2026-12-09T01:33:46Z",
       "last_count": 7
     },
     "query:water": {
-      "last_success": "2026-12-09T01:26:39Z",
+      "last_success": "2026-12-09T01:33:46Z",
       "last_count": 4
     },
     "query:energy": {
-      "last_success": "2026-12-09T01:26:39Z",
+      "last_success": "2026-12-09T01:33:46Z",
       "last_count": 4
     },
     "query:oil-gas": {
-      "last_success": "2026-12-09T01:26:39Z",
-      "last_count": 11
+      "last_success": "2026-12-09T01:33:46Z",
+      "last_count": 10
     },
     "query:manufacturing": {
-      "last_success": "2026-12-09T01:26:39Z",
-      "last_count": 47
+      "last_success": "2026-12-09T01:33:46Z",
+      "last_count": 49
     },
     "query:transport": {
-      "last_success": "2026-12-09T01:26:39Z",
-      "last_count": 43
+      "last_success": "2026-12-09T01:33:46Z",
+      "last_count": 44
     },
     "query:threat-actors": {
-      "last_success": "2026-12-09T01:26:39Z",
+      "last_success": "2026-12-09T01:33:46Z",
       "last_count": 8
     },
     "query:ot-malware": {
-      "last_success": "2026-12-09T01:26:39Z",
+      "last_success": "2026-12-09T01:33:46Z",
       "last_count": 6
     },
     "query:ci-policy": {
-      "last_success": "2026-12-09T01:26:39Z",
-      "last_count": 53
+      "last_success": "2026-12-09T01:33:46Z",
+      "last_count": 56
     },
     "query:frameworks": {
-      "last_success": "2026-12-09T01:26:39Z",
-      "last_count": 9
+      "last_success": "2026-12-09T01:33:46Z",
+      "last_count": 8
     },
     "query:ot-vendors-business": {
-      "last_success": "2026-12-09T01:26:39Z",
+      "last_success": "2026-12-09T01:33:46Z",
       "last_count": 100
     },
     "query:ot-security-market": {
-      "last_success": "2026-12-09T01:26:39Z",
+      "last_success": "2026-12-09T01:33:46Z",
       "last_count": 3
     },
     "query:ot-research": {
-      "last_success": "2026-12-09T01:26:39Z",
+      "last_success": "2026-12-09T01:33:46Z",
       "last_count": 3
     },
     "query:ot-vendor-sites": {
-      "last_success": "2026-12-09T01:26:39Z",
+      "last_success": "2026-12-09T01:33:46Z",
       "last_count": 2
     },
     "query:ot-product-launches": {
-      "last_success": "2026-12-09T01:26:39Z",
+      "last_success": "2026-12-09T01:33:46Z",
       "last_count": 59
     },
     "query:automation-vendor-security": {
-      "last_success": "2026-12-09T01:26:39Z",
+      "last_success": "2026-12-09T01:33:46Z",
       "last_count": 4
     }
   },
