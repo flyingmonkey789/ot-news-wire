@@ -1,5 +1,32 @@
 [
   {
+    "url": "https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders/",
+    "published": "2026-12-08T21:55:55Z",
+    "category": "Incidents",
+    "source": "BleepingComputer",
+    "sector": "Manufacturing",
+    "title": "AGCO cyberattack disrupts manufacturing, delays customer orders",
+    "summary": "AGCO disclosed a cyberattack that disrupted manufacturing at its PTx precision agriculture business, delaying customer orders; the company reported it to the SEC."
+  },
+  {
+    "url": "https://dailycaller.com/2026/12/08/gm-lg-energy-solution-ultium-cells-warren-ohio-battery-plant-restarts-cyberattack/",
+    "published": "2026-12-08T16:36:00Z",
+    "category": "Incidents",
+    "source": "The Daily Caller",
+    "sector": "Manufacturing",
+    "title": "Ohio Factory Whirs Back To Life After Cyberattack",
+    "summary": "An Ohio factory has resumed operations after a cyberattack, with no further operational details disclosed in the report."
+  },
+  {
+    "url": "https://socprime.com/active-threats/neural-override-uses-ai-to-plan-attacks-against-scada-systems/",
+    "published": "2026-12-08T15:51:39Z",
+    "category": "Research",
+    "source": "SOC Prime",
+    "sector": "Electric",
+    "title": "Neural Override AI RAT Targets SCADA Systems",
+    "summary": "A newly reported AI-enabled remote access trojan, Neural Override, targets SCADA systems, raising the threat level for industrial control environments."
+  },
+  {
     "url": "https://www.vitallaw.com/news/house-bill-would-empower-epa-to-enforce-cyber-standards-for-water-wastewater-sectors/cspd015e20e3c6215a44afa44e76eb5d2a8dc4",
     "published": "2026-12-08T04:35:11Z",
     "category": "Policy",
