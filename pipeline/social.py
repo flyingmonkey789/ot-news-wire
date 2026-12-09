@@ -37,7 +37,9 @@ Hard rules:
 - Use only facts stated in the article text or summary. Never invent numbers, names, titles or quotes.
 - A quote must be copied word for word from the article text, attributed to the person the article attributes it to, with their title if the article gives it. If the article text is missing or has no usable quote, write the post without a quote.
 - Do not paste URLs or hashtags into the post. Name companies and people in plain text.
-- Plain text only: no markdown, no bullet characters, no emoji.
+- Plain text only: no markdown, no bullet characters, no emoji, no backslash escapes (write $600 million, not \\$600 million).
+- Never write about the source material inside the post: no "the article does not say", "the summary", "the report available", "coverage so far", "details were not disclosed". If facts are thin, write a shorter post with what is known and explain the gaps in notes instead.
+- Keep the post under 170 words.
 
 Style guide:
 """
@@ -86,7 +88,7 @@ def _norm(s: str) -> str:
 
 def unverified_quotes(post: str, article: str) -> list[str]:
     """Quoted passages in the post that do not appear in the article text."""
-    quotes = re.findall(r"[\"“]([^\"”]{12,})[\"”]", post)
+    quotes = re.findall(r"[\"“]([^\"”\n]{12,})[\"”]", post)
     art = _norm(article)
     return [q for q in quotes if _norm(q).rstrip(".,") not in art]
 
@@ -206,6 +208,7 @@ def main(argv=None) -> None:
             log(f"  ! draft failed for {s['id']}: {type(ex).__name__}: {ex}")
             errors.append(f"draft: {type(ex).__name__}: {ex}")
             continue
+        draft["post"] = draft["post"].replace("\\$", "$").replace("\\*", "*").strip()
         notes = []
         if not article:
             notes.append("Article could not be read, so the post is based on the headline and summary only. Check facts.")
@@ -234,6 +237,9 @@ def main(argv=None) -> None:
         log(f"  + {s['title'][:80]}")
         save_json(STATE_PATH, state)  # save as we go so a failure never drafts twice
     log(f"Drafted {done} posts")
+    if errors and done:
+        print(f"::warning::{len(errors)} stories were not drafted (they retry next run). First error: "
+              + errors[0].replace("\n", " "), flush=True)
     if errors and not done and not args.dry_run:
         # Nothing got through: fail the run so GitHub reports it instead of passing quietly.
         fail("No posts were drafted. First error: " + errors[0])
