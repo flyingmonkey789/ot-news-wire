@@ -6,7 +6,47 @@
     <description>The OT security news aggregator</description>
     <language>en-us</language>
     <atom:link href="https://otnewswire.com/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 10 Dec 2026 01:56:24 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 15:25:47 +0000</lastBuildDate>
+    <item>
+      <title>UK unveils National Cyber Action Plan to counter state-backed cyberattacks, ransomware and emerging AI-enabled threats</title>
+      <link>https://industrialcyber.co/regulation-standards-and-compliance/uk-unveils-national-cyber-action-plan-to-counter-state-backed-cyberattacks-ransomware-and-emerging-ai-enabled-threats/</link>
+      <guid isPermaLink="true">https://industrialcyber.co/regulation-standards-and-compliance/uk-unveils-national-cyber-action-plan-to-counter-state-backed-cyberattacks-ransomware-and-emerging-ai-enabled-threats/</guid>
+      <pubDate>Thu, 10 Dec 2026 15:25:47 +0000</pubDate>
+      <category>Policy</category>
+      <description>The UK government launched a National Cyber Action Plan with over 40 measures addressing state-backed attacks, ransomware and AI-enabled threats, relevant to critical infrastructure operators. (Source: Industrial Cyber)</description>
+    </item>
+    <item>
+      <title>Tosi Adds Passive Discovery to Help Critical Infrastructure Teams Know Their OT</title>
+      <link>https://www.tmcnet.com/news/2026/12/10/10494082.htm</link>
+      <guid isPermaLink="true">https://www.tmcnet.com/news/2026/12/10/10494082.htm</guid>
+      <pubDate>Thu, 10 Dec 2026 10:02:26 +0000</pubDate>
+      <category>Technology</category>
+      <description>Tosi added passive discovery to its OT platform, letting teams map industrial devices without installing new hardware. (Source: TMCnet)</description>
+    </item>
+    <item>
+      <title>LG Energy Solution fully restarted after 87 hours…The remaining task is to restore disrupted production levels</title>
+      <link>https://www.newsworks.co.kr/en/articleView.html?idxno=906255</link>
+      <guid isPermaLink="true">https://www.newsworks.co.kr/en/articleView.html?idxno=906255</guid>
+      <pubDate>Thu, 10 Dec 2026 08:57:10 +0000</pubDate>
+      <category>Incidents</category>
+      <description>LG Energy Solution restarted its operations after an 87-hour disruption from a cyberattack and is working to restore production levels. (Source: 뉴스웍스)</description>
+    </item>
+    <item>
+      <title>Portugal hit by cyberattacks targeting Justice Ministry and largest water utility</title>
+      <link>https://www.escudodigital.com/en/cybersecurity/portugal-hit-by-cyberattacks-targeting-justice-ministry-and-largest-water-utility.html</link>
+      <guid isPermaLink="true">https://www.escudodigital.com/en/cybersecurity/portugal-hit-by-cyberattacks-targeting-justice-ministry-and-largest-water-utility.html</guid>
+      <pubDate>Thu, 10 Dec 2026 05:15:01 +0000</pubDate>
+      <category>Incidents</category>
+      <description>Portuguese Justice Ministry and the country's largest water utility were hit by cyberattacks, marking an incident affecting critical public infrastructure operators. (Source: Escudo Digital)</description>
+    </item>
+    <item>
+      <title>UK to ban public sector and critical infrastructure from paying ransomware demands</title>
+      <link>https://www.escudodigital.com/en/cybersecurity/uk-to-ban-public-sector-and-critical-infrastructure-from-paying-ransomware-demands.html</link>
+      <guid isPermaLink="true">https://www.escudodigital.com/en/cybersecurity/uk-to-ban-public-sector-and-critical-infrastructure-from-paying-ransomware-demands.html</guid>
+      <pubDate>Thu, 10 Dec 2026 05:00:02 +0000</pubDate>
+      <category>Policy</category>
+      <description>The UK plans to prohibit public sector bodies and critical infrastructure operators from paying ransomware demands, a policy shift with direct implications for OT operators facing extortion. (Source: Escudo Digital)</description>
+    </item>
     <item>
       <title>Dragos identifies simple, likely AI-assisted malware used in US water utility attacks</title>
       <link>https://digg.com/ai/95q2sxg8</link>
