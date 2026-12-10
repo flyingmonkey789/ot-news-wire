@@ -6,7 +6,63 @@
     <description>The OT security news aggregator</description>
     <language>en-us</language>
     <atom:link href="https://otnewswire.com/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 09 Dec 2026 12:29:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 01:56:24 +0000</lastBuildDate>
+    <item>
+      <title>Dragos identifies simple, likely AI-assisted malware used in US water utility attacks</title>
+      <link>https://digg.com/ai/95q2sxg8</link>
+      <guid isPermaLink="true">https://digg.com/ai/95q2sxg8</guid>
+      <pubDate>Thu, 10 Dec 2026 01:56:24 +0000</pubDate>
+      <category>Research</category>
+      <description>Dragos reports simple, likely AI-assisted malware used in the July attacks on US water utilities, giving defenders new indicators on the campaign. (Source: Digg)</description>
+    </item>
+    <item>
+      <title>TURNTAG Malware and STRUVITE: How Exposed Rockwell PLCs Triggered Automated OT Disruptions Across Critical Infrastructure + Video</title>
+      <link>https://t.co/JE8ti3yjH0</link>
+      <guid isPermaLink="true">https://t.co/JE8ti3yjH0</guid>
+      <pubDate>Wed, 09 Dec 2026 19:57:02 +0000</pubDate>
+      <category>Research</category>
+      <description>Analysis links TURNTAG malware and STRUVITE to exposed Rockwell PLCs, with automated OT disruptions across critical infrastructure. (Source: Howl.Link)</description>
+    </item>
+    <item>
+      <title>UK blames Iranian state actors for July's industrial cyberattack</title>
+      <link>https://m.economictimes.com/news/international/world-news/uk-blames-iranian-state-actors-for-julys-industrial-cyberattack/articleshow/136602827.cms</link>
+      <guid isPermaLink="true">https://m.economictimes.com/news/international/world-news/uk-blames-iranian-state-actors-for-julys-industrial-cyberattack/articleshow/136602827.cms</guid>
+      <pubDate>Wed, 09 Dec 2026 18:24:32 +0000</pubDate>
+      <category>Policy</category>
+      <description>UK government attributes July's industrial cyberattack to Iranian state actors, a notable state attribution affecting critical infrastructure. (Source: The Economic Times)</description>
+    </item>
+    <item>
+      <title>UK Says Iran Likely Behind Global Industrial Cyberattack in July</title>
+      <link>https://the420.in/uk-says-iran-likely-behind-global-industrial-cyberattack-in-july/</link>
+      <guid isPermaLink="true">https://the420.in/uk-says-iran-likely-behind-global-industrial-cyberattack-in-july/</guid>
+      <pubDate>Wed, 09 Dec 2026 18:06:19 +0000</pubDate>
+      <category>Policy</category>
+      <description>UK government attributes a July global industrial cyberattack to Iran, raising the threat level for industrial operators. (Source: The 420.in)</description>
+    </item>
+    <item>
+      <title>Hackers behind summer water utility intrusions used automated, low-sophistication malware, cybersecurity firm says</title>
+      <link>https://wkzo.com/2026/12/09/hackers-behind-summer-water-utility-intrusions-used-automated-low-sophistication-malware-cybersecurity-firm-says/</link>
+      <guid isPermaLink="true">https://wkzo.com/2026/12/09/hackers-behind-summer-water-utility-intrusions-used-automated-low-sophistication-malware-cybersecurity-firm-says/</guid>
+      <pubDate>Wed, 09 Dec 2026 17:23:57 +0000</pubDate>
+      <category>Research</category>
+      <description>Security firm finds the hackers behind summer water utility intrusions used automated, low-sophistication malware. (Source: WKZO)</description>
+    </item>
+    <item>
+      <title>TURNTAG ICS Malware: What Dragos Recommends Asset Owners Look For and Do</title>
+      <link>https://www.dragos.com/blog/turntag-ics-malware-struvite</link>
+      <guid isPermaLink="true">https://www.dragos.com/blog/turntag-ics-malware-struvite</guid>
+      <pubDate>Wed, 09 Dec 2026 14:38:18 +0000</pubDate>
+      <category>Research</category>
+      <description>Dragos details TURNTAG, a new ICS-focused malware targeting internet-exposed Rockwell PLCs, with detection and response guidance for asset owners. (Source: Dragos)</description>
+    </item>
+    <item>
+      <title>Hackers Compromised Thousands of Industrial Devices in Two Dozen Countries, Dragos Says</title>
+      <link>https://wisevoter.com/world/2026/12/09/hackers-compromise-industrial-devices-dragos-research</link>
+      <guid isPermaLink="true">https://wisevoter.com/world/2026/12/09/hackers-compromise-industrial-devices-dragos-research</guid>
+      <pubDate>Wed, 09 Dec 2026 13:19:00 +0000</pubDate>
+      <category>Research</category>
+      <description>Dragos reports attackers compromised thousands of industrial devices across two dozen countries. (Source: Wisevoter)</description>
+    </item>
     <item>
       <title>CompTIA Launches SecOT+, Its First Certification for Securing Operational Technology</title>
       <link>https://wisevoter.com/world/us/2026/12/09/comptia-launches-secot-operational-technology-certification</link>
@@ -22,6 +78,14 @@
       <pubDate>Wed, 09 Dec 2026 12:09:17 +0000</pubDate>
       <category>Research</category>
       <description>CYTUR reports maritime ransomware attacks on shipping lines, ports and shipyards rose from 21 to 68 in 2026, with exposed satellite systems and segmentation gaps flagged. (Source: Industrial Cyber)</description>
+    </item>
+    <item>
+      <title>RoviSys Expands Nozomi Networks Partnership for Industrial Cybersecurity</title>
+      <link>https://www.konsulteer.com/article/rovisys-expands-nozomi-networks-partnership-for-industrial-cybersecurity</link>
+      <guid isPermaLink="true">https://www.konsulteer.com/article/rovisys-expands-nozomi-networks-partnership-for-industrial-cybersecurity</guid>
+      <pubDate>Wed, 09 Dec 2026 10:04:55 +0000</pubDate>
+      <category>Technology</category>
+      <description>RoviSys expands its partnership with Nozomi Networks to deliver industrial cybersecurity services, adding OT monitoring options for industrial customers. (Source: Konsulteer)</description>
     </item>
     <item>
       <title>Cyberattack, 120km/h Winds Disrupt South Africa’s Cape Town Port, Threaten Fruit Exports</title>

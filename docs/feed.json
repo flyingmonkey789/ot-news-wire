@@ -1,5 +1,68 @@
 [
   {
+    "url": "https://digg.com/ai/95q2sxg8",
+    "published": "2026-12-10T01:56:24Z",
+    "category": "Research",
+    "source": "Digg",
+    "sector": "Water",
+    "title": "Dragos identifies simple, likely AI-assisted malware used in US water utility attacks",
+    "summary": "Dragos reports simple, likely AI-assisted malware used in the July attacks on US water utilities, giving defenders new indicators on the campaign."
+  },
+  {
+    "url": "https://t.co/JE8ti3yjH0",
+    "published": "2026-12-09T19:57:02Z",
+    "category": "Research",
+    "source": "Howl.Link",
+    "sector": "Manufacturing",
+    "title": "TURNTAG Malware and STRUVITE: How Exposed Rockwell PLCs Triggered Automated OT Disruptions Across Critical Infrastructure + Video",
+    "summary": "Analysis links TURNTAG malware and STRUVITE to exposed Rockwell PLCs, with automated OT disruptions across critical infrastructure."
+  },
+  {
+    "url": "https://m.economictimes.com/news/international/world-news/uk-blames-iranian-state-actors-for-julys-industrial-cyberattack/articleshow/136602827.cms",
+    "published": "2026-12-09T18:24:32Z",
+    "category": "Policy",
+    "source": "The Economic Times",
+    "sector": "Electric",
+    "title": "UK blames Iranian state actors for July's industrial cyberattack",
+    "summary": "UK government attributes July's industrial cyberattack to Iranian state actors, a notable state attribution affecting critical infrastructure."
+  },
+  {
+    "url": "https://the420.in/uk-says-iran-likely-behind-global-industrial-cyberattack-in-july/",
+    "published": "2026-12-09T18:06:19Z",
+    "category": "Policy",
+    "source": "The 420.in",
+    "sector": "Cross-sector",
+    "title": "UK Says Iran Likely Behind Global Industrial Cyberattack in July",
+    "summary": "UK government attributes a July global industrial cyberattack to Iran, raising the threat level for industrial operators."
+  },
+  {
+    "url": "https://wkzo.com/2026/12/09/hackers-behind-summer-water-utility-intrusions-used-automated-low-sophistication-malware-cybersecurity-firm-says/",
+    "published": "2026-12-09T17:23:57Z",
+    "category": "Research",
+    "source": "WKZO",
+    "sector": "Water",
+    "title": "Hackers behind summer water utility intrusions used automated, low-sophistication malware, cybersecurity firm says",
+    "summary": "Security firm finds the hackers behind summer water utility intrusions used automated, low-sophistication malware."
+  },
+  {
+    "url": "https://www.dragos.com/blog/turntag-ics-malware-struvite",
+    "published": "2026-12-09T14:38:18Z",
+    "category": "Research",
+    "source": "Dragos",
+    "sector": "Cross-sector",
+    "title": "TURNTAG ICS Malware: What Dragos Recommends Asset Owners Look For and Do",
+    "summary": "Dragos details TURNTAG, a new ICS-focused malware targeting internet-exposed Rockwell PLCs, with detection and response guidance for asset owners."
+  },
+  {
+    "url": "https://wisevoter.com/world/2026/12/09/hackers-compromise-industrial-devices-dragos-research",
+    "published": "2026-12-09T13:19:00Z",
+    "category": "Research",
+    "source": "Wisevoter",
+    "sector": "Cross-sector",
+    "title": "Hackers Compromised Thousands of Industrial Devices in Two Dozen Countries, Dragos Says",
+    "summary": "Dragos reports attackers compromised thousands of industrial devices across two dozen countries."
+  },
+  {
     "url": "https://wisevoter.com/world/us/2026/12/09/comptia-launches-secot-operational-technology-certification",
     "published": "2026-12-09T12:29:00Z",
     "category": "Technology",
@@ -16,6 +79,15 @@
     "sector": "Manufacturing",
     "title": "CYTUR identifies growing ransomware risks, exposed satellite systems, network segmentation gaps across maritime",
     "summary": "CYTUR reports maritime ransomware attacks on shipping lines, ports and shipyards rose from 21 to 68 in 2026, with exposed satellite systems and segmentation gaps flagged."
+  },
+  {
+    "url": "https://www.konsulteer.com/article/rovisys-expands-nozomi-networks-partnership-for-industrial-cybersecurity",
+    "published": "2026-12-09T10:04:55Z",
+    "category": "Technology",
+    "source": "Konsulteer",
+    "sector": "Cross-sector",
+    "title": "RoviSys Expands Nozomi Networks Partnership for Industrial Cybersecurity",
+    "summary": "RoviSys expands its partnership with Nozomi Networks to deliver industrial cybersecurity services, adding OT monitoring options for industrial customers."
   },
   {
     "url": "https://www.tvcnews.tv/cyberattack-120km-h-winds-disrupt-south-africas-cape-town-port-threaten-fruit-exports/",
