@@ -6,7 +6,31 @@
     <description>The OT security news aggregator</description>
     <language>en-us</language>
     <atom:link href="https://otnewswire.com/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 10 Dec 2026 22:13:07 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 09:26:00 +0000</lastBuildDate>
+    <item>
+      <title>Salto Secure Development Lifecycle Achieves IEC 62443-4-1 Certification</title>
+      <link>https://wisevoter.com/world/2026/12/11/salto-iec-62443-4-1-certification</link>
+      <guid isPermaLink="true">https://wisevoter.com/world/2026/12/11/salto-iec-62443-4-1-certification</guid>
+      <pubDate>Fri, 11 Dec 2026 09:26:00 +0000</pubDate>
+      <category>Technology</category>
+      <description>Salto Systems' secure development lifecycle has earned IEC 62443-4-1 certification, a recognized benchmark for securing industrial product development. (Source: Wisevoter)</description>
+    </item>
+    <item>
+      <title>Caspian Raven targets energy, defense and government organizations across Caspian region, Check Point finds</title>
+      <link>https://industrialcyber.co/ransomware/caspian-raven-targets-energy-defense-and-government-organizations-across-caspian-region-check-point-finds/</link>
+      <guid isPermaLink="true">https://industrialcyber.co/ransomware/caspian-raven-targets-energy-defense-and-government-organizations-across-caspian-region-check-point-finds/</guid>
+      <pubDate>Fri, 11 Dec 2026 06:46:32 +0000</pubDate>
+      <category>Research</category>
+      <description>Check Point Research reports a cyber espionage campaign, Caspian Raven, targeting energy, defense and government organizations across the Caspian region. (Source: Industrial Cyber)</description>
+    </item>
+    <item>
+      <title>CI-ISAC warns of escalating cyberattacks on Australian critical infrastructure as AI tools boost breaches, ransomware threats</title>
+      <link>https://industrialcyber.co/critical-infrastructure/ci-isac-warns-of-escalating-cyberattacks-on-australian-critical-infrastructure-as-ai-tools-boost-breaches-ransomware-threats/</link>
+      <guid isPermaLink="true">https://industrialcyber.co/critical-infrastructure/ci-isac-warns-of-escalating-cyberattacks-on-australian-critical-infrastructure-as-ai-tools-boost-breaches-ransomware-threats/</guid>
+      <pubDate>Fri, 11 Dec 2026 06:36:44 +0000</pubDate>
+      <category>Advisory</category>
+      <description>CI-ISAC Australia raised its threat level to Elevated, citing a sharp rise in confirmed cyberattacks on critical infrastructure and AI-enabled breaches. (Source: Industrial Cyber)</description>
+    </item>
     <item>
       <title>Foreign hackers breached US Cyber Command networks, Pentagon halts software pipeline, NBC reports</title>
       <link>https://ceoeconomy.com/article/foreign-hackers-breached-us-cyber-command-networks-pentagon-halts-soft</link>
@@ -24,12 +48,12 @@
       <description>The UK government launched a National Cyber Action Plan with over 40 measures addressing state-backed attacks, ransomware and AI-enabled threats, relevant to critical infrastructure operators. (Source: Industrial Cyber)</description>
     </item>
     <item>
-      <title>Tosi Adds Passive Discovery to Help Critical Infrastructure Teams Know Their OT</title>
-      <link>https://www.tmcnet.com/news/2026/12/10/10494082.htm</link>
-      <guid isPermaLink="true">https://www.tmcnet.com/news/2026/12/10/10494082.htm</guid>
+      <title>Tosi adds passive discovery to OT platform to improve asset visibility across remote critical infrastructure sites</title>
+      <link>https://industrialcyber.co/news/tosi-adds-passive-discovery-to-ot-platform-to-improve-asset-visibility-across-remote-critical-infrastructure-sites/</link>
+      <guid isPermaLink="true">https://industrialcyber.co/news/tosi-adds-passive-discovery-to-ot-platform-to-improve-asset-visibility-across-remote-critical-infrastructure-sites/</guid>
       <pubDate>Thu, 10 Dec 2026 10:02:26 +0000</pubDate>
       <category>Technology</category>
-      <description>Tosi added passive discovery to its OT platform, letting teams map industrial devices without installing new hardware. (Source: TMCnet)</description>
+      <description>Tosi added passive discovery to its OT platform, letting teams map industrial devices without installing new hardware. (Source: Industrial Cyber)</description>
     </item>
     <item>
       <title>LG Energy Solution fully restarted after 87 hours…The remaining task is to restore disrupted production levels</title>

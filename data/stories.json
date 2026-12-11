@@ -1,5 +1,56 @@
 [
   {
+    "id": "S183",
+    "url": "https://wisevoter.com/world/2026/12/11/salto-iec-62443-4-1-certification",
+    "published": "2026-12-11T09:26:00Z",
+    "category": "Technology",
+    "source": "Wisevoter",
+    "sector": "Cross-sector",
+    "title": "Salto Secure Development Lifecycle Achieves IEC 62443-4-1 Certification",
+    "summary": "Salto Systems' secure development lifecycle has earned IEC 62443-4-1 certification, a recognized benchmark for securing industrial product development.",
+    "score": 6,
+    "source_type": "media",
+    "is_primary": true,
+    "vendor_key": "salto systems",
+    "origin": "query:frameworks",
+    "added_at": "2026-12-11T10:18:50Z",
+    "image": "https://images.highwise.com/stories/547668-1796983554044.jpg"
+  },
+  {
+    "id": "S184",
+    "url": "https://industrialcyber.co/ransomware/caspian-raven-targets-energy-defense-and-government-organizations-across-caspian-region-check-point-finds/",
+    "published": "2026-12-11T06:46:32Z",
+    "category": "Research",
+    "source": "Industrial Cyber",
+    "sector": "Government",
+    "title": "Caspian Raven targets energy, defense and government organizations across Caspian region, Check Point finds",
+    "summary": "Check Point Research reports a cyber espionage campaign, Caspian Raven, targeting energy, defense and government organizations across the Caspian region.",
+    "score": 6,
+    "source_type": "media",
+    "is_primary": true,
+    "vendor_key": "check point",
+    "origin": "feed:industrial-cyber",
+    "added_at": "2026-12-11T10:18:50Z",
+    "image": "https://industrialcyber.co/wp-content/uploads/2021/03/2021.03.05-Hackers-are-still-active-in-oil-and-gas-supply-chain-says-DeNexus-e1796971572339.jpg"
+  },
+  {
+    "id": "S185",
+    "url": "https://industrialcyber.co/critical-infrastructure/ci-isac-warns-of-escalating-cyberattacks-on-australian-critical-infrastructure-as-ai-tools-boost-breaches-ransomware-threats/",
+    "published": "2026-12-11T06:36:44Z",
+    "category": "Advisory",
+    "source": "Industrial Cyber",
+    "sector": "Cross-sector",
+    "title": "CI-ISAC warns of escalating cyberattacks on Australian critical infrastructure as AI tools boost breaches, ransomware threats",
+    "summary": "CI-ISAC Australia raised its threat level to Elevated, citing a sharp rise in confirmed cyberattacks on critical infrastructure and AI-enabled breaches.",
+    "score": 6,
+    "source_type": "media",
+    "is_primary": true,
+    "vendor_key": null,
+    "origin": "feed:industrial-cyber",
+    "added_at": "2026-12-11T10:18:50Z",
+    "image": "https://industrialcyber.co/wp-content/uploads/2024/10/2024.10.14-Huon-Curtis-appointed-as-telecom-sector-lead-for-CI-ISAC-Australia.webp"
+  },
+  {
     "id": "S182",
     "url": "https://ceoeconomy.com/article/foreign-hackers-breached-us-cyber-command-networks-pentagon-halts-soft",
     "published": "2026-12-10T22:13:07Z",
@@ -35,18 +86,18 @@
   },
   {
     "id": "S180",
-    "url": "https://www.tmcnet.com/news/2026/12/10/10494082.htm",
+    "url": "https://industrialcyber.co/news/tosi-adds-passive-discovery-to-ot-platform-to-improve-asset-visibility-across-remote-critical-infrastructure-sites/",
     "published": "2026-12-10T10:02:26Z",
     "category": "Technology",
-    "source": "TMCnet",
+    "source": "Industrial Cyber",
     "sector": "Cross-sector",
-    "title": "Tosi Adds Passive Discovery to Help Critical Infrastructure Teams Know Their OT",
+    "title": "Tosi adds passive discovery to OT platform to improve asset visibility across remote critical infrastructure sites",
     "summary": "Tosi added passive discovery to its OT platform, letting teams map industrial devices without installing new hardware.",
-    "score": 6,
+    "score": 7,
     "source_type": "media",
     "is_primary": true,
     "vendor_key": "tosi",
-    "origin": "query:cyber-physical",
+    "origin": "feed:industrial-cyber",
     "added_at": "2026-12-10T19:47:26Z",
     "image": "https://mmx.prnewswire.com/media/MS2051278/Platform-Overview.jpg?id=OA3124056"
   },
@@ -1033,7 +1084,8 @@
     "is_primary": true,
     "vendor_key": null,
     "origin": "query:ci-policy",
-    "added_at": "2026-11-27T21:59:50Z"
+    "added_at": "2026-11-27T21:59:50Z",
+    "image": "https://www.socialnetlink.org/wp-content/uploads/2026/11/loi-2026-20-infrastructures-critiques-samba-diouf.jpg"
   },
   {
     "id": "S118",
@@ -1049,7 +1101,8 @@
     "is_primary": false,
     "vendor_key": null,
     "origin": "query:transport",
-    "added_at": "2026-11-27T12:30:51Z"
+    "added_at": "2026-11-27T12:30:51Z",
+    "image": "https://safety4sea.com/wp-content/uploads/2023/03/Port-of-Santos-e1795776695462.jpg"
   },
   {
     "id": "S119",
@@ -1065,7 +1118,8 @@
     "is_primary": true,
     "vendor_key": "nozomi networks",
     "origin": "query:ot-security",
-    "added_at": "2026-11-27T12:30:51Z"
+    "added_at": "2026-11-27T12:30:51Z",
+    "image": "https://cdn.thelec.net/news/photo/202611/15992_16375_5246.jpg"
   },
   {
     "id": "S120",
@@ -1081,7 +1135,8 @@
     "is_primary": false,
     "vendor_key": null,
     "origin": "feed:industrial-cyber",
-    "added_at": "2026-11-27T12:30:51Z"
+    "added_at": "2026-11-27T12:30:51Z",
+    "image": "https://industrialcyber.co/wp-content/uploads/2025/10/2025.10.10-Forescout-exposes-TwoNet-hacktivists-targeting-water-utility-honeypot-in-latest-OT-cyberattack-findings.webp"
   },
   {
     "id": "S121",
@@ -1097,7 +1152,8 @@
     "is_primary": true,
     "vendor_key": null,
     "origin": "feed:industrial-cyber",
-    "added_at": "2026-11-27T12:30:51Z"
+    "added_at": "2026-11-27T12:30:51Z",
+    "image": "https://industrialcyber.co/wp-content/uploads/2026/01/2026.01.08-UK-revamps-Cyber-Action-Plan-launches-Government-Cyber-Unit-in-210m-push-to-secure-public-services.webp"
   },
   {
     "id": "S117",
@@ -1113,7 +1169,8 @@
     "is_primary": false,
     "vendor_key": null,
     "origin": "query:oil-gas",
-    "added_at": "2026-11-26T19:39:24Z"
+    "added_at": "2026-11-26T19:39:24Z",
+    "image": ""
   },
   {
     "id": "S115",
@@ -1129,7 +1186,8 @@
     "is_primary": true,
     "vendor_key": "yokogawa",
     "origin": "query:automation-vendor-security",
-    "added_at": "2026-11-26T09:35:23Z"
+    "added_at": "2026-11-26T09:35:23Z",
+    "image": "https://themachinemaker.com/wp-content/uploads/2026/11/Yokogawa-Electric-Corporation.jpg"
   },
   {
     "id": "S116",
@@ -1145,7 +1203,8 @@
     "is_primary": false,
     "vendor_key": "dragos",
     "origin": "query:ot-research",
-    "added_at": "2026-11-26T09:35:23Z"
+    "added_at": "2026-11-26T09:35:23Z",
+    "image": ""
   },
   {
     "id": "S113",
@@ -1161,7 +1220,8 @@
     "is_primary": false,
     "vendor_key": null,
     "origin": "query:ci-policy",
-    "added_at": "2026-11-26T09:35:23Z"
+    "added_at": "2026-11-26T09:35:23Z",
+    "image": "https://www.whitehouse.gov/wp-content/uploads/2025/03/WH47-Social-Share-Card.jpg"
   },
   {
     "id": "S114",
@@ -1177,7 +1237,8 @@
     "is_primary": true,
     "vendor_key": null,
     "origin": "query:manufacturing",
-    "added_at": "2026-11-26T09:35:23Z"
+    "added_at": "2026-11-26T09:35:23Z",
+    "image": ""
   },
   {
     "id": "S112",
@@ -1193,7 +1254,8 @@
     "is_primary": true,
     "vendor_key": null,
     "origin": "feed:security-affairs",
-    "added_at": "2026-11-26T00:25:20Z"
+    "added_at": "2026-11-26T00:25:20Z",
+    "image": "https://securityaffairs.com/wp-content/uploads/2026/11/Switzerland.jpg"
   },
   {
     "id": "S110",
@@ -1209,7 +1271,8 @@
     "is_primary": false,
     "vendor_key": null,
     "origin": "query:energy",
-    "added_at": "2026-11-25T15:40:00Z"
+    "added_at": "2026-11-25T15:40:00Z",
+    "image": ""
   },
   {
     "id": "S111",
@@ -1225,7 +1288,8 @@
     "is_primary": false,
     "vendor_key": null,
     "origin": "feed:dark-reading",
-    "added_at": "2026-11-25T15:40:00Z"
+    "added_at": "2026-11-25T15:40:00Z",
+    "image": ""
   },
   {
     "id": "S109",
@@ -1241,7 +1305,8 @@
     "is_primary": false,
     "vendor_key": null,
     "origin": "query:ci-policy",
-    "added_at": "2026-11-25T04:20:18Z"
+    "added_at": "2026-11-25T04:20:18Z",
+    "image": "https://natlawreview.com/sites/default/files/styles/article_image/public/2026-11/Cybersecurity%20Data%20Protection%20Lock%20World.jpg.webp?itok=snN7cCfX"
   },
   {
     "id": "S107",
@@ -1257,7 +1322,8 @@
     "is_primary": true,
     "vendor_key": null,
     "origin": "feed:the-hacker-news",
-    "added_at": "2026-11-24T21:16:24Z"
+    "added_at": "2026-11-24T21:16:24Z",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhqukTcR2pkDWiTqMzORa4j7zZRB0MDUGfBly50X7gPwPHqSeBmfReQWpMR9IdPOP_NbeuQSBdYPknSgxvutDll4VAZNSoGqcwmXzhZNEez-UoE-MwTnM9i9XxjoLYRdhY0iY6tD9BK9IDB0o8RUU7sNsOex5tVNtoNwRHCCAxM9ri66c4G2wPa9AqW9saA/s1600/iran-hackers.jpg"
   },
   {
     "id": "S108",
@@ -1273,7 +1339,8 @@
     "is_primary": false,
     "vendor_key": "osaki electric",
     "origin": "feed:industrial-cyber",
-    "added_at": "2026-11-24T21:16:24Z"
+    "added_at": "2026-11-24T21:16:24Z",
+    "image": "https://industrialcyber.co/wp-content/uploads/2026/11/OT-ISAC.3webp.webp"
   },
   {
     "id": "S104",
@@ -1289,7 +1356,8 @@
     "is_primary": false,
     "vendor_key": "elecbrakes",
     "origin": "feed:securityweek-ics",
-    "added_at": "2026-11-24T10:59:23Z"
+    "added_at": "2026-11-24T10:59:23Z",
+    "image": "https://www.securityweek.com/wp-content/uploads/2025/11/truck-cargo-freight-hacking-transportation.jpeg"
   },
   {
     "id": "S103",
@@ -1305,7 +1373,8 @@
     "is_primary": false,
     "vendor_key": null,
     "origin": "feed:securityweek-ics",
-    "added_at": "2026-11-24T10:59:23Z"
+    "added_at": "2026-11-24T10:59:23Z",
+    "image": "https://www.securityweek.com/wp-content/uploads/2026/11/mining.jpeg"
   },
   {
     "id": "S105",
@@ -1321,7 +1390,8 @@
     "is_primary": false,
     "vendor_key": null,
     "origin": "query:operational-technology",
-    "added_at": "2026-11-24T10:59:23Z"
+    "added_at": "2026-11-24T10:59:23Z",
+    "image": ""
   },
   {
     "id": "S106",
@@ -1337,7 +1407,8 @@
     "is_primary": true,
     "vendor_key": "emerson",
     "origin": "feed:industrial-cyber",
-    "added_at": "2026-11-24T10:59:23Z"
+    "added_at": "2026-11-24T10:59:23Z",
+    "image": "https://industrialcyber.co/wp-content/uploads/2026/11/2026.11.24-Emerson-Databricks-target-IT-OT-data-gap-through-native-integration-of-industrial-data-fabric-with-enterprise-AI-platform.webp"
   },
   {
     "id": "S97",
@@ -1353,7 +1424,8 @@
     "is_primary": false,
     "vendor_key": null,
     "origin": "query:oil-gas",
-    "added_at": "2026-11-24T00:56:47Z"
+    "added_at": "2026-11-24T00:56:47Z",
+    "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2023/07/05/rkKP6lQK3/rkKP6lQK3_0_0_768_432_0_large.jpg"
   },
   {
     "id": "S98",
@@ -1369,7 +1441,8 @@
     "is_primary": true,
     "vendor_key": null,
     "origin": "query:ci-policy",
-    "added_at": "2026-11-24T00:56:47Z"
+    "added_at": "2026-11-24T00:56:47Z",
+    "image": ""
   },
   {
     "id": "S99",
@@ -1385,7 +1458,8 @@
     "is_primary": false,
     "vendor_key": "dragos",
     "origin": "query:ot-security",
-    "added_at": "2026-11-24T00:56:47Z"
+    "added_at": "2026-11-24T00:56:47Z",
+    "image": "https://cdn.strapline.io/cdn-cgi/image/f=auto,w=1200/https://cdn.strapline.io/tenantbizclikmedia/legacy/images/d8bd7f90c47078ecafecda6d84f68bd2.webp"
   },
   {
     "id": "S100",
@@ -1401,7 +1475,8 @@
     "is_primary": true,
     "vendor_key": "dragos",
     "origin": "query:ot-vendor-sites",
-    "added_at": "2026-11-24T00:56:47Z"
+    "added_at": "2026-11-24T00:56:47Z",
+    "image": "https://dragos.brightspotcdn.com/dims4/default/69b96f5/2147483647/strip/true/crop/2000x1125+0+0/resize/1440x810!/brightness/-20x0/format/webp/quality/90/?url=https%3A%2F%2Fdragos-production-dragos.s3.us-west-2.amazonaws.com%2Fbrightspot%2Faa%2F57%2Fa2172d2c4f32be3c69bdff9f4f75%2Fresources-hero-security-framework-8-25.webp"
   },
   {
     "id": "S101",
@@ -1417,7 +1492,8 @@
     "is_primary": false,
     "vendor_key": "dragos",
     "origin": "query:ot-security",
-    "added_at": "2026-11-24T00:56:47Z"
+    "added_at": "2026-11-24T00:56:47Z",
+    "image": "https://cdn.strapline.io/cdn-cgi/image/f=auto,w=1200/https://cdn.strapline.io/tenantbizclikmedia/legacy/images/c2a62538b34194c9a3083f4ad8598774.jpg"
   },
   {
     "id": "S102",
@@ -1433,7 +1509,8 @@
     "is_primary": false,
     "vendor_key": null,
     "origin": "query:ci-policy",
-    "added_at": "2026-11-24T00:56:47Z"
+    "added_at": "2026-11-24T00:56:47Z",
+    "image": ""
   },
   {
     "id": "S96",
@@ -1449,7 +1526,8 @@
     "is_primary": true,
     "vendor_key": "dragos",
     "origin": "query:ot-research",
-    "added_at": "2026-11-22T15:23:20Z"
+    "added_at": "2026-11-22T15:23:20Z",
+    "image": ""
   },
   {
     "id": "S95",
@@ -1465,7 +1543,8 @@
     "is_primary": false,
     "vendor_key": null,
     "origin": "query:operational-technology",
-    "added_at": "2026-11-21T11:11:27Z"
+    "added_at": "2026-11-21T11:11:27Z",
+    "image": "https://www.hindustantimes.com/ht-img/img/2026/11/21/1600x900/logo/IMG_9630_1795231470052_j1e8_1795231484666_sgXQ_ad3beb8e-8b63-414c-8a60-a1150dd85f4f_Qq85.jpeg"
   },
   {
     "id": "S94",
@@ -1481,7 +1560,8 @@
     "is_primary": true,
     "vendor_key": null,
     "origin": "query:manufacturing",
-    "added_at": "2026-11-21T02:21:28Z"
+    "added_at": "2026-11-21T02:21:28Z",
+    "image": "https://img.biggo.com/Wac8DEGl62XFQFeJgCzR97tPClQN1ZWQqIfAKsD3QQk/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2FpX2dlbmVyYXRlZC8yMDI2LTExL2RiNDE0NWI3LWJjZWYtNGY4NC1hZjRmLWJkYjQ4MWYxYzgwZF8xNzk1MjEyNjMwX2RlZmF1bHQuanBn.jpg"
   },
   {
     "id": "S92",
@@ -1497,7 +1577,8 @@
     "is_primary": false,
     "vendor_key": null,
     "origin": "feed:industrial-cyber",
-    "added_at": "2026-11-20T11:46:41Z"
+    "added_at": "2026-11-20T11:46:41Z",
+    "image": "https://industrialcyber.co/wp-content/uploads/2026/11/2026.11.20-Federal-cybersecurity-gaps-leave-US-food-supply-vulnerable-to-ransomware-and-operational-disruptions-GAO-warns.webp"
   },
   {
     "id": "S93",
@@ -1513,7 +1594,8 @@
     "is_primary": true,
     "vendor_key": "intel 471",
     "origin": "feed:industrial-cyber",
-    "added_at": "2026-11-20T11:46:41Z"
+    "added_at": "2026-11-20T11:46:41Z",
+    "image": "https://industrialcyber.co/wp-content/uploads/2026/11/2026.11.20-From-Aerospace-to-Assembly-Lines-How-Cybercriminals-Are-Targeting-Manufacturing-Supply-Chains.webp"
   },
   {
     "id": "S91",
@@ -1529,7 +1611,8 @@
     "is_primary": true,
     "vendor_key": "belden",
     "origin": "query:ot-security",
-    "added_at": "2026-11-20T11:46:41Z"
+    "added_at": "2026-11-20T11:46:41Z",
+    "image": "https://www.thefastmode.com/media/k2/items/src/834bd163ea43808944583ed5bb44a2ba.jpg?t=20261119_234634"
   },
   {
     "id": "S88",
@@ -1545,7 +1628,8 @@
     "is_primary": false,
     "vendor_key": "forescout",
     "origin": "query:ot-research",
-    "added_at": "2026-11-19T20:41:41Z"
+    "added_at": "2026-11-19T20:41:41Z",
+    "image": "https://iotbusinessnews.com/WordPress/wp-content/uploads/hacker-security.jpg"
   },
   {
     "id": "S89",
@@ -1561,7 +1645,8 @@
     "is_primary": true,
     "vendor_key": "elecbrakes",
     "origin": "feed:cisa-ics",
-    "added_at": "2026-11-19T20:41:41Z"
+    "added_at": "2026-11-19T20:41:41Z",
+    "image": ""
   },
   {
     "id": "S90",
@@ -1577,7 +1662,8 @@
     "is_primary": false,
     "vendor_key": "attackiq",
     "origin": "feed:industrial-cyber",
-    "added_at": "2026-11-19T20:41:41Z"
+    "added_at": "2026-11-19T20:41:41Z",
+    "image": "https://industrialcyber.co/wp-content/uploads/2026/11/2026.11.19-AttackIQ-reports-that-Iranian-hackers-leverage-contractors-and-shared-access-to-expand-attacks-on-critical-infrastructure.webp"
   },
   {
     "id": "S87",
@@ -1593,7 +1679,8 @@
     "is_primary": true,
     "vendor_key": "claroty",
     "origin": "feed:industrial-cyber",
-    "added_at": "2026-11-19T11:45:47Z"
+    "added_at": "2026-11-19T11:45:47Z",
+    "image": "https://industrialcyber.co/wp-content/uploads/2026/11/2026.11.19-Claroty-finds-65000-consumer-devices-connected-to-critical-infrastructure-networks-exposing-OT-segmentation-gaps.webp"
   },
   {
     "id": "S86",
@@ -1609,7 +1696,8 @@
     "is_primary": true,
     "vendor_key": "nozomi networks",
     "origin": "query:ot-vendor-sites",
-    "added_at": "2026-11-18T20:36:47Z"
+    "added_at": "2026-11-18T20:36:47Z",
+    "image": "https://cdn.prod.website-files.com/645a45d56fc4750d4edd96fe/6afad46111a004688332b48b_6aface2b7d520990fe501836_2026-Blog-Firmware-Archeology-Toolset_FEATURED-v3.webp"
   },
   {
     "id": "S84",
@@ -1625,7 +1713,8 @@
     "is_primary": true,
     "vendor_key": "kasm technologies",
     "origin": "feed:industrial-cyber",
-    "added_at": "2026-11-18T11:49:01Z"
+    "added_at": "2026-11-18T11:49:01Z",
+    "image": "https://industrialcyber.co/wp-content/uploads/2026/11/2026.11.18-Barry-Wehmiller-Kasm-Technologies-partner-to-secure-remote-access-across-manufacturing-OT-environments.webp"
   },
   {
     "id": "S85",
@@ -1641,7 +1730,8 @@
     "is_primary": true,
     "vendor_key": "nri secure",
     "origin": "query:operational-technology",
-    "added_at": "2026-11-18T11:49:01Z"
+    "added_at": "2026-11-18T11:49:01Z",
+    "image": "https://img.biggo.com/8CHRWDodO84P-w4aDkVmIopWkITe7OcIiIu4ievn7D4/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2FpX2dlbmVyYXRlZC8yMDI2LTExL2VkZmM2MDgyLWEwMzItNDIxYS04MTJkLTE5MTllODllMDRlZV8xNzk0OTgyMTc3X2RlZmF1bHQuanBn.jpg"
   },
   {
     "id": "S82",
@@ -1657,7 +1747,8 @@
     "is_primary": true,
     "vendor_key": null,
     "origin": "query:ot-research",
-    "added_at": "2026-11-18T02:55:35Z"
+    "added_at": "2026-11-18T02:55:35Z",
+    "image": "https://cdn.thelec.net/news/photo/202611/15672_16011_5141.png"
   },
   {
     "id": "S80",
@@ -1673,7 +1764,8 @@
     "is_primary": true,
     "vendor_key": null,
     "origin": "feed:industrial-cyber",
-    "added_at": "2026-11-17T20:58:56Z"
+    "added_at": "2026-11-17T20:58:56Z",
+    "image": "https://industrialcyber.co/wp-content/uploads/2026/11/2026.1120-Equinor-thwarts-cyberattack-as-separate-intrusion-at-Skagerak-Energi-raises-concerns-across-Norways-energy-sector.webp"
   },
   {
     "id": "S81",
@@ -1689,7 +1781,8 @@
     "is_primary": false,
     "vendor_key": "nozomi networks",
     "origin": "query:cyber-physical",
-    "added_at": "2026-11-17T20:58:56Z"
+    "added_at": "2026-11-17T20:58:56Z",
+    "image": "https://www.machinery-market.co.uk/images/news/43879.jpg"
   },
   {
     "id": "S83",
@@ -1705,7 +1798,8 @@
     "is_primary": true,
     "vendor_key": null,
     "origin": "query:threat-actors",
-    "added_at": "2026-11-18T11:49:01Z"
+    "added_at": "2026-11-18T11:49:01Z",
+    "image": "https://cxotoday.com/wp-content/uploads/2020/02/Cyberattack-1.jpg"
   },
   {
     "id": "S79",
@@ -1721,7 +1815,8 @@
     "is_primary": true,
     "vendor_key": "nozomi networks",
     "origin": "query:cyber-physical",
-    "added_at": "2026-11-17T11:57:08Z"
+    "added_at": "2026-11-17T11:57:08Z",
+    "image": ""
   },
   {
     "id": "S78",
@@ -1737,7 +1832,8 @@
     "is_primary": true,
     "vendor_key": null,
     "origin": "feed:industrial-cyber",
-    "added_at": "2026-11-17T11:57:08Z"
+    "added_at": "2026-11-17T11:57:08Z",
+    "image": "https://industrialcyber.co/wp-content/uploads/2026/11/FBI-Advisory-clean.webp"
   },
   {
     "id": "S76",
@@ -1753,7 +1849,8 @@
     "is_primary": true,
     "vendor_key": "dragos",
     "origin": "feed:industrial-cyber",
-    "added_at": "2026-11-17T02:29:48Z"
+    "added_at": "2026-11-17T02:29:48Z",
+    "image": "https://industrialcyber.co/wp-content/uploads/2026/11/2026.11.17-Dragos-finds-industrial-ransomware-attacks-rose-11-in-Q3-2026-with-manufacturing-accounting-for-69-of-victims.webp"
   },
   {
     "id": "S77",
@@ -1769,7 +1866,8 @@
     "is_primary": false,
     "vendor_key": null,
     "origin": "query:ci-policy",
-    "added_at": "2026-11-17T02:29:48Z"
+    "added_at": "2026-11-17T02:29:48Z",
+    "image": ""
   },
   {
     "id": "S73",
@@ -1785,7 +1883,8 @@
     "is_primary": true,
     "vendor_key": null,
     "origin": "query:ci-policy",
-    "added_at": "2026-11-16T18:37:01Z"
+    "added_at": "2026-11-16T18:37:01Z",
+    "image": "https://www.actuia.com/storage/uploads/generated/11560-o4mqmmvc-1200.jpg"
   },
   {
     "id": "S74",
@@ -1801,7 +1900,8 @@
     "is_primary": false,
     "vendor_key": "copeland",
     "origin": "feed:industrial-cyber",
-    "added_at": "2026-11-16T18:37:01Z"
+    "added_at": "2026-11-16T18:37:01Z",
+    "image": "https://industrialcyber.co/wp-content/uploads/2026/10/2026.10.16-French-supermarket-cyberattack-exposes-risks-of-unsecured-remote-access-and-legacy-refrigeration-systems.webp"
   },
   {
     "id": "S75",
@@ -1817,7 +1917,8 @@
     "is_primary": false,
     "vendor_key": "forescout",
     "origin": "query:operational-technology",
-    "added_at": "2026-11-16T18:37:01Z"
+    "added_at": "2026-11-16T18:37:01Z",
+    "image": "https://cdn.strapline.io/cdn-cgi/image/f=auto,w=1200/https://cdn.strapline.io/tenantbizclikmedia/legacy/images/8bdf7831db28fa9c116ca33d0065881c.jpg"
   },
   {
     "id": "S72",
@@ -1833,7 +1934,8 @@
     "is_primary": false,
     "vendor_key": "quantum systems",
     "origin": "feed:security-affairs",
-    "added_at": "2026-11-16T18:37:01Z"
+    "added_at": "2026-11-16T18:37:01Z",
+    "image": "https://securityaffairs.com/wp-content/uploads/2026/11/image-33.png"
   },
   {
     "id": "S71",
@@ -1849,7 +1951,8 @@
     "is_primary": false,
     "vendor_key": null,
     "origin": "feed:the-hacker-news",
-    "added_at": "2026-11-16T08:01:46Z"
+    "added_at": "2026-11-16T08:01:46Z",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgAvzoKykaMIpa6xx92YudipfUoEQnSkrE6p2CiWEVra5izr5GfuNQGOnfRuF0XV99v1IPRFe2Q6BF27UEq3BnWFS5onw97dt3hvszilQDANdtRdYi0_hTDOrKQvuwGn1mY_m-QTabV3jwWCNwXs_OizK2GLF3Eks5HJj5I7kbmA2IztruSBVjq5WOcxEM-/s1600/log4shell.jpg"
   },
   {
     "id": "S70",
@@ -1865,7 +1968,8 @@
     "is_primary": true,
     "vendor_key": "forescout",
     "origin": "feed:industrial-cyber",
-    "added_at": "2026-11-13T13:26:52Z"
+    "added_at": "2026-11-13T13:26:52Z",
+    "image": "https://industrialcyber.co/wp-content/uploads/2026/11/2026.11.13-AI-tears-through-legacy-TCP-IP-stacks-exposing-vulnerabilities-across-critical-infrastructure-OT-and-IoT-devices.webp"
   },
   {
     "id": "S67",
@@ -1881,7 +1985,8 @@
     "is_primary": true,
     "vendor_key": null,
     "origin": "query:ci-policy",
-    "added_at": "2026-11-13T07:41:27Z"
+    "added_at": "2026-11-13T07:41:27Z",
+    "image": "https://albaniandailynews.com/foto/2026/11/20261113082341_art.webp"
   },
   {
     "id": "S66",
@@ -1897,7 +2002,8 @@
     "is_primary": false,
     "vendor_key": null,
     "origin": "feed:industrial-cyber",
-    "added_at": "2026-11-13T07:41:27Z"
+    "added_at": "2026-11-13T07:41:27Z",
+    "image": "https://industrialcyber.co/wp-content/uploads/2026/11/2026.11.13-SANS-2026-survey-finds-sharp-rise-in-ICS-OT-cyber-incidents-slower-detection-more-severe-operational-impacts.webp"
   },
   {
     "id": "S68",
@@ -1913,7 +2019,8 @@
     "is_primary": true,
     "vendor_key": null,
     "origin": "query:manufacturing",
-    "added_at": "2026-11-13T09:13:22Z"
+    "added_at": "2026-11-13T09:13:22Z",
+    "image": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/b/b/956127/bbda510a96c9335104cb825c0d7b8c8a.jpeg?w=1200&q=85&stamp=1794554476"
   },
   {
     "id": "S63",
@@ -1929,7 +2036,8 @@
     "is_primary": false,
     "vendor_key": null,
     "origin": "feed:cybersecurity-dive",
-    "added_at": "2026-11-12T16:17:57Z"
+    "added_at": "2026-11-12T16:17:57Z",
+    "image": ""
   },
   {
     "id": "S61",
