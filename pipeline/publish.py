@@ -6,7 +6,7 @@ from xml.etree import ElementTree as ET
 
 from .util import DOCS, parse_iso, save_json
 
-PUBLIC_FIELDS = ["url", "published", "category", "source", "sector", "title", "summary"]
+PUBLIC_FIELDS = ["url", "published", "category", "source", "sector", "title", "summary", "image"]
 
 
 def write_feed_json(stories: list[dict]) -> None:

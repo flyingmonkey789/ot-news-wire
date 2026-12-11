@@ -19,6 +19,8 @@ publishing:
   daily_cap: 20             # hard ceiling on new stories per day
   vendor_daily_cap: 3       # max stories per vendor/org per day
   feed_max_items: 500       # items kept in feed.json / feed.xml
+  images: true              # look up each story's share image (og:image) for the card layout
+  image_lookups_per_run: 60 # new image lookups per run (results are cached per story)
   max_age_hours: 48         # ignore items older than this (prevents backfill floods)
   group_window_hours: 72    # how far back to look when merging coverage of the same event
   # Preference order when picking the link for a grouped story.

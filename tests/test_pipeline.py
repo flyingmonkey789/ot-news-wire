@@ -63,6 +63,8 @@ domains:
     importlib.reload(pipeline.publish)
     importlib.reload(pipeline.review)
     importlib.reload(run)
+    import pipeline.images as images
+    monkeypatch.setattr(images, "fetch_image", lambda url: "https://img.example/a.jpg" if "acme" in url else "")
     monkeypatch.setattr(run, "resolve", lambda url, cache, session=None:
                         url.replace("https://news.google.com/rss/articles/", "https://resolved.example/"))
     return tmp_path, run
@@ -75,7 +77,8 @@ def test_end_to_end(repo):
     titles = [f["title"] for f in feed]
 
     # schema
-    assert feed and set(feed[0]) == {"url", "published", "category", "source", "sector", "title", "summary"}
+    assert feed and set(feed[0]) == {"url", "published", "category", "source", "sector", "title", "summary", "image"}
+    assert any(f["image"] for f in feed) and all(isinstance(f["image"], str) for f in feed)
     # prefilter: sports and phone news never reach the editor; webinar scores low
     assert not any("overtime" in t or "phone" in t or "webinar" in t for t in titles)
     # age filter

@@ -18,6 +18,7 @@ from . import github
 from .editor import Editor, summarize_pinned
 from .fetch import fetch_all
 from .gnews import resolve
+from .images import add_images
 from .publish import write_feed_json, write_feed_xml
 from .util import (CATEGORIES, DATA, domain_matches, domain_of, iso, load_json, load_yaml,
                    local_day, log, normalize_url, now_utc, parse_iso, save_json, title_key,
@@ -348,6 +349,10 @@ def main(argv=None) -> None:
         log(f"  − removed {before - len(stories)} blocklisted stories")
     stories.sort(key=lambda s: s["published"], reverse=True)
     stories = stories[: pub.get("feed_max_items", 500)]
+
+    # 7b. Share images for the card layout (cached per story; off with publishing.images: false)
+    if pub.get("images", True) and not args.dry_run:
+        add_images(stories, limit=pub.get("image_lookups_per_run", 60))
 
     # 8. Prune state
     seen_cut = now - timedelta(days=cfg["state"].get("seen_retention_days", 30))
