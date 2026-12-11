@@ -1,12 +1,23 @@
 [
   {
+    "url": "https://ceoeconomy.com/article/foreign-hackers-breached-us-cyber-command-networks-pentagon-halts-soft",
+    "published": "2026-12-10T22:13:07Z",
+    "category": "Incidents",
+    "source": "CEO Economy",
+    "sector": "Government",
+    "title": "Foreign hackers breached US Cyber Command networks, Pentagon halts software pipeline, NBC reports",
+    "summary": "NBC reports foreign hackers breached US Cyber Command networks and the Pentagon halted a software pipeline, an IT-focused government intrusion with limited OT impact reported.",
+    "image": "https://ceoeconomy.com/kr/img/ai-illust-security-3.jpg"
+  },
+  {
     "url": "https://industrialcyber.co/regulation-standards-and-compliance/uk-unveils-national-cyber-action-plan-to-counter-state-backed-cyberattacks-ransomware-and-emerging-ai-enabled-threats/",
     "published": "2026-12-10T15:25:47Z",
     "category": "Policy",
     "source": "Industrial Cyber",
     "sector": "Government",
     "title": "UK unveils National Cyber Action Plan to counter state-backed cyberattacks, ransomware and emerging AI-enabled threats",
-    "summary": "The UK government launched a National Cyber Action Plan with over 40 measures addressing state-backed attacks, ransomware and AI-enabled threats, relevant to critical infrastructure operators."
+    "summary": "The UK government launched a National Cyber Action Plan with over 40 measures addressing state-backed attacks, ransomware and AI-enabled threats, relevant to critical infrastructure operators.",
+    "image": "https://industrialcyber.co/wp-content/uploads/2022/12/2022.12.02-UK-proposes-NIS-regulations-to-regulate-MSPs-bring-about-incident-reporting-measures.jpg"
   },
   {
     "url": "https://www.tmcnet.com/news/2026/12/10/10494082.htm",
@@ -15,7 +26,8 @@
     "source": "TMCnet",
     "sector": "Cross-sector",
     "title": "Tosi Adds Passive Discovery to Help Critical Infrastructure Teams Know Their OT",
-    "summary": "Tosi added passive discovery to its OT platform, letting teams map industrial devices without installing new hardware."
+    "summary": "Tosi added passive discovery to its OT platform, letting teams map industrial devices without installing new hardware.",
+    "image": "https://mmx.prnewswire.com/media/MS2051278/Platform-Overview.jpg?id=OA3124056"
   },
   {
     "url": "https://www.newsworks.co.kr/en/articleView.html?idxno=906255",
@@ -24,7 +36,8 @@
     "source": "뉴스웍스",
     "sector": "Manufacturing",
     "title": "LG Energy Solution fully restarted after 87 hours…The remaining task is to restore disrupted production levels",
-    "summary": "LG Energy Solution restarted its operations after an 87-hour disruption from a cyberattack and is working to restore production levels."
+    "summary": "LG Energy Solution restarted its operations after an 87-hour disruption from a cyberattack and is working to restore production levels.",
+    "image": "https://cdn.newsworks.co.kr/news/photo/202612/906255_909097_4253.jpg"
   },
   {
     "url": "https://www.escudodigital.com/en/cybersecurity/portugal-hit-by-cyberattacks-targeting-justice-ministry-and-largest-water-utility.html",
@@ -33,7 +46,8 @@
     "source": "Escudo Digital",
     "sector": "Government",
     "title": "Portugal hit by cyberattacks targeting Justice Ministry and largest water utility",
-    "summary": "Portuguese Justice Ministry and the country's largest water utility were hit by cyberattacks, marking an incident affecting critical public infrastructure operators."
+    "summary": "Portuguese Justice Ministry and the country's largest water utility were hit by cyberattacks, marking an incident affecting critical public infrastructure operators.",
+    "image": "https://d3fkdmlbzjtjd3.cloudfront.net/articulos/articulos-98270.jpg"
   },
   {
     "url": "https://www.escudodigital.com/en/cybersecurity/uk-to-ban-public-sector-and-critical-infrastructure-from-paying-ransomware-demands.html",
@@ -42,7 +56,8 @@
     "source": "Escudo Digital",
     "sector": "Cross-sector",
     "title": "UK to ban public sector and critical infrastructure from paying ransomware demands",
-    "summary": "The UK plans to prohibit public sector bodies and critical infrastructure operators from paying ransomware demands, a policy shift with direct implications for OT operators facing extortion."
+    "summary": "The UK plans to prohibit public sector bodies and critical infrastructure operators from paying ransomware demands, a policy shift with direct implications for OT operators facing extortion.",
+    "image": "https://d3fkdmlbzjtjd3.cloudfront.net/articulos/articulos-98309.jpg"
   },
   {
     "url": "https://digg.com/ai/95q2sxg8",
@@ -51,7 +66,8 @@
     "source": "Digg",
     "sector": "Water",
     "title": "Dragos identifies simple, likely AI-assisted malware used in US water utility attacks",
-    "summary": "Dragos reports simple, likely AI-assisted malware used in the July attacks on US water utilities, giving defenders new indicators on the campaign."
+    "summary": "Dragos reports simple, likely AI-assisted malware used in the July attacks on US water utilities, giving defenders new indicators on the campaign.",
+    "image": ""
   },
   {
     "url": "https://t.co/JE8ti3yjH0",
@@ -60,7 +76,8 @@
     "source": "Howl.Link",
     "sector": "Manufacturing",
     "title": "TURNTAG Malware and STRUVITE: How Exposed Rockwell PLCs Triggered Automated OT Disruptions Across Critical Infrastructure + Video",
-    "summary": "Analysis links TURNTAG malware and STRUVITE to exposed Rockwell PLCs, with automated OT disruptions across critical infrastructure."
+    "summary": "Analysis links TURNTAG malware and STRUVITE to exposed Rockwell PLCs, with automated OT disruptions across critical infrastructure.",
+    "image": ""
   },
   {
     "url": "https://m.economictimes.com/news/international/world-news/uk-blames-iranian-state-actors-for-julys-industrial-cyberattack/articleshow/136602827.cms",
@@ -69,7 +86,8 @@
     "source": "The Economic Times",
     "sector": "Electric",
     "title": "UK blames Iranian state actors for July's industrial cyberattack",
-    "summary": "UK government attributes July's industrial cyberattack to Iranian state actors, a notable state attribution affecting critical infrastructure."
+    "summary": "UK government attributes July's industrial cyberattack to Iranian state actors, a notable state attribution affecting critical infrastructure.",
+    "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-245848,resizemode-75,msid-136602827/news/international/world-news/uk-blames-iranian-state-actors-for-julys-industrial-cyberattack.jpg"
   },
   {
     "url": "https://the420.in/uk-says-iran-likely-behind-global-industrial-cyberattack-in-july/",
@@ -78,7 +96,8 @@
     "source": "The 420.in",
     "sector": "Cross-sector",
     "title": "UK Says Iran Likely Behind Global Industrial Cyberattack in July",
-    "summary": "UK government attributes a July global industrial cyberattack to Iran, raising the threat level for industrial operators."
+    "summary": "UK government attributes a July global industrial cyberattack to Iran, raising the threat level for industrial operators.",
+    "image": ""
   },
   {
     "url": "https://wkzo.com/2026/12/09/hackers-behind-summer-water-utility-intrusions-used-automated-low-sophistication-malware-cybersecurity-firm-says/",
@@ -87,7 +106,8 @@
     "source": "WKZO",
     "sector": "Water",
     "title": "Hackers behind summer water utility intrusions used automated, low-sophistication malware, cybersecurity firm says",
-    "summary": "Security firm finds the hackers behind summer water utility intrusions used automated, low-sophistication malware."
+    "summary": "Security firm finds the hackers behind summer water utility intrusions used automated, low-sophistication malware.",
+    "image": "https://storage.googleapis.com/media.mwcradio.com/mimesis/2026-12/09/2026-12-09T162842Z_1_LYNXMPEMB81KH_RTROPTP_3_CYBERSECURITY-PHP.JPG"
   },
   {
     "url": "https://www.dragos.com/blog/turntag-ics-malware-struvite",
@@ -96,7 +116,8 @@
     "source": "Dragos",
     "sector": "Cross-sector",
     "title": "TURNTAG ICS Malware: What Dragos Recommends Asset Owners Look For and Do",
-    "summary": "Dragos details TURNTAG, a new ICS-focused malware targeting internet-exposed Rockwell PLCs, with detection and response guidance for asset owners."
+    "summary": "Dragos details TURNTAG, a new ICS-focused malware targeting internet-exposed Rockwell PLCs, with detection and response guidance for asset owners.",
+    "image": "https://dragos.brightspotcdn.com/dims4/default/a4e9460/2147483647/strip/true/crop/1120x630+0+0/resize/1440x810!/format/webp/quality/90/?url=https%3A%2F%2Fdragos-production-dragos.s3.us-west-2.amazonaws.com%2Fbrightspot%2F75%2F97%2Facece5ab4bc9bd521b3e01436c27%2Fdragos-turntag-landscape-social0-share-card.png"
   },
   {
     "url": "https://wisevoter.com/world/2026/12/09/hackers-compromise-industrial-devices-dragos-research",
@@ -105,7 +126,8 @@
     "source": "Wisevoter",
     "sector": "Cross-sector",
     "title": "Hackers Compromised Thousands of Industrial Devices in Two Dozen Countries, Dragos Says",
-    "summary": "Dragos reports attackers compromised thousands of industrial devices across two dozen countries."
+    "summary": "Dragos reports attackers compromised thousands of industrial devices across two dozen countries.",
+    "image": "https://images.highwise.com/media/tech_cybersecurity.jpg"
   },
   {
     "url": "https://wisevoter.com/world/us/2026/12/09/comptia-launches-secot-operational-technology-certification",
@@ -114,7 +136,8 @@
     "source": "Wisevoter",
     "sector": "Cross-sector",
     "title": "CompTIA Launches SecOT+, Its First Certification for Securing Operational Technology",
-    "summary": "CompTIA launched SecOT+, its first vendor-neutral certification focused on securing operational technology, aimed at closing the industrial workforce skills gap."
+    "summary": "CompTIA launched SecOT+, its first vendor-neutral certification focused on securing operational technology, aimed at closing the industrial workforce skills gap.",
+    "image": "https://images.highwise.com/stories/528052-1796819394293.jpg"
   },
   {
     "url": "https://industrialcyber.co/reports/cytur-identifies-growing-ransomware-risks-exposed-satellite-systems-network-segmentation-gaps-across-maritime/",
@@ -123,7 +146,8 @@
     "source": "Industrial Cyber",
     "sector": "Manufacturing",
     "title": "CYTUR identifies growing ransomware risks, exposed satellite systems, network segmentation gaps across maritime",
-    "summary": "CYTUR reports maritime ransomware attacks on shipping lines, ports and shipyards rose from 21 to 68 in 2026, with exposed satellite systems and segmentation gaps flagged."
+    "summary": "CYTUR reports maritime ransomware attacks on shipping lines, ports and shipyards rose from 21 to 68 in 2026, with exposed satellite systems and segmentation gaps flagged.",
+    "image": "https://industrialcyber.co/wp-content/uploads/2026/12/2026.12.08-CYTUR-identifies-growing-ransomware-risks-exposed-satellite-systems-network-segmentation-gaps-across-maritime.webp"
   },
   {
     "url": "https://www.konsulteer.com/article/rovisys-expands-nozomi-networks-partnership-for-industrial-cybersecurity",
@@ -132,7 +156,8 @@
     "source": "Konsulteer",
     "sector": "Cross-sector",
     "title": "RoviSys Expands Nozomi Networks Partnership for Industrial Cybersecurity",
-    "summary": "RoviSys expands its partnership with Nozomi Networks to deliver industrial cybersecurity services, adding OT monitoring options for industrial customers."
+    "summary": "RoviSys expands its partnership with Nozomi Networks to deliver industrial cybersecurity services, adding OT monitoring options for industrial customers.",
+    "image": "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/lovp_6zyd3yhke38a9888q30x65enba/8cd16e94292173b50436c56c74c70b59_1796135569987.png"
   },
   {
     "url": "https://www.tvcnews.tv/cyberattack-120km-h-winds-disrupt-south-africas-cape-town-port-threaten-fruit-exports/",
@@ -141,7 +166,8 @@
     "source": "TVC News",
     "sector": "Transportation",
     "title": "Cyberattack, 120km/h Winds Disrupt South Africa’s Cape Town Port, Threaten Fruit Exports",
-    "summary": "A cyberattack alongside severe winds disrupted operations at Cape Town port, raising risk to South African fruit export logistics."
+    "summary": "A cyberattack alongside severe winds disrupted operations at Cape Town port, raising risk to South African fruit export logistics.",
+    "image": "https://tvcnews.tv/wp-content/uploads/2026/12/Southy.jpg"
   },
   {
     "url": "https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders/",
@@ -150,7 +176,8 @@
     "source": "BleepingComputer",
     "sector": "Manufacturing",
     "title": "AGCO cyberattack disrupts manufacturing, delays customer orders",
-    "summary": "AGCO disclosed a cyberattack that disrupted manufacturing at its PTx precision agriculture business, delaying customer orders; the company reported it to the SEC."
+    "summary": "AGCO disclosed a cyberattack that disrupted manufacturing at its PTx precision agriculture business, delaying customer orders; the company reported it to the SEC.",
+    "image": "https://www.bleepstatic.com/content/hl-images/2026/12/08/agco.jpg"
   },
   {
     "url": "https://www.paloaltonetworks.com/blog/network-security/securing-critical-infrastructure-in-the-ai-era-a-deep-dive-into-our-newly-released-ot-security-capabilities/",
@@ -159,7 +186,8 @@
     "source": "Palo Alto Networks",
     "sector": "Cross-sector",
     "title": "Securing Critical Infrastructure in the AI Era: A Deep Dive into our Newly Released OT Security Capabilities",
-    "summary": "Palo Alto Networks has released new OT security capabilities for critical infrastructure, detailed in a deep-dive on AI-era protections."
+    "summary": "Palo Alto Networks has released new OT security capabilities for critical infrastructure, detailed in a deep-dive on AI-era protections.",
+    "image": "https://www.paloaltonetworks.com/blog/wp-content/uploads/2026/12/attackpath-230x135.png"
   },
   {
     "url": "https://dailycaller.com/2026/12/08/gm-lg-energy-solution-ultium-cells-warren-ohio-battery-plant-restarts-cyberattack/",
@@ -168,7 +196,8 @@
     "source": "The Daily Caller",
     "sector": "Manufacturing",
     "title": "Ohio Factory Whirs Back To Life After Cyberattack",
-    "summary": "An Ohio factory has resumed operations after a cyberattack, with no further operational details disclosed in the report."
+    "summary": "An Ohio factory has resumed operations after a cyberattack, with no further operational details disclosed in the report.",
+    "image": "https://images.dailycaller.com/image/width=1280,height=549,fit=cover,format=webp,f=auto/https://cdn01.dailycaller.com/wp-content/uploads/2023/02/GettyImages-1229209981.jpg"
   },
   {
     "url": "https://socprime.com/active-threats/neural-override-uses-ai-to-plan-attacks-against-scada-systems/",
@@ -177,7 +206,8 @@
     "source": "SOC Prime",
     "sector": "Electric",
     "title": "Neural Override AI RAT Targets SCADA Systems",
-    "summary": "A newly reported AI-enabled remote access trojan, Neural Override, targets SCADA systems, raising the threat level for industrial control environments."
+    "summary": "A newly reported AI-enabled remote access trojan, Neural Override, targets SCADA systems, raising the threat level for industrial control environments.",
+    "image": "https://socprime.com/wp-content/uploads/Image_bg-1.png"
   },
   {
     "url": "https://gbhackers.com/fbi-warns-of-artex-and-super-intelligence-driven-attacks/",
@@ -186,7 +216,8 @@
     "source": "GBHackers News",
     "sector": "Cross-sector",
     "title": "FBI Warns of ARTEX and Super Intelligence-Driven Attacks Targeting Critical Infrastructure",
-    "summary": "The FBI has warned of ARTEX and AI-driven attacks targeting critical infrastructure organizations."
+    "summary": "The FBI has warned of ARTEX and AI-driven attacks targeting critical infrastructure organizations.",
+    "image": ""
   },
   {
     "url": "https://www.vitallaw.com/news/house-bill-would-empower-epa-to-enforce-cyber-standards-for-water-wastewater-sectors/cspd015e20e3c6215a44afa44e76eb5d2a8dc4",
@@ -195,7 +226,8 @@
     "source": "VitalLaw.com",
     "sector": "Water",
     "title": "House Bill Would Empower EPA to Enforce Cyber Standards for Water, Wastewater Sectors (Dec 7, 2026)",
-    "summary": "A House bill would give EPA authority to enforce cybersecurity standards across the water and wastewater sectors, a proposed shift in federal oversight for utilities."
+    "summary": "A House bill would give EPA authority to enforce cybersecurity standards across the water and wastewater sectors, a proposed shift in federal oversight for utilities.",
+    "image": "https://images.lrus.wolterskluwer.com/cpr_topstoryimage_12072026_300x180.jpeg"
   },
   {
     "url": "https://www.executivegov.com/articles/ryan-mcarthur-dow-operational-technology-zero-trust",
@@ -204,7 +236,8 @@
     "source": "ExecutiveGov",
     "sector": "Government",
     "title": "DOW’s Ryan McArthur Outlines Hurdles in Securing Operational Technology",
-    "summary": "A Pentagon official outlines the challenges of securing operational technology across defense and industrial environments."
+    "summary": "A Pentagon official outlines the challenges of securing operational technology across defense and industrial environments.",
+    "image": ""
   },
   {
     "url": "https://businessjournaldaily.com/cyberattack-leaves-ultium-lordstown-plant-offline-survey-finds-steady-business-confidence/",
@@ -213,7 +246,8 @@
     "source": "Business Journal Daily",
     "sector": "Manufacturing",
     "title": "Cyberattack Leaves Ultium Lordstown Plant Offline; Survey Finds Steady Business Confidence",
-    "summary": "A cyberattack left the Ultium Lordstown battery plant offline, disrupting production operations."
+    "summary": "A cyberattack left the Ultium Lordstown battery plant offline, disrupting production operations.",
+    "image": ""
   },
   {
     "url": "https://finance.yahoo.com/technology/ai/articles/rockwell-automation-advances-secure-agentic-144800754.html",
@@ -222,7 +256,8 @@
     "source": "Yahoo Finance",
     "sector": "Manufacturing",
     "title": "Rockwell Automation Advances Secure Agentic AI With NVIDIA",
-    "summary": "Rockwell Automation announces secure agentic AI capabilities built with NVIDIA for industrial automation, a product-direction announcement relevant to OT security teams."
+    "summary": "Rockwell Automation announces secure agentic AI capabilities built with NVIDIA for industrial automation, a product-direction announcement relevant to OT security teams.",
+    "image": "https://s.yimg.com/lo/mysterio/api/f90108b4393c52edff1650e1dff92969bfaa3ab95bdf606ed1bd9c6e7a6db8d6/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fzacks.com%2Fc43cd6b24146e78eb6dd03c0794ba70e.jpg_up.jpg"
   },
   {
     "url": "https://www.utilitydive.com/news/iran-linked-hackers-renew-targeting-of-water-energy-utilities/876574/",
@@ -231,7 +266,8 @@
     "source": "Utility Dive",
     "sector": "Electric",
     "title": "U.S. energy utilities in crosshairs of Iran-linked hackers",
-    "summary": "Palo Alto Networks reports that CyberAv3ngers, linked to earlier attacks on US water utilities, has launched a new campaign targeting the energy sector."
+    "summary": "Palo Alto Networks reports that CyberAv3ngers, linked to earlier attacks on US water utilities, has launched a new campaign targeting the energy sector.",
+    "image": ""
   },
   {
     "url": "https://www.cpomagazine.com/cyber-security/uk-to-ban-ransomware-payments-for-public-sector-and-critical-infrastructure-mandate-incident-reporting/",
@@ -240,7 +276,8 @@
     "source": "CPO Magazine",
     "sector": "Cross-sector",
     "title": "UK to Ban Ransomware Payments for Public Sector and Critical Infrastructure, Mandate Incident Reporting",
-    "summary": "UK plans to ban ransomware payments by public sector bodies and critical infrastructure operators and mandate incident reporting."
+    "summary": "UK plans to ban ransomware payments by public sector bodies and critical infrastructure operators and mandate incident reporting.",
+    "image": ""
   },
   {
     "url": "https://wisevoter.com/world/2026/12/07/eu-cyber-resilience-act-reporting-takes-effect",
@@ -249,7 +286,8 @@
     "source": "Wisevoter",
     "sector": "Cross-sector",
     "title": "EU Cyber Resilience Act Reporting Duty Takes Effect",
-    "summary": "EU Cyber Resilience Act vulnerability and incident reporting obligations take effect, applying to manufacturers of connected products including industrial ones."
+    "summary": "EU Cyber Resilience Act vulnerability and incident reporting obligations take effect, applying to manufacturers of connected products including industrial ones.",
+    "image": "https://images.highwise.com/stories/507155-1796639091406.jpg"
   },
   {
     "url": "https://www.reuters.com/legal/litigation/cyberattacks-hamper-asia-inc-factory-floors-ipo-plans-2026-12-07/",
@@ -258,7 +296,8 @@
     "source": "Reuters",
     "sector": "Manufacturing",
     "title": "Cyberattacks hit global companies from factory floors to IPO",
-    "summary": "Roundup of cyberattacks hitting global companies, including factory operations and listings plans."
+    "summary": "Roundup of cyberattacks hitting global companies, including factory operations and listings plans.",
+    "image": ""
   },
   {
     "url": "https://www.mk.co.kr/en/it/12228113",
@@ -267,7 +306,8 @@
     "source": "매일경제",
     "sector": "Manufacturing",
     "title": "From Japan’s Asahi to the UK’s Jaguar...Manufacturing Becomes ‘Hacker Targets’ Worldwide",
-    "summary": "Overview of cyberattacks on manufacturers including Asahi and Jaguar, framing factories as targets."
+    "summary": "Overview of cyberattacks on manufacturers including Asahi and Jaguar, framing factories as targets.",
+    "image": "https://pimg.mk.co.kr/news/cms/202612/08/20261208_01160103000001_L00.jpg"
   },
   {
     "url": "https://industrialcyber.co/reports/mirai-botnet-command-injection-and-decade-old-flaws-drive-attacks-on-industrial-iot-devices-zscaler-finds/",
@@ -276,7 +316,8 @@
     "source": "Industrial Cyber",
     "sector": "Cross-sector",
     "title": "Mirai botnet, command injection and decade-old flaws drive attacks on industrial IoT devices, Zscaler finds",
-    "summary": "Zscaler ThreatLabz data shows Mirai botnet activity and command injection flaws driving attacks on industrial IoT devices."
+    "summary": "Zscaler ThreatLabz data shows Mirai botnet activity and command injection flaws driving attacks on industrial IoT devices.",
+    "image": "https://industrialcyber.co/wp-content/uploads/2026/12/2026.12.07-Mirai-botnet-command-injection-and-decade-old-flaws-drive-attacks-on-industrial-IoT-devices-Zscaler-finds.webp"
   },
   {
     "url": "https://industrialcyber.co/critical-infrastructure/australias-cisc-steps-up-soci-act-enforcement-warns-critical-infrastructure-operators-of-regulatory-action/",
@@ -285,7 +326,8 @@
     "source": "Industrial Cyber",
     "sector": "Cross-sector",
     "title": "Australia’s CISC steps up SOCI Act enforcement, warns critical infrastructure operators of regulatory action",
-    "summary": "Australia's Critical Infrastructure Security Centre is increasing SOCI Act compliance enforcement and warning operators of regulatory action."
+    "summary": "Australia's Critical Infrastructure Security Centre is increasing SOCI Act compliance enforcement and warning operators of regulatory action.",
+    "image": "https://industrialcyber.co/wp-content/uploads/2026/12/2023.04.04-Australia-proposes-reform-to-aviation-maritime-transport-security-settings-seeks-industry-feedback.webp"
   },
   {
     "url": "https://industrialcyber.co/reports/adaptive-malware-supply-chain-compromises-and-removable-media-attacks-expose-ot-security-weaknesses-sans-finds/",
@@ -294,7 +336,8 @@
     "source": "Industrial Cyber",
     "sector": "Cross-sector",
     "title": "Adaptive malware, supply chain compromises and removable media attacks expose OT security weaknesses, SANS finds",
-    "summary": "SANS survey of ICS professionals reports adaptive malware, supply chain compromises and removable media attacks against OT environments."
+    "summary": "SANS survey of ICS professionals reports adaptive malware, supply chain compromises and removable media attacks against OT environments.",
+    "image": "https://industrialcyber.co/wp-content/uploads/2026/12/2026.12.07-Adaptive-malware-supply-chain-compromises-and-removable-media-attacks-expose-OT-security-weaknesses-SANS-finds.webp"
   },
   {
     "url": "https://www.asiae.co.kr/en/article/enterprise-CEO/2026120710471246816",
@@ -303,7 +346,8 @@
     "source": "아시아경제",
     "sector": "Manufacturing",
     "title": "LG Energy Solution: \"Global Production Halted Worldwide by Cyberattack\" (Updated)",
-    "summary": "LG Energy Solution reports a cyberattack halted production at all its sites worldwide, with restart timing unclear."
+    "summary": "LG Energy Solution reports a cyberattack halted production at all its sites worldwide, with restart timing unclear.",
+    "image": "https://cphoto.asiae.co.kr/listimglink/1/2026120713585936958_1796619538.jpg"
   },
   {
     "url": "https://informat.ro/en/international/transnet-declares-force-majeure-after-cyberattack-151236",
@@ -312,7 +356,8 @@
     "source": "Informat.ro",
     "sector": "Transportation",
     "title": "Major cyberattack in South Africa / State-owned port operator Transnet declared force majeure after five container terminals were paralyzed",
-    "summary": "State-owned port operator Transnet declared force majeure after a cyberattack paralyzed five container terminals, disrupting South African freight logistics."
+    "summary": "State-owned port operator Transnet declared force majeure after a cyberattack paralyzed five container terminals, disrupting South African freight logistics.",
+    "image": ""
   },
   {
     "url": "https://www.israeldefense.co.il/en/node/73676",
@@ -321,7 +366,8 @@
     "source": "Israel Defense",
     "sector": "Government",
     "title": "Pentagon Pushes Cybersecurity for Weapon Systems and Critical Infrastructure",
-    "summary": "Pentagon initiative pushes stronger cybersecurity requirements for weapon systems and critical infrastructure, signaling tighter federal expectations for defense-linked industrial assets."
+    "summary": "Pentagon initiative pushes stronger cybersecurity requirements for weapon systems and critical infrastructure, signaling tighter federal expectations for defense-linked industrial assets.",
+    "image": "https://www.israeldefense.co.il/sites/default/files/2026-12/c_73645_0.jpg"
   },
   {
     "url": "https://www.ynetnews.com/tech-and-digital/article/rk7qg4ml7e",
@@ -330,7 +376,8 @@
     "source": "Ynetnews",
     "sector": "Cross-sector",
     "title": "Iranian hackers integrate AI into cyberattacks targeting critical infrastructure in the West",
-    "summary": "Iranian hackers are reported to be integrating AI tools into attacks on Western critical infrastructure, extending the ongoing campaign against water and energy systems."
+    "summary": "Iranian hackers are reported to be integrating AI tools into attacks on Western critical infrastructure, extending the ongoing campaign against water and energy systems.",
+    "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2021/11/08/rkv48uUwt/rkv48uUwt_0_0_850_479_0_large.jpg"
   },
   {
     "url": "https://news.lavx.hu/article/fbi-warns-hackers-use-autonomous-ai-frameworks-against-government-and-critical-infrastructure",
@@ -339,7 +386,8 @@
     "source": "news.lavx.hu",
     "sector": "Cross-sector",
     "title": "FBI Warns Hackers Use Autonomous AI Frameworks Against Government and Critical Infrastructure",
-    "summary": "The FBI warns that attackers are using autonomous AI frameworks against government and critical infrastructure organizations since at least October, with human operators directing the automated intrusion steps."
+    "summary": "The FBI warns that attackers are using autonomous AI frameworks against government and critical infrastructure organizations since at least October, with human operators directing the automated intrusion steps.",
+    "image": "https://news.lavx.hu/api/media/file/fbi-warns-hackers-use-autonomous-ai-frameworks-against-government-and-critical-infrastructure_gen_1796537486021-1200x630.jpg"
   },
   {
     "url": "https://gbhackers.com/critical-plc2shell-vulnerability/",
@@ -348,7 +396,8 @@
     "source": "GBHackers News",
     "sector": "Manufacturing",
     "title": "Critical PLC2Shell Vulnerability Lets Hackers Take Control of Industrial PLCs Without Authentication",
-    "summary": "A critical unauthenticated flaw in PLC2Shell affects industrial PLCs, allowing attackers to take control without credentials; defenders should check exposure and patch status."
+    "summary": "A critical unauthenticated flaw in PLC2Shell affects industrial PLCs, allowing attackers to take control without credentials; defenders should check exposure and patch status.",
+    "image": ""
   },
   {
     "url": "https://www.helpnetsecurity.com/2026/12/04/sans-ot-security-ai-threats-report/",
@@ -357,7 +406,8 @@
     "source": "Help Net Security",
     "sector": "Cross-sector",
     "title": "AI has ended the assumption that an obscure OT device is a safe one",
-    "summary": "SANS 2026 survey finds internet-reachable OT devices are a growing initial attack vector, with 39% reporting automated scanning and exploitation of exposed OT devices."
+    "summary": "SANS 2026 survey finds internet-reachable OT devices are a growing initial attack vector, with 39% reporting automated scanning and exploitation of exposed OT devices.",
+    "image": "https://img.helpnetsecurity.com/wp-content/uploads/2026/07/28092757/ot-critical-infrastructure-1500.webp"
   },
   {
     "url": "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html",
@@ -366,7 +416,8 @@
     "source": "The Hacker News",
     "sector": "Cross-sector",
     "title": "Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password",
-    "summary": "A critical unauthenticated remote code execution flaw in CODESYS Control runtime affects PLCs from many manufacturers, with 13 of 26 affected products having fixes available."
+    "summary": "A critical unauthenticated remote code execution flaw in CODESYS Control runtime affects PLCs from many manufacturers, with 13 of 26 affected products having fixes available.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEix8Ig7r0TqBGEuWxq9zvl9R_J_6uk11m1PtHoA8dUTyszn_U7G7rrWmvfdeKln900CYbjGFh_oJ4KFr_YObq87Ype9_9uA0SMA-FRJO31xec54M6nrzdK901ZFRlE6y6751ohY3J5wfxz2oEmPVGP2ckobpP0Sh5mRlbfAUyrpJaPHvXgzqkmYoP9MpQY/s1600/plc2shell.jpg"
   },
   {
     "url": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html",
@@ -375,7 +426,8 @@
     "source": "The Hacker News",
     "sector": "Cross-sector",
     "title": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
-    "summary": "The UK will ban ransomware payments by public sector bodies and critical infrastructure operators, with mandatory attack reporting planned for large and medium businesses."
+    "summary": "The UK will ban ransomware payments by public sector bodies and critical infrastructure operators, with mandatory attack reporting planned for large and medium businesses.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgZQqU6b1iqH4-VsBg1RwK7oAiQBbY9bg-TBfZK5xFCoEUTtqwgYYjvaCtKNs6gysNk3vwi_-G7mzsNXWhlaaN331jcfPby9oHoTpFThFyk31cgbxd9EQ47L6LdIzZgEBmVOXSr4T_szYFQiBKK4lw-Yvo0UnT62kwwhyXwNeT4hYyPDrBCkeplDkK2exgL/s1600/uk-ransomware.png"
   },
   {
     "url": "https://www.cybersecuritydive.com/news/foxconn-cyberattack-threat-actor-breach-claim/876277/",
@@ -384,7 +436,8 @@
     "source": "Cybersecurity Dive",
     "sector": "Manufacturing",
     "title": "Foxconn confirms cyberattack following threat actor breach claim",
-    "summary": "Foxconn confirmed a cyberattack after a threat actor claimed a breach, stating no material impact on operations or finances."
+    "summary": "Foxconn confirmed a cyberattack after a threat actor claimed a breach, stating no material impact on operations or finances.",
+    "image": ""
   },
   {
     "url": "https://www.prnewswire.com/news-releases/rovisys-and-nozomi-networks-partner-to-strengthen-industrial-cybersecurity-302955774.html",
@@ -393,7 +446,8 @@
     "source": "PR Newswire",
     "sector": "Cross-sector",
     "title": "RoviSys and Nozomi Networks Partner to Strengthen Industrial Cybersecurity",
-    "summary": "RoviSys and Nozomi Networks announced a partnership to strengthen industrial cybersecurity for customers."
+    "summary": "RoviSys and Nozomi Networks announced a partnership to strengthen industrial cybersecurity for customers.",
+    "image": ""
   },
   {
     "url": "https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html",
@@ -402,7 +456,8 @@
     "source": "The Hacker News",
     "sector": "Water",
     "title": "Iran-Linked Hackers Escalate Campaign Targeting U.S. and U.K. Water and Energy Systems",
-    "summary": "Unit 42 links a pro-Iranian cluster, TGR-STA-1128 (also Cyber Av3ngers), to a sustained campaign against internet-exposed ICS in U.S. and U.K. water, wastewater and energy organizations."
+    "summary": "Unit 42 links a pro-Iranian cluster, TGR-STA-1128 (also Cyber Av3ngers), to a sustained campaign against internet-exposed ICS in U.S. and U.K. water, wastewater and energy organizations.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi04wGsOJTMIwKTOmQH5by1t0x9TzcdnaQ6X6eYV332OTXq7HI5GbANSatMxd73imbuFQsIFFY0epLe4_3ePSzAYbTM6WoAHWrgBJs5kAMuHWua3M-HcD_N21k5KcC2xB_wAwP15R9WV4KEGasR5SYKxOyUPmhcqBpuEAexCTg4FyngLQSXov-ajiwVufKk/s1600/iran-hackers.png"
   },
   {
     "url": "https://www.cybersecuritydive.com/news/cyberattacks-ai-linux-critical-infrastructure-microsoft/876150/",
@@ -411,7 +466,8 @@
     "source": "Cybersecurity Dive",
     "sector": "Cross-sector",
     "title": "Attackers use AI to target Linux systems at key firms",
-    "summary": "Reports that attackers are using AI to target Linux systems at major firms, with the OS widely deployed in critical infrastructure."
+    "summary": "Reports that attackers are using AI to target Linux systems at major firms, with the OS widely deployed in critical infrastructure.",
+    "image": ""
   },
   {
     "url": "https://therecord.media/russia-kyiv-cyberattack-electricity",
@@ -420,7 +476,8 @@
     "source": "The Record",
     "sector": "Electric",
     "title": "Russian hackers target Kyiv electric utility website amid widespread power outages",
-    "summary": "Russian hackers targeted the website of Kyiv's electricity distributor during prolonged outages, disrupting a customer-facing service used to navigate blackouts."
+    "summary": "Russian hackers targeted the website of Kyiv's electricity distributor during prolonged outages, disrupting a customer-facing service used to navigate blackouts.",
+    "image": "https://cms.therecord.media/uploads/Kyiv_electricity_1_a6d92e2c6f.jpg"
   },
   {
     "url": "https://unit42.paloaltonetworks.com/neural-override-ai-telegram-rat/",
@@ -429,7 +486,8 @@
     "source": "Unit 42",
     "sector": "Cross-sector",
     "title": "Neural Override: The Evolution of a Python RAT That Uses AI to Plan Its Own Attacks and Target SCADA Systems",
-    "summary": "Unit 42 analyzes Neural Override, an AI-assisted Python RAT that runs ransomware, DDoS and credential theft and includes SCADA-targeting commands, raising the threat to industrial environments."
+    "summary": "Unit 42 analyzes Neural Override, an AI-assisted Python RAT that runs ransomware, DDoS and credential theft and includes SCADA-targeting commands, raising the threat to industrial environments.",
+    "image": "https://unit42.paloaltonetworks.com/wp-content/uploads/2026/12/AdobeStock_799983387-1-1-scaled.jpg"
   },
   {
     "url": "https://en.ilsole24ore.com/art/the-us-is-investigating-cyber-attacks-on-lng-carriers-AJxvquTC",
@@ -438,7 +496,8 @@
     "source": "Il Sole 24 ORE",
     "sector": "Oil & Gas",
     "title": "The United States is investigating cyber attacks on LNG tankers",
-    "summary": "Reports say US authorities are investigating cyber attacks against LNG tankers, a potential operational disruption to energy shipping."
+    "summary": "Reports say US authorities are investigating cyber attacks against LNG tankers, a potential operational disruption to energy shipping.",
+    "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/11/27/Immagini/Ritagli/Imagoeconomica_2663228-U87742520377wKO-1440x752@IlSole24Ore-Web.jpg?r=1170x507"
   },
   {
     "url": "https://industrialcyber.co/critical-infrastructure/us-army-cisa-outline-five-step-framework-to-strengthen-defense-infrastructure-resilience-against-cyber-threats/",
@@ -447,7 +506,8 @@
     "source": "Industrial Cyber",
     "sector": "Government",
     "title": "US Army, CISA outline five-step framework to strengthen defense infrastructure resilience against cyber threats",
-    "summary": "The US Army and seven federal agencies released a defense critical infrastructure guide, offering protection guidance for critical infrastructure operators."
+    "summary": "The US Army and seven federal agencies released a defense critical infrastructure guide, offering protection guidance for critical infrastructure operators.",
+    "image": "https://industrialcyber.co/wp-content/uploads/2025/05/CISA-Advisory-left.webp"
   },
   {
     "url": "https://industrialcyber.co/cisa/cisa-warns-agentic-offensive-frameworks-accelerate-cyber-intrusions-urging-stronger-defenses-across-critical-infrastructure/",
@@ -456,7 +516,8 @@
     "source": "Industrial Cyber",
     "sector": "Cross-sector",
     "title": "CISA warns agentic offensive frameworks accelerate cyber intrusions, urging stronger defenses across critical infrastructure",
-    "summary": "CISA reports numerous AI-enabled attacks against US government and critical infrastructure systems, raising the urgency of AI-related defenses for OT operators."
+    "summary": "CISA reports numerous AI-enabled attacks against US government and critical infrastructure systems, raising the urgency of AI-related defenses for OT operators.",
+    "image": "https://industrialcyber.co/wp-content/uploads/2026/07/CISA-global-partners.webp"
   },
   {
     "url": "https://waterfall-security.com/ot-insights-center/ot-cybersecurity-insights-center/13-ways-to-break-secure-ot-remote-access/",
@@ -465,7 +526,8 @@
     "source": "Waterfall Security",
     "sector": "Cross-sector",
     "title": "13 Ways to Break Secure OT Remote Access",
-    "summary": "Waterfall Security walks through 13 attacks against the four secure OT remote access architectures in common use, comparing how each holds up."
+    "summary": "Waterfall Security walks through 13 attacks against the four secure OT remote access architectures in common use, comparing how each holds up.",
+    "image": "https://waterfall-security.com/wp-content/uploads/2026/12/13-ways-sra-ebook-banner-1920.webp"
   },
   {
     "url": "https://www.nozominetworks.com/blog/ai-enabled-attacks-against-switzerland-what-agentic-tools-like-artex-mean-for-critical-infrastructure",
@@ -474,7 +536,8 @@
     "source": "Nozomi Networks",
     "sector": "Cross-sector",
     "title": "AI-Enabled Attacks Against Switzerland: What Agentic Tools Like ARTEX Mean for Critical Infrastructure",
-    "summary": "CISA and partner agencies warn that attackers are using agentic offensive frameworks such as ARTEX, Cairn and PentAGI against government and critical infrastructure, and publish defensive guidance."
+    "summary": "CISA and partner agencies warn that attackers are using agentic offensive frameworks such as ARTEX, Cairn and PentAGI against government and critical infrastructure, and publish defensive guidance.",
+    "image": "https://cdn.prod.website-files.com/645a45d56fc4750d4edd96fe/6b118070fc0d364bc68cf240_2026-AI-agents-used-against-CH_FEATURED.webp"
   },
   {
     "url": "https://industrialcyber.co/critical-infrastructure/peninsula-energy-cyber-incident-disrupts-wyoming-uranium-operations-as-osaki-electric-prepares-staged-production-restart/",
@@ -483,7 +546,8 @@
     "source": "Industrial Cyber",
     "sector": "Manufacturing",
     "title": "Peninsula Energy cyber incident disrupts Wyoming uranium operations as Osaki Electric prepares staged production restart",
-    "summary": "Peninsula Energy reports a cybersecurity incident that disrupted operations at its Lance uranium project in Wyoming, delaying a staged production restart."
+    "summary": "Peninsula Energy reports a cybersecurity incident that disrupted operations at its Lance uranium project in Wyoming, delaying a staged production restart.",
+    "image": "https://industrialcyber.co/wp-content/uploads/2026/12/2026.12.01-Peninsula-Energy-cyber-incident-disrupts-Wyoming-uranium-operations-as-Osaki-Electric-prepares-staged-production-restart.webp"
   },
   {
     "url": "https://wisevoter.com/world/2026/12/01/waterfall-cloudcomputing-msf-ot-security-partnership",
@@ -492,7 +556,8 @@
     "source": "Wisevoter",
     "sector": "Cross-sector",
     "title": "Waterfall, Cloudcomputing, MSF Partner on OT Security",
-    "summary": "Waterfall Security, Cloudcomputing and MSF announce a European partnership to protect OT networks across critical infrastructure."
+    "summary": "Waterfall Security, Cloudcomputing and MSF announce a European partnership to protect OT networks across critical infrastructure.",
+    "image": "https://images.highwise.com/media/tech_cybersecurity.jpg"
   },
   {
     "url": "https://unit42.paloaltonetworks.com/cyberav3ngers-ics-attacks/",
@@ -501,7 +566,8 @@
     "source": "Unit 42",
     "sector": "Water",
     "title": "The Evolution of CyberAv3ngers Water and Wastewater Systems Targeting",
-    "summary": "Unit 42 analyzes the evolution of a CyberAv3ngers campaign targeting internet-exposed industrial control systems in water and wastewater systems."
+    "summary": "Unit 42 analyzes the evolution of a CyberAv3ngers campaign targeting internet-exposed industrial control systems in water and wastewater systems.",
+    "image": "https://unit42.paloaltonetworks.com/wp-content/uploads/2026/11/08_Cybercrime_Category_1920x900-1.jpg"
   },
   {
     "url": "https://www.scworld.com/brief/booba-ransomware-spreads-from-water-plant-to-local-government-network",
@@ -510,7 +576,8 @@
     "source": "SC Media",
     "sector": "Water",
     "title": "Booba ransomware spreads from water plant to local government network",
-    "summary": "Booba ransomware reportedly moved from a water treatment plant into a local government network, showing how OT-adjacent intrusions can spread into municipal IT."
+    "summary": "Booba ransomware reportedly moved from a water treatment plant into a local government network, showing how OT-adjacent intrusions can spread into municipal IT.",
+    "image": "https://files.cyberriskalliance.com/wp-content/uploads/2024/12/121724_water_treatment_plant.jpg"
   },
   {
     "url": "https://industrialcyber.co/threats-attacks/japans-economic-security-law-draws-on-isa-iec-62443-to-strengthen-cybersecurity-oversight-of-critical-infrastructure/",
@@ -519,7 +586,8 @@
     "source": "Industrial Cyber",
     "sector": "Cross-sector",
     "title": "Japan’s economic security law draws on ISA/IEC 62443 to strengthen cybersecurity oversight of critical infrastructure",
-    "summary": "Japan's Economic Security Promotion Act draws on ISA/IEC 62443 to set cybersecurity oversight expectations for critical infrastructure operators."
+    "summary": "Japan's Economic Security Promotion Act draws on ISA/IEC 62443 to set cybersecurity oversight expectations for critical infrastructure operators.",
+    "image": "https://industrialcyber.co/wp-content/uploads/2026/11/2026.11.30-Japans-economic-security-law-draws-on-ISA-IEC-62443-to-strengthen-cybersecurity-oversight-of-critical-infrastructure.webp"
   },
   {
     "url": "https://www.quiverquant.com/news/Representative+George+Whitesides+introduces+H.R.+11127%3A+Cyber+Resilience+for+Critical+Infrastructure+Act",
@@ -528,7 +596,8 @@
     "source": "Quiver Quantitative",
     "sector": "Cross-sector",
     "title": "Representative George Whitesides introduces H.R. 11127: Cyber Resilience for Critical Infrastructure Act",
-    "summary": "US Representative George Whitesides introduced H.R. 11127, the Cyber Resilience for Critical Infrastructure Act, proposing new cybersecurity requirements for critical infrastructure operators."
+    "summary": "US Representative George Whitesides introduced H.R. 11127, the Cyber Resilience for Critical Infrastructure Act, proposing new cybersecurity requirements for critical infrastructure operators.",
+    "image": "https://www.quiverquant.com/images/W000830_congress.png"
   },
   {
     "url": "https://www.socialnetlink.org/2026/11/27/senegal-law-2026-20-critical-information-infrastructure-digital-security/",
@@ -537,7 +606,8 @@
     "source": "socialnetlink.org",
     "sector": "Cross-sector",
     "title": "Senegal: Law 2026-20 on critical infrastructure published",
-    "summary": "Senegal published Law 2026-20 on critical infrastructure, establishing a national legal framework for protecting critical infrastructure operators."
+    "summary": "Senegal published Law 2026-20 on critical infrastructure, establishing a national legal framework for protecting critical infrastructure operators.",
+    "image": null
   },
   {
     "url": "https://safety4sea.com/cyberattack-disrupts-port-of-santos-it-systems-for-nearly-two-weeks/",
@@ -546,7 +616,8 @@
     "source": "safety4sea",
     "sector": "Transportation",
     "title": "Cyberattack disrupts Port of Santos IT systems for nearly two weeks",
-    "summary": "A cyberattack disrupted IT systems at the Port of Santos in Brazil for nearly two weeks, showing operational spillover risk at a major port."
+    "summary": "A cyberattack disrupted IT systems at the Port of Santos in Brazil for nearly two weeks, showing operational spillover risk at a major port.",
+    "image": null
   },
   {
     "url": "https://www.thelec.net/news/articleView.html?idxno=15992",
@@ -555,7 +626,8 @@
     "source": "THE ELEC, Korea Electronics Industry Media",
     "sector": "Manufacturing",
     "title": "Nozomi Networks, POSCO DX Partner on OT Security",
-    "summary": "Nozomi Networks and POSCO DX announced a partnership to deliver OT security, a tie-up between an OT security vendor and an industrial services provider."
+    "summary": "Nozomi Networks and POSCO DX announced a partnership to deliver OT security, a tie-up between an OT security vendor and an industrial services provider.",
+    "image": null
   },
   {
     "url": "https://industrialcyber.co/threats-attacks/booba-ransomware-spreads-from-us-water-treatment-plant-to-local-government-network-exposing-it-ot-network-security-gap/",
@@ -564,7 +636,8 @@
     "source": "Industrial Cyber",
     "sector": "Water",
     "title": "Booba ransomware spreads from US water treatment plant to local government network, exposing IT/OT network security gap",
-    "summary": "Booba ransomware hit an East Coast water treatment plant in November and spread to a local government network, exposing IT/OT segmentation gaps."
+    "summary": "Booba ransomware hit an East Coast water treatment plant in November and spread to a local government network, exposing IT/OT segmentation gaps.",
+    "image": null
   },
   {
     "url": "https://industrialcyber.co/regulation-standards-and-compliance/bsi-publishes-first-standards-supporting-eu-cyber-resilience-act-gives-manufacturers-product-security-risk-framework/",
@@ -573,7 +646,8 @@
     "source": "Industrial Cyber",
     "sector": "Cross-sector",
     "title": "BSI publishes first standards supporting EU Cyber Resilience Act, gives manufacturers product security risk framework",
-    "summary": "BSI published the first standards supporting the EU Cyber Resilience Act, giving manufacturers a product security risk framework."
+    "summary": "BSI published the first standards supporting the EU Cyber Resilience Act, giving manufacturers a product security risk framework.",
+    "image": null
   },
   {
     "url": "https://gulfbusiness.com/en/2026/saudi-arabia/saudi-arabias-jazan-refinery-attacked-by-houthis-coalition-destroys-missile-launch-platform/",
@@ -582,7 +656,8 @@
     "source": "Gulf Business",
     "sector": "Oil & Gas",
     "title": "Saudi Arabia’s Jazan refinery attacked by Houthis, coalition destroys missile launch platform",
-    "summary": "Houthi missile attack reportedly struck Saudi Arabia's Jazan refinery, with coalition forces destroying a missile launch platform in response; a direct attack on energy infrastructure."
+    "summary": "Houthi missile attack reportedly struck Saudi Arabia's Jazan refinery, with coalition forces destroying a missile launch platform in response; a direct attack on energy infrastructure.",
+    "image": null
   },
   {
     "url": "https://themachinemaker.com/news/yokogawa-launches-oprex-universal-autonomous-control-system-r1-01-for-process-automation/",
@@ -591,7 +666,8 @@
     "source": "Machine Maker",
     "sector": "Manufacturing",
     "title": "Yokogawa Launches OpreX Universal Autonomous Control System R1.01 for Process Automation",
-    "summary": "Yokogawa released OpreX Universal Autonomous Control System R1.01 for process automation plants, an automation product update rather than a security capability."
+    "summary": "Yokogawa released OpreX Universal Autonomous Control System R1.01 for process automation plants, an automation product update rather than a security capability.",
+    "image": null
   },
   {
     "url": "https://mlq.ai/news/minimax-systems-opened-secret-links-in-ai-prompts-dragos-researcher-says/",
@@ -600,7 +676,8 @@
     "source": "MLQ.ai",
     "sector": "Cross-sector",
     "title": "MiniMax systems opened secret links in AI prompts, Dragos researcher says",
-    "summary": "A Dragos researcher reports that MiniMax systems exposed secret links embedded in AI prompts, a finding relevant to securing AI-enabled industrial workflows."
+    "summary": "A Dragos researcher reports that MiniMax systems exposed secret links embedded in AI prompts, a finding relevant to securing AI-enabled industrial workflows.",
+    "image": null
   },
   {
     "url": "https://www.einpresswire.com/article/959164279/president-trump-unleashes-whole-of-government-effort-to-protect-america-s-critical-infrastructure",
@@ -609,7 +686,8 @@
     "source": "EIN Presswire",
     "sector": "Government",
     "title": "President Trump Unleashes Whole-of-Government Effort to Protect America’s Critical Infrastructure",
-    "summary": "The US administration launched a nationwide cybersecurity overhaul aimed at protecting critical infrastructure, with operator-facing implications still to be defined."
+    "summary": "The US administration launched a nationwide cybersecurity overhaul aimed at protecting critical infrastructure, with operator-facing implications still to be defined.",
+    "image": null
   },
   {
     "url": "https://mlq.ai/news/kyoei-steel-says-a-cyberattack-hit-its-vinton-steel-mill-in-texas/",
@@ -618,7 +696,8 @@
     "source": "MLQ.ai",
     "sector": "Manufacturing",
     "title": "Kyoei Steel says a cyberattack hit its Vinton Steel mill in Texas",
-    "summary": "Kyoei Steel reports a cyberattack disrupted its Vinton Steel mill in Texas, with the company confirming the incident affected the facility."
+    "summary": "Kyoei Steel reports a cyberattack disrupted its Vinton Steel mill in Texas, with the company confirming the incident affected the facility.",
+    "image": null
   },
   {
     "url": "https://securityaffairs.com/204004/hacking/switzerland-confirms-first-ai-agent-cyberattacks-on-local-organisations.html",
@@ -627,7 +706,8 @@
     "source": "Security Affairs",
     "sector": "Cross-sector",
     "title": "Switzerland Confirms First AI-Agent Cyberattacks on Local Organisations",
-    "summary": "Switzerland's NCSC reports its first cyberattacks carried out with AI agents against Swiss organisations, including critical infrastructure, and urges patching internet-facing systems within 24 hours."
+    "summary": "Switzerland's NCSC reports its first cyberattacks carried out with AI agents against Swiss organisations, including critical infrastructure, and urges patching internet-facing systems within 24 hours.",
+    "image": null
   },
   {
     "url": "https://mlq.ai/news/man-indicted-over-june-explosion-at-a-mesa-substation-that-powers-nearby-data-centers-including-apples/",
@@ -636,7 +716,8 @@
     "source": "MLQ.ai",
     "sector": "Electric",
     "title": "Man indicted over June explosion at a Mesa substation that powers nearby data centers, including Apple's",
-    "summary": "A man has been indicted over a June explosion at a Mesa substation that powers nearby data centers, a physical attack on grid infrastructure."
+    "summary": "A man has been indicted over a June explosion at a Mesa substation that powers nearby data centers, a physical attack on grid infrastructure.",
+    "image": null
   },
   {
     "url": "https://www.darkreading.com/cyberattacks-data-breaches/latin-america-cyberattacks-ports-pipelines-manufacturing",
@@ -645,7 +726,8 @@
     "source": "Dark Reading",
     "sector": "Cross-sector",
     "title": "Latin America Sees Cyberattacks on Ports, Pipelines & Manufacturing",
-    "summary": "Regional roundup reports cyberattacks affecting a Brazilian port, an Argentine pipeline and manufacturers in Latin America, highlighting growing industrial exposure."
+    "summary": "Regional roundup reports cyberattacks affecting a Brazilian port, an Argentine pipeline and manufacturers in Latin America, highlighting growing industrial exposure.",
+    "image": null
   },
   {
     "url": "https://natlawreview.com/article/circia-final-rule-nears-completion-prepare-now-new-cyber-incident-reporting",
@@ -654,7 +736,8 @@
     "source": "The National Law Review",
     "sector": "Cross-sector",
     "title": "CIRCIA Final Rule Nears Completion: Prepare Now for New Cyber Incident Reporting Requirements",
-    "summary": "CISA's final rule implementing CIRCIA cyber incident reporting requirements is nearing completion, which will require critical infrastructure operators to report incidents on a set schedule."
+    "summary": "CISA's final rule implementing CIRCIA cyber incident reporting requirements is nearing completion, which will require critical infrastructure operators to report incidents on a set schedule.",
+    "image": null
   },
   {
     "url": "https://thehackernews.com/2026/11/iran-aligned-volant-manticore-uses-ipfs.html",
@@ -663,7 +746,8 @@
     "source": "The Hacker News",
     "sector": "Government",
     "title": "Iran-Aligned Volant Manticore Uses IPFS-Based KuboShell Backdoor in Espionage Campaigns",
-    "summary": "Iran-aligned group Volant Manticore was documented using an IPFS-based backdoor, KuboShell, against telecom, aviation and critical infrastructure targets in Cyprus."
+    "summary": "Iran-aligned group Volant Manticore was documented using an IPFS-based backdoor, KuboShell, against telecom, aviation and critical infrastructure targets in Cyprus.",
+    "image": null
   },
   {
     "url": "https://industrialcyber.co/threats-attacks/osaki-electric-ransomware-attack-disrupts-smart-meter-production-raising-supplier-continuity-concerns-across-asia-pacific/",
@@ -672,7 +756,8 @@
     "source": "Industrial Cyber",
     "sector": "Electric",
     "title": "Osaki Electric ransomware attack disrupts smart meter production, raising supplier continuity concerns across Asia-Pacific",
-    "summary": "A ransomware attack disrupted smart meter production at Osaki Electric in Japan, according to an OT-ISAC report, raising supply continuity concerns across Asia-Pacific."
+    "summary": "A ransomware attack disrupted smart meter production at Osaki Electric in Japan, according to an OT-ISAC report, raising supply continuity concerns across Asia-Pacific.",
+    "image": null
   },
   {
     "url": "https://www.securityweek.com/elecbrakes-bluetooth-vulnerabilities-expose-trailers-to-forced-braking/",
@@ -681,7 +766,8 @@
     "source": "SecurityWeek",
     "sector": "Cross-sector",
     "title": "Elecbrakes Bluetooth Vulnerabilities Expose Trailers to Forced Braking",
-    "summary": "Critical Bluetooth flaws in Elecbrakes trailer brake controllers could let a nearby attacker force braking, creating crash risk."
+    "summary": "Critical Bluetooth flaws in Elecbrakes trailer brake controllers could let a nearby attacker force braking, creating crash risk.",
+    "image": null
   },
   {
     "url": "https://www.securityweek.com/peninsula-energy-halts-trading-after-cyber-incident-hits-us-uranium-mine/",
@@ -690,7 +776,8 @@
     "source": "SecurityWeek",
     "sector": "Oil & Gas",
     "title": "Peninsula Energy Halts Trading After Cyber Incident Hits US Uranium Mine",
-    "summary": "Peninsula Energy halted trading after a cyber incident at its Wyoming uranium project temporarily affected operations."
+    "summary": "Peninsula Energy halted trading after a cyber incident at its Wyoming uranium project temporarily affected operations.",
+    "image": null
   },
   {
     "url": "https://cybersecuritynews.com/suzlon-energy-cyberattack/",
@@ -699,7 +786,8 @@
     "source": "CyberSecurityNews",
     "sector": "Cross-sector",
     "title": "Suzlon Energy Cyberattack – Company Confirms Critical Infrastructure Operational",
-    "summary": "Suzlon Energy confirmed a cyberattack and said its critical infrastructure remained operational."
+    "summary": "Suzlon Energy confirmed a cyberattack and said its critical infrastructure remained operational.",
+    "image": null
   },
   {
     "url": "https://industrialcyber.co/news/emerson-databricks-target-it-ot-data-gap-through-native-integration-of-industrial-data-fabric-with-enterprise-ai-platform/",
@@ -708,7 +796,8 @@
     "source": "Industrial Cyber",
     "sector": "Manufacturing",
     "title": "Emerson, Databricks target IT/OT data gap through native integration of industrial data fabric with enterprise AI platform",
-    "summary": "Emerson and Databricks announced a collaboration linking industrial data fabric with an enterprise AI platform to make OT data AI-ready."
+    "summary": "Emerson and Databricks announced a collaboration linking industrial data fabric with an enterprise AI platform to make OT data AI-ready.",
+    "image": null
   },
   {
     "url": "https://www.ynetnews.com/article/ryfh00ug17x",
@@ -717,7 +806,8 @@
     "source": "Ynetnews",
     "sector": "Oil & Gas",
     "title": "Report: Iran suspected in wave of cyberattacks on dozens of oil and gas tankers as US investigates",
-    "summary": "Reports suggest Iran may be behind a wave of cyberattacks on dozens of oil and gas tankers, with a US investigation underway; details remain unconfirmed."
+    "summary": "Reports suggest Iran may be behind a wave of cyberattacks on dozens of oil and gas tankers, with a US investigation underway; details remain unconfirmed.",
+    "image": null
   },
   {
     "url": "https://mlq.ai/news/army-publishes-a-guide-for-bases-to-plan-with-local-utilities-on-defending-critical-infrastructure/",
@@ -726,7 +816,8 @@
     "source": "MLQ.ai",
     "sector": "Government",
     "title": "Army publishes a guide for bases to plan with local utilities on defending critical infrastructure",
-    "summary": "The US Army published a guide helping military bases coordinate with local utilities to defend shared critical infrastructure."
+    "summary": "The US Army published a guide helping military bases coordinate with local utilities to defend shared critical infrastructure.",
+    "image": null
   },
   {
     "url": "https://manufacturingdigital.com/news/manufacturing-ransomware-attacks-climb-to-876-in-q3",
@@ -735,7 +826,8 @@
     "source": "Manufacturing Digital",
     "sector": "Manufacturing",
     "title": "Dragos: Manufacturing Ransomware Attacks Climb to 876 in Q3",
-    "summary": "Dragos reports manufacturing ransomware attacks rose to 876 in Q3, highlighting sustained targeting of industrial producers."
+    "summary": "Dragos reports manufacturing ransomware attacks rose to 876 in Q3, highlighting sustained targeting of industrial producers.",
+    "image": null
   },
   {
     "url": "https://www.dragos.com/blog/mtsa-risk-management",
@@ -744,7 +836,8 @@
     "source": "Dragos",
     "sector": "Water",
     "title": "The Patch You Didn’t Apply: MTSA’s Risk Management Requirement",
-    "summary": "Dragos analyzes the Maritime Transportation Security Act's risk management requirement and the consequences of unapplied patches for covered facilities."
+    "summary": "Dragos analyzes the Maritime Transportation Security Act's risk management requirement and the consequences of unapplied patches for covered facilities.",
+    "image": null
   },
   {
     "url": "https://cybermagazine.com/news/dragos-industrial-ransomware-attacks-rise-11-qilin-leads",
@@ -753,7 +846,8 @@
     "source": "Cyber Magazine",
     "sector": "Cross-sector",
     "title": "Dragos: Industrial Ransomware Attacks Rise 11% Led by Qilin",
-    "summary": "Dragos reports industrial ransomware attacks rose 11% year over year, with the Qilin group the most active, highlighting growing pressure on industrial operators."
+    "summary": "Dragos reports industrial ransomware attacks rose 11% year over year, with the Qilin group the most active, highlighting growing pressure on industrial operators.",
+    "image": null
   },
   {
     "url": "https://www.hstoday.us/subject-matter-areas/critical-infrastructure/doe-laboratories-turning-to-ai-to-secure-electric-grid/",
@@ -762,7 +856,8 @@
     "source": "Homeland Security Today",
     "sector": "Electric",
     "title": "DOE, Laboratories Turning to AI to Secure Electric Grid",
-    "summary": "The US Department of Energy and national laboratories are applying AI tools to defend the electric grid, a government initiative relevant to utility defenders."
+    "summary": "The US Department of Energy and national laboratories are applying AI tools to defend the electric grid, a government initiative relevant to utility defenders.",
+    "image": null
   },
   {
     "url": "https://mlq.ai/news/dragos-finds-attackers-inside-three-ai-inference-providers-and-resellers-reading-customer-prompts/",
@@ -771,7 +866,8 @@
     "source": "MLQ.ai",
     "sector": "Cross-sector",
     "title": "Dragos finds attackers inside three AI inference providers and resellers reading customer prompts",
-    "summary": "Dragos reports attackers inside three AI inference providers and resellers reading customer prompts, a new risk for OT teams using hosted AI tools."
+    "summary": "Dragos reports attackers inside three AI inference providers and resellers reading customer prompts, a new risk for OT teams using hosted AI tools.",
+    "image": null
   },
   {
     "url": "https://www.hindustantimes.com/world-news/us-news/illinois-investigates-apparent-cyberattack-on-algonquin-dam-on-fox-river-101795231315136.html",
@@ -780,7 +876,8 @@
     "source": "Hindustan Times",
     "sector": "Water",
     "title": "Illinois investigates apparent cyberattack on Algonquin Dam on Fox River | Hindustan Times",
-    "summary": "Illinois authorities are investigating an apparent cyberattack on the Algonquin Dam on the Fox River, a water-control asset that raises concern for OT defenders at dams and waterways."
+    "summary": "Illinois authorities are investigating an apparent cyberattack on the Algonquin Dam on the Fox River, a water-control asset that raises concern for OT defenders at dams and waterways.",
+    "image": null
   },
   {
     "url": "https://finance.biggo.com/news/db4145b7-bcef-4f84-af4f-bdb481f1c80d",
@@ -789,7 +886,8 @@
     "source": "BigGo Finance",
     "sector": "Electric",
     "title": "Japan's Osaki Electric Industries hit by ransomware via VPN authentication flaw; smart meter production halted",
-    "summary": "Osaki Electric Industries, a Japanese electrical equipment maker, suffered ransomware via a VPN authentication flaw, halting smart meter production."
+    "summary": "Osaki Electric Industries, a Japanese electrical equipment maker, suffered ransomware via a VPN authentication flaw, halting smart meter production.",
+    "image": null
   },
   {
     "url": "https://industrialcyber.co/reports/federal-cybersecurity-gaps-leave-us-food-supply-vulnerable-to-ransomware-and-operational-disruptions-gao-warns/",
@@ -798,7 +896,8 @@
     "source": "Industrial Cyber",
     "sector": "Government",
     "title": "Federal cybersecurity gaps leave US food supply vulnerable to ransomware and operational disruptions, GAO warns",
-    "summary": "GAO report finds federal cybersecurity efforts for the food and agriculture sector have gaps, leaving food supply exposed to ransomware and operational disruption."
+    "summary": "GAO report finds federal cybersecurity efforts for the food and agriculture sector have gaps, leaving food supply exposed to ransomware and operational disruption.",
+    "image": null
   },
   {
     "url": "https://industrialcyber.co/reports/intel-471-exposes-ransomware-groups-iabs-targeting-manufacturing-and-automotive-supply-chains/",
@@ -807,7 +906,8 @@
     "source": "Industrial Cyber",
     "sector": "Manufacturing",
     "title": "Intel 471 exposes ransomware groups, IABs targeting manufacturing and automotive supply chains",
-    "summary": "Intel 471 report says manufacturing and automotive supply chains remain prime targets for ransomware groups and initial access brokers."
+    "summary": "Intel 471 report says manufacturing and automotive supply chains remain prime targets for ransomware groups and initial access brokers.",
+    "image": null
   },
   {
     "url": "https://www.thefastmode.com/investments-and-expansions/51506-belden-expands-industrial-networking-portfolio-with-new-ot-security-and-resilience-solutions",
@@ -816,7 +916,8 @@
     "source": "The Fast Mode",
     "sector": "Cross-sector",
     "title": "Belden Expands Industrial Networking Portfolio with New OT Security and Resilience Solutions",
-    "summary": "Belden expands its industrial networking portfolio with new OT security and resilience products."
+    "summary": "Belden expands its industrial networking portfolio with new OT security and resilience products.",
+    "image": null
   },
   {
     "url": "https://iotbusinessnews.com/2026/11/19/forescout-uses-ai-to-uncover-99-vulnerabilities-in-embedded-networking-software/",
@@ -825,7 +926,8 @@
     "source": "IoT Business News",
     "sector": "Cross-sector",
     "title": "Forescout Uses AI to Uncover 99 Vulnerabilities in Embedded Networking Software",
-    "summary": "Forescout reports it used AI-assisted vulnerability hunting to find 99 flaws in embedded networking software, a research result relevant to industrial device makers."
+    "summary": "Forescout reports it used AI-assisted vulnerability hunting to find 99 flaws in embedded networking software, a research result relevant to industrial device makers.",
+    "image": null
   },
   {
     "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-323-02",
@@ -834,7 +936,8 @@
     "source": "CISA",
     "sector": "Cross-sector",
     "title": "Elecbrakes EB2, VM1, ELBC2000",
-    "summary": "Elecbrakes EB2, VM1 and ELBC2000 trailer brake controllers have three vulnerabilities (CVSS 9.6) allowing takeover of brakes and firmware; CISA advisory published."
+    "summary": "Elecbrakes EB2, VM1 and ELBC2000 trailer brake controllers have three vulnerabilities (CVSS 9.6) allowing takeover of brakes and firmware; CISA advisory published.",
+    "image": null
   },
   {
     "url": "https://industrialcyber.co/reports/attackiq-reports-that-iranian-hackers-leverage-contractors-and-shared-access-to-expand-attacks-on-critical-infrastructure/",
@@ -843,7 +946,8 @@
     "source": "Industrial Cyber",
     "sector": "Government",
     "title": "AttackIQ reports that Iranian hackers leverage contractors and shared access to expand attacks on critical infrastructure",
-    "summary": "AttackIQ mapped 20 Iranian state-sponsored threat groups and their ties to government institutions, highlighting contractor and shared-access routes into critical infrastructure."
+    "summary": "AttackIQ mapped 20 Iranian state-sponsored threat groups and their ties to government institutions, highlighting contractor and shared-access routes into critical infrastructure.",
+    "image": null
   },
   {
     "url": "https://industrialcyber.co/reports/claroty-finds-65000-consumer-devices-connected-to-critical-infrastructure-networks-exposing-ot-segmentation-gaps/",
@@ -852,7 +956,8 @@
     "source": "Industrial Cyber",
     "sector": "Healthcare",
     "title": "Claroty finds 65,000 consumer devices connected to critical infrastructure networks, exposing OT segmentation gaps",
-    "summary": "Claroty research finds consumer devices such as game consoles and Teslas sitting on hospital and factory OT networks, often outside segmentation controls."
+    "summary": "Claroty research finds consumer devices such as game consoles and Teslas sitting on hospital and factory OT networks, often outside segmentation controls.",
+    "image": null
   },
   {
     "url": "https://www.nozominetworks.com/blog/firmware-archaeology-toolset-ai-assisted-methodology-from-encrypted-firmware-to-a-0-click-rce",
@@ -861,7 +966,8 @@
     "source": "Nozomi Networks",
     "sector": "Cross-sector",
     "title": "Firmware Archaeology Toolset: AI-assisted Methodology From Encrypted Firmware to a 0-click RCE",
-    "summary": "Nozomi Networks published research on an AI-assisted method that moves from encrypted firmware to a zero-click remote code execution flaw, relevant to embedded industrial device security."
+    "summary": "Nozomi Networks published research on an AI-assisted method that moves from encrypted firmware to a zero-click remote code execution flaw, relevant to embedded industrial device security.",
+    "image": null
   },
   {
     "url": "https://industrialcyber.co/news/barry-wehmiller-kasm-technologies-partner-to-secure-remote-access-across-manufacturing-ot-environments/",
@@ -870,7 +976,8 @@
     "source": "Industrial Cyber",
     "sector": "Manufacturing",
     "title": "Barry-Wehmiller, Kasm Technologies partner to secure remote access across manufacturing OT environments",
-    "summary": "Barry-Wehmiller Design Group and Kasm Technologies partnered to integrate Kasm for OT secure remote access into the DG360 manufacturing platform."
+    "summary": "Barry-Wehmiller Design Group and Kasm Technologies partnered to integrate Kasm for OT secure remote access into the DG360 manufacturing platform.",
+    "image": null
   },
   {
     "url": "https://finance.biggo.com/news/edfc6082-a032-421a-812d-1919e89e04ee",
@@ -879,7 +986,8 @@
     "source": "BigGo Finance",
     "sector": "Cross-sector",
     "title": "NRI Secure launches service to assess OT environment attack resilience without halting equipment",
-    "summary": "NRI Secure launched a service that assesses attack resilience of OT environments without halting equipment, addressing a gap in live OT testing."
+    "summary": "NRI Secure launched a service that assesses attack resilience of OT environments without halting equipment, addressing a gap in live OT testing.",
+    "image": null
   },
   {
     "url": "https://www.thelec.net/news/articleView.html?idxno=15672",
@@ -888,7 +996,8 @@
     "source": "THE ELEC, Korea Electronics Industry Media",
     "sector": "Cross-sector",
     "title": "66 Zero-Day Vulnerabilities Found in TCP/IP Stacks Used in Critical Infrastructure",
-    "summary": "Researchers reported 66 zero-day vulnerabilities in TCP/IP stacks used in critical infrastructure equipment, raising concern for OT device exposure."
+    "summary": "Researchers reported 66 zero-day vulnerabilities in TCP/IP stacks used in critical infrastructure equipment, raising concern for OT device exposure.",
+    "image": null
   },
   {
     "url": "https://industrialcyber.co/utilities-energy-power-water-waste/equinor-thwarts-cyberattack-as-separate-intrusion-at-skagerak-energi-raises-concerns-across-norways-energy-sector/",
@@ -897,7 +1006,8 @@
     "source": "Industrial Cyber",
     "sector": "Oil & Gas",
     "title": "Equinor thwarts cyberattack as separate intrusion at Skagerak Energi raises concerns across Norway’s energy sector",
-    "summary": "Equinor says it is responding to an ongoing cyberattack on some IT systems, with oil and gas production unaffected."
+    "summary": "Equinor says it is responding to an ongoing cyberattack on some IT systems, with oil and gas production unaffected.",
+    "image": null
   },
   {
     "url": "https://www.machinery-market.co.uk/news/43879/Mitsubishi-Electric-and-Nozomi-join-forces-on-cybersecurity",
@@ -906,7 +1016,8 @@
     "source": "Machinery Market",
     "sector": "Cross-sector",
     "title": "Mitsubishi Electric and Nozomi join forces on cybersecurity",
-    "summary": "Mitsubishi Electric and Nozomi Networks announced a cybersecurity partnership for industrial systems."
+    "summary": "Mitsubishi Electric and Nozomi Networks announced a cybersecurity partnership for industrial systems.",
+    "image": null
   },
   {
     "url": "https://cxotoday.com/cybersecurity/irgc-unit-shahid-kaveh-cyberav3ngers-connects-u-s-water-plc-attacks-to-french-supermarket-sabotage-check-point-research/",
@@ -915,7 +1026,8 @@
     "source": "CXOToday.com",
     "sector": "Water",
     "title": "IRGC Unit Shahid Kaveh (CyberAv3ngers) Connects U.S. Water PLC Attacks to French Supermarket Sabotage: Check Point Research",
-    "summary": "Check Point Research links IRGC-affiliated CyberAv3ngers activity against U.S. water PLCs to a French supermarket sabotage, expanding attribution of a state-linked OT campaign."
+    "summary": "Check Point Research links IRGC-affiliated CyberAv3ngers activity against U.S. water PLCs to a French supermarket sabotage, expanding attribution of a state-linked OT campaign.",
+    "image": null
   },
   {
     "url": "https://www.prnewswire.com/news-releases/nozomi-networks-lands-co-development-project-with-lockheed-martin-to-strengthen-cybersecurity-for-government-and-defense-environments-302939296.html",
@@ -924,7 +1036,8 @@
     "source": "PR Newswire",
     "sector": "Government",
     "title": "Nozomi Networks Lands Co-Development Project with Lockheed Martin to Strengthen Cybersecurity for Government and Defense Environments",
-    "summary": "Nozomi Networks and Lockheed Martin launch a co-development project to strengthen cybersecurity for government and defense operational environments."
+    "summary": "Nozomi Networks and Lockheed Martin launch a co-development project to strengthen cybersecurity for government and defense operational environments.",
+    "image": null
   },
   {
     "url": "https://industrialcyber.co/industrial-cyber-attacks/fbi-warns-hackers-weaponizing-artex-ai-framework-to-automate-attacks-on-energy-manufacturing-telecom/",
@@ -933,7 +1046,8 @@
     "source": "Industrial Cyber",
     "sector": "Cross-sector",
     "title": "FBI warns hackers weaponizing ARTEX AI framework to automate attacks on energy, manufacturing, telecom",
-    "summary": "The FBI FLASH advisory warns that attackers are using the open-source ARTEX AI framework to automate attacks on energy, manufacturing and telecom organizations."
+    "summary": "The FBI FLASH advisory warns that attackers are using the open-source ARTEX AI framework to automate attacks on energy, manufacturing and telecom organizations.",
+    "image": null
   },
   {
     "url": "https://industrialcyber.co/reports/dragos-finds-industrial-ransomware-attacks-rose-11-in-q3-2026-with-manufacturing-accounting-for-69-of-victims/",
@@ -942,7 +1056,8 @@
     "source": "Industrial Cyber",
     "sector": "Cross-sector",
     "title": "Dragos finds industrial ransomware attacks rose 11% in Q3 2026, with manufacturing accounting for 69% of victims",
-    "summary": "Dragos reports 20 ransomware incidents affecting Australian industrial organizations in Q3 2026, highlighting persistent ransomware pressure on OT-dependent operators."
+    "summary": "Dragos reports 20 ransomware incidents affecting Australian industrial organizations in Q3 2026, highlighting persistent ransomware pressure on OT-dependent operators.",
+    "image": null
   },
   {
     "url": "https://www.cdomagazine.tech/us-federal-news-bureau/white-house-ai-task-force-urges-liability-protections-for-cyber-incident-reporting-at-critical-infrastructure-firms",
@@ -951,7 +1066,8 @@
     "source": "CDO Magazine",
     "sector": "Cross-sector",
     "title": "White House AI Task Force Urges Liability Protections for Cyber Incident Reporting at Critical Infrastructure Firms",
-    "summary": "A White House AI task force recommends liability protections for critical infrastructure firms that report cyber incidents, a policy question affecting OT operators' disclosure decisions."
+    "summary": "A White House AI task force recommends liability protections for critical infrastructure firms that report cyber incidents, a policy question affecting OT operators' disclosure decisions.",
+    "image": null
   },
   {
     "url": "https://www.actuia.com/en/news/frances-nis-2-law-what-is-locked-in-before-the-17-november-vote/",
@@ -960,7 +1076,8 @@
     "source": "ActuIA",
     "sector": "Cross-sector",
     "title": "France's NIS 2 law: what is locked in before the 17 November vote",
-    "summary": "France's parliament votes on NIS 2 transposition law on 17 November, setting binding cybersecurity obligations for essential and important entities."
+    "summary": "France's parliament votes on NIS 2 transposition law on 17 November, setting binding cybersecurity obligations for essential and important entities.",
+    "image": null
   },
   {
     "url": "https://industrialcyber.co/control-device-security/vulncheck-finds-14-vulnerabilities-in-copeland-xweb-evo-refrigeration-systems-two-exploited-in-the-wild/",
@@ -969,7 +1086,8 @@
     "source": "Industrial Cyber",
     "sector": "Building Automation",
     "title": "VulnCheck finds 14 vulnerabilities in Copeland XWEB EVO refrigeration systems, two exploited in the wild",
-    "summary": "VulnCheck disclosed 14 flaws in Copeland XWEB EVO refrigeration controllers, with two already targeted by threat actors."
+    "summary": "VulnCheck disclosed 14 flaws in Copeland XWEB EVO refrigeration controllers, with two already targeted by threat actors.",
+    "image": null
   },
   {
     "url": "https://technologymagazine.com/news/forescout-research-shows-how-ai-accelerates-ot-bug-discovery",
@@ -978,7 +1096,8 @@
     "source": "Technology Magazine",
     "sector": "Cross-sector",
     "title": "Forescout Research Shows How AI Accelerates OT Bug Discovery",
-    "summary": "Forescout research examines how AI tools are accelerating discovery of vulnerabilities in OT products."
+    "summary": "Forescout research examines how AI tools are accelerating discovery of vulnerabilities in OT products.",
+    "image": null
   },
   {
     "url": "https://securityaffairs.com/203085/cyber-crime/german-military-grounds-quantum-systems-drones-following-reported-cyberattack.html",
@@ -987,7 +1106,8 @@
     "source": "Security Affairs",
     "sector": "Government",
     "title": "German Military Grounds Quantum Systems Drones Following Reported Cyberattack",
-    "summary": "German defense drone maker Quantum Systems confirmed a late-October cyberattack that disrupted operations, with reports pointing to a malicious software update; the German military grounded its drones."
+    "summary": "German defense drone maker Quantum Systems confirmed a late-October cyberattack that disrupted operations, with reports pointing to a malicious software update; the German military grounded its drones.",
+    "image": null
   },
   {
     "url": "https://thehackernews.com/2026/11/bo-team-exploits-log4shell-in-vmware.html",
@@ -996,7 +1116,8 @@
     "source": "The Hacker News",
     "sector": "Manufacturing",
     "title": "BO Team Exploits Log4Shell in VMware vCenter, Compromises Russian Firm's Code-Signing Server",
-    "summary": "Kaspersky ICS CERT documented a months-long BO Team compromise of a Russian software developer's build and code-signing infrastructure, using Log4Shell in VMware vCenter."
+    "summary": "Kaspersky ICS CERT documented a months-long BO Team compromise of a Russian software developer's build and code-signing infrastructure, using Log4Shell in VMware vCenter.",
+    "image": null
   },
   {
     "url": "https://industrialcyber.co/reports/ai-tears-through-legacy-tcp-ip-stacks-exposing-vulnerabilities-across-critical-infrastructure-ot-and-iot-devices/",
@@ -1005,7 +1126,8 @@
     "source": "Industrial Cyber",
     "sector": "Cross-sector",
     "title": "AI tears through legacy TCP/IP stacks, exposing vulnerabilities across critical infrastructure, OT and IoT devices",
-    "summary": "Forescout's Vedere Labs reports AI-assisted analysis sped up examination of legacy TCP/IP stacks, exposing flaws affecting critical infrastructure, OT and IoT devices."
+    "summary": "Forescout's Vedere Labs reports AI-assisted analysis sped up examination of legacy TCP/IP stacks, exposing flaws affecting critical infrastructure, OT and IoT devices.",
+    "image": null
   },
   {
     "url": "https://albaniandailynews.com/news/albania-proposes-cybersecurity-fines-of-up-to-10-million-lek-for-critical-infrastructure-operators",
@@ -1014,7 +1136,8 @@
     "source": "Albanian Daily News",
     "sector": "Government",
     "title": "Albania Proposes Cybersecurity Fines of Up to 10 Million Lek for Critical Infrastructure Operators",
-    "summary": "Albania has proposed fines of up to 10 million lek for critical infrastructure operators that fail cybersecurity obligations, adding enforcement pressure on operators in the country."
+    "summary": "Albania has proposed fines of up to 10 million lek for critical infrastructure operators that fail cybersecurity obligations, adding enforcement pressure on operators in the country.",
+    "image": null
   },
   {
     "url": "https://industrialcyber.co/threats-attacks/sans-2026-survey-finds-sharp-rise-in-ics-ot-cyber-incidents-slower-detection-more-severe-operational-impacts/",
@@ -1023,7 +1146,8 @@
     "source": "Industrial Cyber",
     "sector": "Cross-sector",
     "title": "SANS 2026 survey finds sharp rise in ICS/OT cyber incidents, slower detection, more severe operational impacts",
-    "summary": "SANS 2026 State of ICS/OT Security survey reports 34% of respondents had a cyber incident, with slower detection and more severe operational impacts, highlighting rising OT risk."
+    "summary": "SANS 2026 State of ICS/OT Security survey reports 34% of respondents had a cyber incident, with slower detection and more severe operational impacts, highlighting rising OT risk.",
+    "image": null
   },
   {
     "url": "https://www.pravda.com.ua/eng/news/2026/11/13/8062653/",
@@ -1032,7 +1156,8 @@
     "source": "Українська правда",
     "sector": "Manufacturing",
     "title": "German drone manufacturer Quantum Systems supplying Ukraine suffers cyberattack",
-    "summary": "German drone maker Quantum Systems, which supplies Ukraine, reportedly suffered a cyberattack, with details of operational impact not yet confirmed."
+    "summary": "German drone maker Quantum Systems, which supplies Ukraine, reportedly suffered a cyberattack, with details of operational impact not yet confirmed.",
+    "image": null
   },
   {
     "url": "https://www.cybersecuritydive.com/news/ai-vulnerabilities-critical-infrastructure-embedded-software/874499/",
@@ -1041,7 +1166,8 @@
     "source": "Cybersecurity Dive",
     "sector": "Cross-sector",
     "title": "AI found widespread IoT vulnerabilities more quickly and cheaply than humans could",
-    "summary": "Reported research found AI tools discovered widespread IoT vulnerabilities faster and cheaper than human researchers, highlighting weaknesses in critical infrastructure devices."
+    "summary": "Reported research found AI tools discovered widespread IoT vulnerabilities faster and cheaper than human researchers, highlighting weaknesses in critical infrastructure devices.",
+    "image": null
   },
   {
     "url": "https://www.helpnetsecurity.com/2026/11/12/cairn-autonomous-ai-cyberattacks/",
@@ -1050,7 +1176,8 @@
     "source": "Help Net Security",
     "sector": "Cross-sector",
     "title": "Attackers breached 10 organizations with an open-source AI pentest framework",
-    "summary": "Unit 42 reports Chinese-speaking attackers used the open-source AI pentest framework Cairn to breach at least 10 organizations, several in semiconductor and defense supply chains."
+    "summary": "Unit 42 reports Chinese-speaking attackers used the open-source AI pentest framework Cairn to breach at least 10 organizations, several in semiconductor and defense supply chains.",
+    "image": null
   },
   {
     "url": "https://www.controlengeurope.com/article/225053/Mitsubishi-Electric-and-Nozomi-Networks-team-up-to-deliver-cybersecurity-solutions-to-OT-and-IoT-environments.aspx",
@@ -1059,7 +1186,8 @@
     "source": "Control Engineering Europe",
     "sector": "Cross-sector",
     "title": "Mitsubishi Electric and Nozomi Networks team up to deliver cybersecurity solutions to OT and IoT environments",
-    "summary": "Mitsubishi Electric and Nozomi Networks announced a partnership to deliver combined cybersecurity solutions for OT and IoT environments."
+    "summary": "Mitsubishi Electric and Nozomi Networks announced a partnership to deliver combined cybersecurity solutions for OT and IoT environments.",
+    "image": null
   },
   {
     "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-316-04",
@@ -1068,7 +1196,8 @@
     "source": "CISA",
     "sector": "Cross-sector",
     "title": "Siemens RUGGEDCOM APE1808",
-    "summary": "Siemens advisory says RUGGEDCOM APE1808 is affected by a critical Node2Shell flaw (CVE-2026-111497, CVSS 9.8) inherited from the Node.js Brotli decoder, with mitigations pending."
+    "summary": "Siemens advisory says RUGGEDCOM APE1808 is affected by a critical Node2Shell flaw (CVE-2026-111497, CVSS 9.8) inherited from the Node.js Brotli decoder, with mitigations pending.",
+    "image": null
   },
   {
     "url": "https://informationsecuritybuzz.com/industrial-cyber-incidents-surge-sans/",
@@ -1077,7 +1206,8 @@
     "source": "Information Security Buzz",
     "sector": "Cross-sector",
     "title": "Industrial cyber incidents surge as SANS survey exposes serious recovery gaps",
-    "summary": "A SANS survey reports rising industrial cyber incidents and significant gaps in recovery readiness among industrial organizations."
+    "summary": "A SANS survey reports rising industrial cyber incidents and significant gaps in recovery readiness among industrial organizations.",
+    "image": null
   },
   {
     "url": "https://logos-pres.md/en/news/cyber-attacks-on-critical-infrastructure-will-be-punished-more-severely/",
@@ -1086,7 +1216,8 @@
     "source": "logos-pres.md",
     "sector": "Government",
     "title": "Moldova Plans Harsher Penalties for Cyberattacks on Critical Infrastructure",
-    "summary": "Moldova plans harsher penalties for cyberattacks on critical infrastructure, a legislative move that could affect operators' compliance obligations."
+    "summary": "Moldova plans harsher penalties for cyberattacks on critical infrastructure, a legislative move that could affect operators' compliance obligations.",
+    "image": null
   },
   {
     "url": "https://industrialcyber.co/ai/cloud-range-ot-cyber-readiness-assessment-targets-it-ot-coordination-incident-response-gaps-in-industrial-operations/",
@@ -1095,7 +1226,8 @@
     "source": "Industrial Cyber",
     "sector": "Cross-sector",
     "title": "Cloud Range OT Cyber Readiness Assessment targets IT-OT coordination, incident response gaps in industrial operations",
-    "summary": "Cloud Range released a free 28-question assessment to help industrial organizations find gaps in IT-OT coordination and incident response."
+    "summary": "Cloud Range released a free 28-question assessment to help industrial organizations find gaps in IT-OT coordination and incident response.",
+    "image": null
   },
   {
     "url": "https://www.interiordaily.com/article/9892116/cyberattack-shuts-down-three-swedish-furniture-factories/",
@@ -1104,7 +1236,8 @@
     "source": "InteriorDaily",
     "sector": "Manufacturing",
     "title": "Cyberattack shuts down three Swedish furniture factories",
-    "summary": "A cyberattack forced three Swedish furniture factories to shut down, disrupting production operations."
+    "summary": "A cyberattack forced three Swedish furniture factories to shut down, disrupting production operations.",
+    "image": null
   },
   {
     "url": "https://www.bleepingcomputer.com/news/security/hackers-plant-gsocket-on-linux-servers-for-persistent-access/",
@@ -1113,7 +1246,8 @@
     "source": "BleepingComputer",
     "sector": "Cross-sector",
     "title": "Hackers plant GSocket on Linux servers for persistent access",
-    "summary": "Multiple threat actors are abusing the legitimate open-source GSocket tool to keep persistent access to Linux servers after the initial vulnerabilities are patched."
+    "summary": "Multiple threat actors are abusing the legitimate open-source GSocket tool to keep persistent access to Linux servers after the initial vulnerabilities are patched.",
+    "image": null
   },
   {
     "url": "https://www.arcweb.com/blog/cisco-cyber-vision-56-moves-ot-security-visibility-toward-segmentation",
@@ -1122,7 +1256,8 @@
     "source": "ARC Advisory Group",
     "sector": "Cross-sector",
     "title": "Cisco Cyber Vision 5.6 Moves OT Security from Visibility Toward Segmentation",
-    "summary": "Cisco's Cyber Vision 5.6 release adds segmentation capabilities to its OT asset visibility platform, extending it toward enforcement rather than monitoring alone."
+    "summary": "Cisco's Cyber Vision 5.6 release adds segmentation capabilities to its OT asset visibility platform, extending it toward enforcement rather than monitoring alone.",
+    "image": null
   },
   {
     "url": "https://www.helpnetsecurity.com/2026/11/12/sans-industrial-cybersecurity-survey/",
@@ -1131,7 +1266,8 @@
     "source": "Help Net Security",
     "sector": "Cross-sector",
     "title": "CISOs say OT will survive a cyberattack, but their engineers aren’t so sure",
-    "summary": "SANS 2026 ICS/OT survey of 696 practitioners finds CISOs far more confident than engineers that plants would keep running through an IT compromise, with only 15% confident critical processes would hold."
+    "summary": "SANS 2026 ICS/OT survey of 696 practitioners finds CISOs far more confident than engineers that plants would keep running through an IT compromise, with only 15% confident critical processes would hold.",
+    "image": null
   },
   {
     "url": "https://securitybrief.co.nz/story/simspace-launches-ewi-radar-to-test-ot-cyber-defences",
@@ -1140,7 +1276,8 @@
     "source": "SecurityBrief New Zealand",
     "sector": "Cross-sector",
     "title": "SimSpace launches EWI Radar to test OT cyber defences",
-    "summary": "SimSpace has launched EWI Radar, a product for testing operational technology cyber defenses, giving OT defenders a new way to validate detection and response in industrial environments."
+    "summary": "SimSpace has launched EWI Radar, a product for testing operational technology cyber defenses, giving OT defenders a new way to validate detection and response in industrial environments.",
+    "image": null
   },
   {
     "url": "https://homeland411.com/ncsc-launches-cyas-scheme-critical-infrastructure-cyber-defenses/",
@@ -1149,7 +1286,8 @@
     "source": "homeland411.com",
     "sector": "Government",
     "title": "NCSC Launches CyAS Scheme to Test Critical Infrastructure Cyber Defenses",
-    "summary": "The UK NCSC has launched a CyAS scheme to test the cyber defences of critical infrastructure organisations, giving operators a new assessment route."
+    "summary": "The UK NCSC has launched a CyAS scheme to test the cyber defences of critical infrastructure organisations, giving operators a new assessment route.",
+    "image": null
   },
   {
     "url": "https://www.atribuna.com.br/noticias/portomar/en/digital-collapse-following-hacker-attack-prompts-port-of-santos-to-establish-crisis-management-office-1.536532",
@@ -1158,7 +1296,8 @@
     "source": "A Tribuna",
     "sector": "Transportation",
     "title": "Digital collapse following hacker attack prompts Port of Santos to establish crisis management office",
-    "summary": "A cyberattack on Latin America's largest port has raised concerns about the exposure of critical infrastructure operations to disruption. Details on operational impact are limited in the headline."
+    "summary": "A cyberattack on Latin America's largest port has raised concerns about the exposure of critical infrastructure operations to disruption. Details on operational impact are limited in the headline.",
+    "image": null
   },
   {
     "url": "https://www.kiro7.com/news/fbi-warns-increased-operational-technology-hacking-threat/HQFYFXWNKNDPVB2HJISTA4AI3M/",
@@ -1167,7 +1306,8 @@
     "source": "KIRO 7 News Seattle",
     "sector": "Cross-sector",
     "title": "FBI warns of increased ‘operational technology’ hacking threat",
-    "summary": "The FBI warns that operational technology systems face an increased hacking threat, urging critical infrastructure operators to strengthen OT defenses."
+    "summary": "The FBI warns that operational technology systems face an increased hacking threat, urging critical infrastructure operators to strengthen OT defenses.",
+    "image": null
   },
   {
     "url": "https://www.infosecurity-magazine.com/news/cisa-incident-reporting-form-circia/",
@@ -1176,7 +1316,8 @@
     "source": "Infosecurity Magazine",
     "sector": "Government",
     "title": "CISA Expands Incident Reporting Form While CIRCIA Mandate Waits",
-    "summary": "CISA has expanded its incident reporting form while the CIRCIA mandatory reporting rule remains pending, leaving operators without a final federal reporting obligation."
+    "summary": "CISA has expanded its incident reporting form while the CIRCIA mandatory reporting rule remains pending, leaving operators without a final federal reporting obligation.",
+    "image": null
   },
   {
     "url": "https://industrialcyber.co/cisa/cisas-installed-base-program-to-help-oems-identify-and-secure-internet-exposed-ot-assets-across-critical-infrastructure/",
@@ -1185,7 +1326,8 @@
     "source": "Industrial Cyber",
     "sector": "Cross-sector",
     "title": "CISA’s Installed Base Program to help OEMs identify and secure internet-exposed OT assets across critical infrastructure",
-    "summary": "CISA launched an Installed Base Program to help OT equipment manufacturers identify and secure internet-exposed OT assets across critical infrastructure."
+    "summary": "CISA launched an Installed Base Program to help OT equipment manufacturers identify and secure internet-exposed OT assets across critical infrastructure.",
+    "image": null
   },
   {
     "url": "https://industrialcyber.co/news/nozomi-vantage-for-government-secures-fedramp-moderate-certification-for-federal-ot-and-iot-monitoring/",
@@ -1194,7 +1336,8 @@
     "source": "Industrial Cyber",
     "sector": "Cross-sector",
     "title": "Nozomi Vantage for Government secures FedRAMP Moderate certification for federal OT and IoT monitoring",
-    "summary": "Nozomi Networks' Vantage for Government obtained FedRAMP Moderate certification, enabling federal agencies to use its OT and IoT monitoring platform."
+    "summary": "Nozomi Networks' Vantage for Government obtained FedRAMP Moderate certification, enabling federal agencies to use its OT and IoT monitoring platform.",
+    "image": null
   },
   {
     "url": "https://borneobulletin.com.bn/thailand-tightens-cyber-defences-for-banks-critical-infrastructure/",
@@ -1203,7 +1346,8 @@
     "source": "Borneo Bulletin",
     "sector": "Cross-sector",
     "title": "Thailand tightens cyber defences for banks, critical infrastructure",
-    "summary": "Thailand is tightening cyber defence requirements for banks and critical infrastructure operators, a national-level policy move affecting CI security posture."
+    "summary": "Thailand is tightening cyber defence requirements for banks and critical infrastructure operators, a national-level policy move affecting CI security posture.",
+    "image": null
   },
   {
     "url": "https://therecord.media/france-blames-iran-for-fridge-cyberattacks",
@@ -1212,7 +1356,8 @@
     "source": "The Record",
     "sector": "Cross-sector",
     "title": "France blames Iran for fridge cyberattacks, says some caused fires",
-    "summary": "France attributes an October cyberattack that caused fridges to malfunction, some causing fires, to Iranian IRGC-linked unit Shahid Kaveh, which has previously targeted US water industrial controllers."
+    "summary": "France attributes an October cyberattack that caused fridges to malfunction, some causing fires, to Iranian IRGC-linked unit Shahid Kaveh, which has previously targeted US water industrial controllers.",
+    "image": null
   },
   {
     "url": "https://aa.com.tr/en/middle-east/east-west-oil-pipeline-targeted-in-saudi-arabia-s-medina-region-sparking-fire-ministry-official/4117773",
@@ -1221,7 +1366,8 @@
     "source": "Anadolu Ajansı",
     "sector": "Oil & Gas",
     "title": "East-West oil pipeline targeted in Saudi Arabia’s Medina region, sparking fire: Ministry official",
-    "summary": "A drone or missile strike reportedly targeted the East-West oil pipeline in Saudi Arabia's Medina region, causing a fire, according to a ministry official."
+    "summary": "A drone or missile strike reportedly targeted the East-West oil pipeline in Saudi Arabia's Medina region, causing a fire, according to a ministry official.",
+    "image": null
   },
   {
     "url": "https://www.trtworld.com/article/69bd4b974185",
@@ -1230,7 +1376,8 @@
     "source": "TRT World",
     "sector": "Electric",
     "title": "IAEA condemns deadly drone strikes near Ukraine nuclear plant",
-    "summary": "The IAEA condemned deadly drone strikes near a Ukrainian nuclear plant, raising physical and cyber-adjacent safety concerns for operators at nuclear facilities."
+    "summary": "The IAEA condemned deadly drone strikes near a Ukrainian nuclear plant, raising physical and cyber-adjacent safety concerns for operators at nuclear facilities.",
+    "image": null
   },
   {
     "url": "https://www.cpomagazine.com/cyber-security/uk-government-warning-critical-infrastructure-organizations-must-be-fully-ready-for-ai-powered-malware-by-2028/",
@@ -1239,7 +1386,8 @@
     "source": "CPO Magazine",
     "sector": "Cross-sector",
     "title": "UK Government Warning: Critical Infrastructure Organizations Must Be Fully Ready for AI-Powered Malware by 2028",
-    "summary": "UK government warns critical infrastructure operators must be prepared for AI-powered malware by 2028, signaling expectations for defensive readiness across essential services."
+    "summary": "UK government warns critical infrastructure operators must be prepared for AI-powered malware by 2028, signaling expectations for defensive readiness across essential services.",
+    "image": null
   },
   {
     "url": "https://industrialcyber.co/cisa/cisa-nsa-australian-cyber-agencies-urge-early-vendor-readiness-for-pqc-transition-across-critical-systems/",
@@ -1248,7 +1396,8 @@
     "source": "Industrial Cyber",
     "sector": "Cross-sector",
     "title": "CISA, NSA, Australian cyber agencies urge early vendor readiness for PQC transition across critical systems",
-    "summary": "CISA, NSA and Australian agencies urge vendors to prepare now for post-quantum cryptography migration in critical systems, including industrial products."
+    "summary": "CISA, NSA and Australian agencies urge vendors to prepare now for post-quantum cryptography migration in critical systems, including industrial products.",
+    "image": null
   },
   {
     "url": "https://www.pravda.com.ua/eng/news/2026/11/09/8061866/index.amp",
@@ -1257,7 +1406,8 @@
     "source": "Українська правда",
     "sector": "Electric",
     "title": "Zaporizhzhia Nuclear Power Plant restores external power supply after blackout",
-    "summary": "Ukraine's Zaporizhzhia Nuclear Power Plant restored its external power supply after a blackout, a recurring disruption that affects reactor safety systems."
+    "summary": "Ukraine's Zaporizhzhia Nuclear Power Plant restored its external power supply after a blackout, a recurring disruption that affects reactor safety systems.",
+    "image": null
   },
   {
     "url": "https://securityaffairs.com/202528/security/enisa-warns-of-cyberattacks-targeting-refrigeration-systems-across-europe.html",
@@ -1266,7 +1416,8 @@
     "source": "Security Affairs",
     "sector": "Cross-sector",
     "title": "ENISA Warns of Cyberattacks Targeting Refrigeration Systems Across Europe",
-    "summary": "ENISA warns of a coordinated series of cyberattacks on commercial refrigeration systems across several EU Member States, with new waves reported in early November affecting supermarkets and food supply chains."
+    "summary": "ENISA warns of a coordinated series of cyberattacks on commercial refrigeration systems across several EU Member States, with new waves reported in early November affecting supermarkets and food supply chains.",
+    "image": null
   },
   {
     "url": "https://www.cisa.gov/news-events/news/cisa-fbi-hhs-usda-and-dot-urge-critical-infrastructure-strengthen-industrial-refrigeration-and-cold",
@@ -1275,7 +1426,8 @@
     "source": "CISA",
     "sector": "Cross-sector",
     "title": "CISA, FBI, HHS, USDA, and DOT Urge Critical Infrastructure To Strengthen Industrial Refrigeration and Cold Chain Monitoring Systems Cybersecurity",
-    "summary": "U.S. government urges critical infrastructure operators to harden cooling systems after attacks disrupted European supermarkets, raising risk for OT-connected refrigeration and HVAC."
+    "summary": "U.S. government urges critical infrastructure operators to harden cooling systems after attacks disrupted European supermarkets, raising risk for OT-connected refrigeration and HVAC.",
+    "image": null
   },
   {
     "url": "https://www.prnewswire.com/news-releases/industrial-defender-adds-network-security-monitoring-and-risk-signal-to-strengthen-ot-cybersecurity-posture-across-europe-africa-and-the-middle-east-302931184.html",
@@ -1284,7 +1436,8 @@
     "source": "PR Newswire",
     "sector": "Cross-sector",
     "title": "Industrial Defender Adds Network Security Monitoring and Risk Signal™ to Strengthen OT Cybersecurity Posture Across Europe, Africa and the Middle East",
-    "summary": "Industrial Defender adds network security monitoring and a Risk Signal capability to its OT security platform for Europe, Africa and the Middle East, giving asset owners new visibility options in those regions."
+    "summary": "Industrial Defender adds network security monitoring and a Risk Signal capability to its OT security platform for Europe, Africa and the Middle East, giving asset owners new visibility options in those regions.",
+    "image": null
   },
   {
     "url": "https://engineerlive.com/rockwell-automation-introduce-new-secureot-capabilities/",
@@ -1293,7 +1446,8 @@
     "source": "Engineer Live",
     "sector": "Manufacturing",
     "title": "Rockwell Automation introduce new SecureOT capabilities",
-    "summary": "Rockwell Automation has added new SecureOT capabilities to its industrial security offering, extending options for OT defenders."
+    "summary": "Rockwell Automation has added new SecureOT capabilities to its industrial security offering, extending options for OT defenders.",
+    "image": null
   },
   {
     "url": "https://www.utilitydive.com/news/electric-utilities-join-industries-urging-renewal-of-cybersecurity-informat/873703/",
@@ -1302,7 +1456,8 @@
     "source": "Utility Dive",
     "sector": "Electric",
     "title": "Electric utilities join industries urging renewal of cybersecurity information-sharing law",
-    "summary": "Electric utilities and other industries are urging Congress to renew the expiring CISA 2015 law that provides liability protections for cyber threat information sharing."
+    "summary": "Electric utilities and other industries are urging Congress to renew the expiring CISA 2015 law that provides liability protections for cyber threat information sharing.",
+    "image": null
   },
   {
     "url": "https://industrialcyber.co/critical-infrastructure/australias-cisc-sharpens-critical-infrastructure-risk-guidance-urges-stronger-cyber-and-supply-chain-controls/",
@@ -1311,7 +1466,8 @@
     "source": "Industrial Cyber",
     "sector": "Cross-sector",
     "title": "Australia’s CISC sharpens critical infrastructure risk guidance, urges stronger cyber and supply chain controls",
-    "summary": "Australia's Critical Infrastructure Security Centre has published updated Critical Infrastructure Risk Management Program guidance calling for stronger cyber and supply chain controls by operators."
+    "summary": "Australia's Critical Infrastructure Security Centre has published updated Critical Infrastructure Risk Management Program guidance calling for stronger cyber and supply chain controls by operators.",
+    "image": null
   },
   {
     "url": "https://industrialcyber.co/ransomware/eset-uncovers-gorbag-cyberespionage-campaign-targeting-ukraines-administrations-defense-sector-transportation-hub/",
@@ -1320,7 +1476,8 @@
     "source": "Industrial Cyber",
     "sector": "Government",
     "title": "ESET uncovers Gorbag cyberespionage campaign targeting Ukraine’s administrations, defense sector, transportation hub",
-    "summary": "ESET research describes Gorbag, a previously underreported Russia-aligned cyberespionage actor targeting Ukrainian administrations, defense, and a transportation hub."
+    "summary": "ESET research describes Gorbag, a previously underreported Russia-aligned cyberespionage actor targeting Ukrainian administrations, defense, and a transportation hub.",
+    "image": null
   },
   {
     "url": "https://industrialcyber.co/cisa/cisa-urges-critical-infrastructure-owners-to-prioritize-ot-security-operational-continuity-recovery-planning-in-2026-campaign/",
@@ -1329,7 +1486,8 @@
     "source": "Industrial Cyber",
     "sector": "Government",
     "title": "CISA urges critical infrastructure owners to prioritize OT security, operational continuity, recovery planning in 2026 campaign",
-    "summary": "CISA launched its 2026 Critical Infrastructure Security and Resilience campaign, urging owners to prioritize OT security, operational continuity and recovery planning."
+    "summary": "CISA launched its 2026 Critical Infrastructure Security and Resilience campaign, urging owners to prioritize OT security, operational continuity and recovery planning.",
+    "image": null
   },
   {
     "url": "https://www.helpnetsecurity.com/2026/11/03/node-red-cve-2026-58115-exploitation/",
@@ -1338,7 +1496,8 @@
     "source": "Help Net Security",
     "sector": "Manufacturing",
     "title": "Attackers exploit critical Node-RED flaw to deploy Linux bot and backdoors (CVE-2026-58115)",
-    "summary": "Attackers are actively exploiting critical authentication flaw CVE-2026-58115 in Node-RED, a tool built into some industrial control products, to deploy Linux bots and backdoors."
+    "summary": "Attackers are actively exploiting critical authentication flaw CVE-2026-58115 in Node-RED, a tool built into some industrial control products, to deploy Linux bots and backdoors.",
+    "image": null
   },
   {
     "url": "https://www.infosecurity-magazine.com/news/ncsc-ai-ransomware-threat-uk-cni/",
@@ -1347,7 +1506,8 @@
     "source": "Infosecurity Magazine",
     "sector": "Cross-sector",
     "title": "NCSC Chief Warns of Imminent AI Ransomware Threat to UK Critical Infrastructure",
-    "summary": "UK NCSC chief warns that AI-enabled ransomware could imminently threaten UK critical infrastructure, urging operators to prepare for accelerated attacks."
+    "summary": "UK NCSC chief warns that AI-enabled ransomware could imminently threaten UK critical infrastructure, urging operators to prepare for accelerated attacks.",
+    "image": null
   },
   {
     "url": "https://thehackernews.com/2026/11/attackers-exploit-critical-siemens.html",
@@ -1356,7 +1516,8 @@
     "source": "The Hacker News",
     "sector": "Manufacturing",
     "title": "Attackers Exploit Critical Siemens IoT2050 Flaw to Plant Remote Command Backdoors",
-    "summary": "A CVSS 10.0 missing-authentication flaw in Siemens SIMATIC IoT2050 Advanced devices is being actively exploited to run remote code, according to VulnCheck."
+    "summary": "A CVSS 10.0 missing-authentication flaw in Siemens SIMATIC IoT2050 Advanced devices is being actively exploited to run remote code, according to VulnCheck.",
+    "image": null
   },
   {
     "url": "https://www.accessnewswire.com/newsroom/en/clean-technology/industrial-defender-introduces-a-unified-approach-to-nis2-compliance-and-cyber-res-1245399",
@@ -1365,7 +1526,8 @@
     "source": "ACCESS Newswire",
     "sector": "Cross-sector",
     "title": "Industrial Defender Introduces a Unified Approach to NIS2 Compliance and Cyber Resilience Across Industrial Environments",
-    "summary": "Industrial Defender introduces a unified approach to NIS2 compliance and cyber resilience for industrial environments, combining OT security and regulatory readiness capabilities."
+    "summary": "Industrial Defender introduces a unified approach to NIS2 compliance and cyber resilience for industrial environments, combining OT security and regulatory readiness capabilities.",
+    "image": null
   },
   {
     "url": "https://www.forescout.com/blog/from-supermarkets-to-military-bases-the-cold-chain-cyber-risk-is-heating-up/",
@@ -1374,7 +1536,8 @@
     "source": "Forescout Vedere Labs",
     "sector": "Manufacturing",
     "title": "From Supermarkets to Military Bases: the Cold Chain Cyber Risk Is Heating Up",
-    "summary": "Attackers repeatedly manipulated connected refrigeration controls at European supermarket chains, altering freezer temperatures and exposing weaknesses in networked OT systems."
+    "summary": "Attackers repeatedly manipulated connected refrigeration controls at European supermarket chains, altering freezer temperatures and exposing weaknesses in networked OT systems.",
+    "image": null
   },
   {
     "url": "https://securityaffairs.com/202248/security/hackers-send-fake-nuclear-threat-alerts-to-ukrainian-and-russian-citizens.html",
@@ -1383,7 +1546,8 @@
     "source": "Security Affairs",
     "sector": "Government",
     "title": "Hackers Send Fake Nuclear Threat Alerts to Ukrainian and Russian Citizens",
-    "summary": "Hackers reportedly compromised Ukrainian and Russian emergency alert apps to push fake air raid and nuclear warnings to citizens, a public safety disruption affecting government warning systems."
+    "summary": "Hackers reportedly compromised Ukrainian and Russian emergency alert apps to push fake air raid and nuclear warnings to citizens, a public safety disruption affecting government warning systems.",
+    "image": null
   },
   {
     "url": "https://www.rapid7.com/blog/post/etr-additional-ivanti-connect-secure-zero-days-exploited-in-the-wild-cve-2026-111357-cve-2026-118527",
@@ -1392,7 +1556,8 @@
     "source": "Rapid7",
     "sector": "Cross-sector",
     "title": "Additional Ivanti Connect Secure zero-days exploited in the wild (CVE-2026-111357, CVE-2026-118527)",
-    "summary": "Ivanti released patches for two more Connect Secure remote access gateway zero-days chained in attacks since October 1, expanding exposure for widely deployed edge devices used by industrial and critical infrastructure networks."
+    "summary": "Ivanti released patches for two more Connect Secure remote access gateway zero-days chained in attacks since October 1, expanding exposure for widely deployed edge devices used by industrial and critical infrastructure networks.",
+    "image": null
   },
   {
     "url": "https://industrialcyber.co/critical-infrastructure/lumen-details-volt-typhoons-silent-train-framework-exploiting-zero-days-to-target-us-critical-infrastructure-sites/",
@@ -1401,7 +1566,8 @@
     "source": "Industrial Cyber",
     "sector": "Cross-sector",
     "title": "Lumen details Volt Typhoon’s Silent Train framework exploiting zero-days to target US critical infrastructure sites",
-    "summary": "Lumen Black Lotus Labs published research on Volt Typhoon's Silent Train framework, which exploits zero-days to target US critical infrastructure sites."
+    "summary": "Lumen Black Lotus Labs published research on Volt Typhoon's Silent Train framework, which exploits zero-days to target US critical infrastructure sites.",
+    "image": null
   },
   {
     "url": "https://industrialcyber.co/news/axonius-expands-asset-intelligence-platform-to-iot-and-ot-devices-addressing-cyber-physical-security-visibility-gaps/",
@@ -1410,7 +1576,8 @@
     "source": "Industrial Cyber",
     "sector": "Cross-sector",
     "title": "Axonius expands asset intelligence platform to IoT and OT devices, addressing cyber-physical security visibility gaps",
-    "summary": "Axonius made general availability of its Cyber-Physical platform extending asset visibility to IoT and OT devices."
+    "summary": "Axonius made general availability of its Cyber-Physical platform extending asset visibility to IoT and OT devices.",
+    "image": null
   },
   {
     "url": "https://industrialcyber.co/news/rockwell-automation-expands-secureot-capabilities-to-help-oems-address-emerging-cybersecurity-regulations/",
@@ -1419,7 +1586,8 @@
     "source": "Industrial Cyber",
     "sector": "Manufacturing",
     "title": "Rockwell Automation expands SecureOT capabilities to help OEMs address emerging cybersecurity regulations",
-    "summary": "Rockwell Automation added SecureOT capabilities aimed at helping OEMs meet emerging cybersecurity regulations for industrial equipment."
+    "summary": "Rockwell Automation added SecureOT capabilities aimed at helping OEMs meet emerging cybersecurity regulations for industrial equipment.",
+    "image": null
   },
   {
     "url": "https://english.nv.ua/business/pro-russian-saboteurs-hack-western-plants-50655390.html",
@@ -1428,7 +1596,8 @@
     "source": "The New Voice of Ukraine",
     "sector": "Cross-sector",
     "title": "Low-skill pro-Russian hackers sabotage Western plants, water utilities — Bloomberg",
-    "summary": "Bloomberg reports low-skill pro-Russian hacktivists have sabotaged Western industrial plants and water utilities, raising operational disruption risk for OT defenders."
+    "summary": "Bloomberg reports low-skill pro-Russian hacktivists have sabotaged Western industrial plants and water utilities, raising operational disruption risk for OT defenders.",
+    "image": null
   },
   {
     "url": "https://en.sedaily.com/technology/2026/11/01/korea-ranks-5th-globally-in-internet-exposed-industrial",
@@ -1437,7 +1606,8 @@
     "source": "Seoul Economic Daily",
     "sector": "Cross-sector",
     "title": "Korea Ranks 5th Globally in Exposed Industrial Control Systems",
-    "summary": "A report ranks South Korea fifth globally for internet-exposed industrial control systems, highlighting real-world exposure of national OT assets to remote attack."
+    "summary": "A report ranks South Korea fifth globally for internet-exposed industrial control systems, highlighting real-world exposure of national OT assets to remote attack.",
+    "image": null
   },
   {
     "url": "https://www.privateequityinternational.com/partners-group-acquires-minority-stake-in-software-provider-nozomi-networks/",
@@ -1446,7 +1616,8 @@
     "source": "PEI Private Equity",
     "sector": "Cross-sector",
     "title": "Partners Group acquires minority stake in software provider Nozomi Networks",
-    "summary": "Private equity firm Partners Group has acquired a minority stake in Nozomi Networks, a leading OT and IoT security vendor, signaling continued investor interest in industrial cybersecurity."
+    "summary": "Private equity firm Partners Group has acquired a minority stake in Nozomi Networks, a leading OT and IoT security vendor, signaling continued investor interest in industrial cybersecurity.",
+    "image": null
   },
   {
     "url": "https://www.securityinformed.com/amp/news/odva-cip-security-achieves-iec-62443-co-1742534372-ga.1793361210.html",
@@ -1455,7 +1626,8 @@
     "source": "Security Informed",
     "sector": "Cross-sector",
     "title": "CIP Security Gains TÜV Certification For EtherNet/IP | Security News",
-    "summary": "ODVA's CIP Security extension for EtherNet/IP received TÜV certification, providing independent validation of security capabilities for a widely used industrial protocol."
+    "summary": "ODVA's CIP Security extension for EtherNet/IP received TÜV certification, providing independent validation of security capabilities for a widely used industrial protocol.",
+    "image": null
   },
   {
     "url": "https://etedge-insights.com/technology/cyber-security/cisas-new-cyber-strategy-puts-americas-critical-infrastructure-in-the-spotlight/",
@@ -1464,7 +1636,8 @@
     "source": "ET Edge Insights",
     "sector": "Government",
     "title": "CISA’s new cyber strategy puts America’s critical infrastructure in the spotlight",
-    "summary": "CISA's new cybersecurity strategy places critical infrastructure at the center of federal priorities, signaling likely shifts in operator expectations and government support."
+    "summary": "CISA's new cybersecurity strategy places critical infrastructure at the center of federal priorities, signaling likely shifts in operator expectations and government support.",
+    "image": null
   },
   {
     "url": "https://www.greenbuildingafrica.co.za/chilean-cyberattack-keeps-103-mw-solar-plant-and-battery-system-offline-raising-alarm-for-south-african-operators/",
@@ -1473,7 +1646,8 @@
     "source": "Green Building Africa",
     "sector": "Electric",
     "title": "Chilean cyberattack keeps 103 MW solar plant and battery system offline, raising alarm for South African operators",
-    "summary": "A cyberattack in Chile has kept a 103 MW solar plant and battery storage system offline, prompting warnings for South African renewable energy operators."
+    "summary": "A cyberattack in Chile has kept a 103 MW solar plant and battery storage system offline, prompting warnings for South African renewable energy operators.",
+    "image": null
   },
   {
     "url": "https://dig.watch/updates/south-korea-inspection-critical-infrastructure",
@@ -1482,7 +1656,8 @@
     "source": "Digital Watch Observatory",
     "sector": "Cross-sector",
     "title": "South Korea begins cybersecurity inspections of 172 critical infrastructure facilities, including telecom networks",
-    "summary": "South Korea has begun cybersecurity inspections of 172 critical infrastructure facilities, including telecom networks, under government oversight."
+    "summary": "South Korea has begun cybersecurity inspections of 172 critical infrastructure facilities, including telecom networks, under government oversight.",
+    "image": null
   },
   {
     "url": "https://pressreleasehub.pa.media/article/rockwell-automation-introduces-secureot-capabilities-to-help-oems-address-emerging-cybersecurity-regulations-87563.html",
@@ -1491,7 +1666,8 @@
     "source": "Press Release Hub",
     "sector": "Manufacturing",
     "title": "Rockwell Automation Introduces SecureOT Capabilities to Help OEMs Address Emerging Cybersecurity Regulations",
-    "summary": "Rockwell Automation has introduced SecureOT capabilities aimed at helping equipment makers meet emerging OT cybersecurity regulations."
+    "summary": "Rockwell Automation has introduced SecureOT capabilities aimed at helping equipment makers meet emerging OT cybersecurity regulations.",
+    "image": null
   },
   {
     "url": "https://industrialcyber.co/news/omnitrust-launches-gridauth-to-strengthen-device-identity-and-trust-management-across-connected-energy-grids/",
@@ -1500,7 +1676,8 @@
     "source": "Industrial Cyber",
     "sector": "Electric",
     "title": "OmniTrust launches GridAuth to strengthen device identity and trust management across connected energy grids",
-    "summary": "OmniTrust launched GridAuth, a device identity and trust management platform aimed at energy utilities and grid equipment."
+    "summary": "OmniTrust launched GridAuth, a device identity and trust management platform aimed at energy utilities and grid equipment.",
+    "image": null
   },
   {
     "url": "https://thehackernews.com/2026/10/hackers-exploited-cisco-sd-wan-flaw-to.html",
@@ -1509,7 +1686,8 @@
     "source": "The Hacker News",
     "sector": "Cross-sector",
     "title": "Hackers Exploited Cisco SD-WAN Flaw to Plant Malware Built to Steal Encryption Keys",
-    "summary": "Attackers exploited a critical Cisco Catalyst SD-WAN flaw to deploy KeyDrift malware that steals traffic encryption keys, according to Cisco Talos."
+    "summary": "Attackers exploited a critical Cisco Catalyst SD-WAN flaw to deploy KeyDrift malware that steals traffic encryption keys, according to Cisco Talos.",
+    "image": null
   },
   {
     "url": "https://www.globalsources.com/sourcing-digest/ssenstone-wins-3-billion-won-in-government-r-d-funding-for-ot-security/?source=GSOLHP_SKC_2",
@@ -1518,7 +1696,8 @@
     "source": "Global Sources",
     "sector": "Manufacturing",
     "title": "SSenStone wins 3 billion won in government R&D funding for OT security",
-    "summary": "SSenStone won 3 billion won in government R&D funding to develop OT security technology."
+    "summary": "SSenStone won 3 billion won in government R&D funding to develop OT security technology.",
+    "image": null
   },
   {
     "url": "https://meduza.io/en/feature/2026/10/28/russia-linked-hackers-are-exploiting-poorly-secured-industrial-systems-to-sabotage-factories-utilities-and-food-production-across-the-west-bloomberg-reports",
@@ -1527,7 +1706,8 @@
     "source": "Meduza",
     "sector": "Cross-sector",
     "title": "Russia-linked hackers are exploiting poorly secured industrial systems to sabotage factories, utilities, and food production across the West, Bloomberg reports",
-    "summary": "Bloomberg reports Russia-linked hackers are exploiting poorly secured industrial control systems to disrupt factories, utilities and food production across Western countries."
+    "summary": "Bloomberg reports Russia-linked hackers are exploiting poorly secured industrial control systems to disrupt factories, utilities and food production across Western countries.",
+    "image": null
   },
   {
     "url": "https://www.lumen.com/blog/en-us/silent-train-volt-typhoon-operational-framework",
@@ -1536,7 +1716,8 @@
     "source": "Lumen Technologies",
     "sector": "Cross-sector",
     "title": "Silent Train: uncovering Volt Typhoon's operational framework for zero-day exploitation and strategic access",
-    "summary": "Researchers describe a covert, ephemeral network built by the Volt Typhoon China-linked group after US law enforcement disruption, targeting critical infrastructure operators."
+    "summary": "Researchers describe a covert, ephemeral network built by the Volt Typhoon China-linked group after US law enforcement disruption, targeting critical infrastructure operators.",
+    "image": null
   },
   {
     "url": "https://www.cpomagazine.com/cyber-security/safepay-ransomware-breached-over-600-critical-infrastructure-organizations-cisa-warns/",
@@ -1545,7 +1726,8 @@
     "source": "CPO Magazine",
     "sector": "Cross-sector",
     "title": "SafePay Ransomware Breached Over 600 Critical Infrastructure Organizations, CISA Warns",
-    "summary": "CISA warns that the SafePay ransomware group has breached over 600 critical infrastructure organizations, raising risk of operational disruption for OT-dependent sectors."
+    "summary": "CISA warns that the SafePay ransomware group has breached over 600 critical infrastructure organizations, raising risk of operational disruption for OT-dependent sectors.",
+    "image": null
   },
   {
     "url": "https://www.securityweek.com/long-hidden-flaws-patched-in-epics-research-facility-control-software/",
@@ -1554,7 +1736,8 @@
     "source": "SecurityWeek",
     "sector": "Government",
     "title": "Long-Hidden Flaws Patched in EPICS Research Facility Control Software",
-    "summary": "Four EPICS Base control software flaws, found by an autonomous system, were patched; they could let attackers crash processes at particle accelerators and fusion labs."
+    "summary": "Four EPICS Base control software flaws, found by an autonomous system, were patched; they could let attackers crash processes at particle accelerators and fusion labs.",
+    "image": null
   },
   {
     "url": "https://www.cisa.gov/news-events/news/cisa-unveils-new-strategy-strengthen-national-cyber-defense-and-critical-infrastructure-security",
@@ -1563,7 +1746,8 @@
     "source": "CISA",
     "sector": "Government",
     "title": "CISA Unveils New Strategy to Strengthen National Cyber Defense and Critical Infrastructure Security",
-    "summary": "CISA released a new national strategy aimed at strengthening cyber defense and critical infrastructure security, setting direction for operators and federal partners."
+    "summary": "CISA released a new national strategy aimed at strengthening cyber defense and critical infrastructure security, setting direction for operators and federal partners.",
+    "image": null
   },
   {
     "url": "https://industrialcyber.co/transport/us-coast-guard-releases-nvic-02-26-to-guide-maritime-operators-on-cybersecurity-plans-it-and-ot-risk-assessments/",
@@ -1572,7 +1756,8 @@
     "source": "Industrial Cyber",
     "sector": "Transportation",
     "title": "US Coast Guard releases NVIC 02-26 to guide maritime operators on cybersecurity plans, IT and OT risk assessments",
-    "summary": "The US Coast Guard issued NVIC 02-26, guidance for maritime operators on cybersecurity plans and IT/OT risk assessments, relevant to compliance planning for regulated vessels and facilities."
+    "summary": "The US Coast Guard issued NVIC 02-26, guidance for maritime operators on cybersecurity plans and IT/OT risk assessments, relevant to compliance planning for regulated vessels and facilities.",
+    "image": null
   },
   {
     "url": "https://www.welivesecurity.com/en/eset-research/mythicratatoskr-yggdrasil-enabled-backdoor-deployed-uac0099-sandworm-collaboration/",
@@ -1581,7 +1766,8 @@
     "source": "ESET WeLiveSecurity",
     "sector": "Cross-sector",
     "title": "MythicRatatoskr: An Yggdrasil-enabled backdoor deployed in a UAC-0099-Sandworm collaboration",
-    "summary": "Sandworm and UAC-0099 carried out a destructive wiper attack on a Ukrainian logistics company in 2025, using a new mesh network backdoor, per ESET research. Shows state actors using OT-adjacent destructive tooling against critical infrastructure supply chains."
+    "summary": "Sandworm and UAC-0099 carried out a destructive wiper attack on a Ukrainian logistics company in 2025, using a new mesh network backdoor, per ESET research. Shows state actors using OT-adjacent destructive tooling against critical infrastructure supply chains.",
+    "image": null
   },
   {
     "url": "https://www.forescout.com/blog/cold-chain-open-control-exposed-refrigeration-systems-reveal-global-risk/",
@@ -1590,7 +1776,8 @@
     "source": "Forescout Vedere Labs",
     "sector": "Healthcare",
     "title": "Cold Chain, Open Control: Exposed Refrigeration Systems Reveal Global Risk",
-    "summary": "Forescout Vedere Labs analyzes recent physical and financial disruptions at French refrigeration control systems caused without malware, and flags exposed refrigeration controls as a global risk."
+    "summary": "Forescout Vedere Labs analyzes recent physical and financial disruptions at French refrigeration control systems caused without malware, and flags exposed refrigeration controls as a global risk.",
+    "image": null
   },
   {
     "url": "https://industrialcyber.co/threats-attacks/safepay-ransomware-compromised-600-critical-organizations-worldwide-urge-patching-and-network-defenses/",
@@ -1599,7 +1786,8 @@
     "source": "Industrial Cyber",
     "sector": "Cross-sector",
     "title": "SafePay ransomware compromised 600 critical organizations worldwide; urge patching and network defenses",
-    "summary": "CISA, FBI and partners warn that SafePay ransomware has compromised about 600 critical infrastructure organizations worldwide, urging patching and stronger network defenses."
+    "summary": "CISA, FBI and partners warn that SafePay ransomware has compromised about 600 critical infrastructure organizations worldwide, urging patching and stronger network defenses.",
+    "image": null
   },
   {
     "url": "https://industrialcyber.co/news/accenture-dragos-and-sans-institute-launch-10-million-initiative-to-strengthen-cybersecurity-at-us-utilities/",
@@ -1608,7 +1796,8 @@
     "source": "Industrial Cyber",
     "sector": "Electric",
     "title": "Accenture, Dragos and SANS Institute launch $10 million initiative to strengthen cybersecurity at US utilities",
-    "summary": "Accenture, Dragos and SANS launched a $10M initiative to help under-resourced US utilities strengthen cyber defenses, with free tools, equipment, deployment help and training."
+    "summary": "Accenture, Dragos and SANS launched a $10M initiative to help under-resourced US utilities strengthen cyber defenses, with free tools, equipment, deployment help and training.",
+    "image": null
   },
   {
     "url": "https://www.cisa.gov/news-events/news/cisa-fbi-and-partners-warn-organizations-safepay-ransomware-actors-targeting-multiple-critical",
@@ -1617,6 +1806,7 @@
     "source": "CISA",
     "sector": "Cross-sector",
     "title": "CISA, FBI and Partners Warn Organizations of SafePay Ransomware Actors Targeting Multiple Critical Infrastructure Sectors",
-    "summary": "CISA, FBI and partners issued a joint advisory on SafePay ransomware targeting multiple critical infrastructure sectors, with indicators and mitigations for defenders."
+    "summary": "CISA, FBI and partners issued a joint advisory on SafePay ransomware targeting multiple critical infrastructure sectors, with indicators and mitigations for defenders.",
+    "image": null
   }
 ]

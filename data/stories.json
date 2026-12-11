@@ -1,5 +1,22 @@
 [
   {
+    "id": "S182",
+    "url": "https://ceoeconomy.com/article/foreign-hackers-breached-us-cyber-command-networks-pentagon-halts-soft",
+    "published": "2026-12-10T22:13:07Z",
+    "category": "Incidents",
+    "source": "CEO Economy",
+    "sector": "Government",
+    "title": "Foreign hackers breached US Cyber Command networks, Pentagon halts software pipeline, NBC reports",
+    "summary": "NBC reports foreign hackers breached US Cyber Command networks and the Pentagon halted a software pipeline, an IT-focused government intrusion with limited OT impact reported.",
+    "score": 6,
+    "source_type": "media",
+    "is_primary": false,
+    "vendor_key": null,
+    "origin": "query:oil-gas",
+    "added_at": "2026-12-11T02:06:05Z",
+    "image": "https://ceoeconomy.com/kr/img/ai-illust-security-3.jpg"
+  },
+  {
     "id": "S177",
     "url": "https://industrialcyber.co/regulation-standards-and-compliance/uk-unveils-national-cyber-action-plan-to-counter-state-backed-cyberattacks-ransomware-and-emerging-ai-enabled-threats/",
     "published": "2026-12-10T15:25:47Z",
@@ -13,7 +30,8 @@
     "is_primary": true,
     "vendor_key": null,
     "origin": "feed:industrial-cyber",
-    "added_at": "2026-12-10T19:47:26Z"
+    "added_at": "2026-12-10T19:47:26Z",
+    "image": "https://industrialcyber.co/wp-content/uploads/2022/12/2022.12.02-UK-proposes-NIS-regulations-to-regulate-MSPs-bring-about-incident-reporting-measures.jpg"
   },
   {
     "id": "S180",
@@ -29,7 +47,8 @@
     "is_primary": true,
     "vendor_key": "tosi",
     "origin": "query:cyber-physical",
-    "added_at": "2026-12-10T19:47:26Z"
+    "added_at": "2026-12-10T19:47:26Z",
+    "image": "https://mmx.prnewswire.com/media/MS2051278/Platform-Overview.jpg?id=OA3124056"
   },
   {
     "id": "S181",
@@ -45,7 +64,8 @@
     "is_primary": false,
     "vendor_key": null,
     "origin": "query:manufacturing",
-    "added_at": "2026-12-10T19:47:26Z"
+    "added_at": "2026-12-10T19:47:26Z",
+    "image": "https://cdn.newsworks.co.kr/news/photo/202612/906255_909097_4253.jpg"
   },
   {
     "id": "S178",
@@ -61,7 +81,8 @@
     "is_primary": false,
     "vendor_key": null,
     "origin": "query:water",
-    "added_at": "2026-12-10T19:47:26Z"
+    "added_at": "2026-12-10T19:47:26Z",
+    "image": "https://d3fkdmlbzjtjd3.cloudfront.net/articulos/articulos-98270.jpg"
   },
   {
     "id": "S179",
@@ -77,7 +98,8 @@
     "is_primary": false,
     "vendor_key": null,
     "origin": "query:ci-policy",
-    "added_at": "2026-12-10T19:47:26Z"
+    "added_at": "2026-12-10T19:47:26Z",
+    "image": "https://d3fkdmlbzjtjd3.cloudfront.net/articulos/articulos-98309.jpg"
   },
   {
     "id": "S169",
@@ -93,7 +115,8 @@
     "is_primary": true,
     "vendor_key": "dragos",
     "origin": "query:water",
-    "added_at": "2026-12-10T04:13:10Z"
+    "added_at": "2026-12-10T04:13:10Z",
+    "image": ""
   },
   {
     "id": "S170",
@@ -109,7 +132,8 @@
     "is_primary": true,
     "vendor_key": "rockwell automation",
     "origin": "query:ics-scada",
-    "added_at": "2026-12-10T04:13:10Z"
+    "added_at": "2026-12-10T04:13:10Z",
+    "image": ""
   },
   {
     "id": "S171",
@@ -125,7 +149,8 @@
     "is_primary": true,
     "vendor_key": null,
     "origin": "query:energy",
-    "added_at": "2026-12-10T04:13:10Z"
+    "added_at": "2026-12-10T04:13:10Z",
+    "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-245848,resizemode-75,msid-136602827/news/international/world-news/uk-blames-iranian-state-actors-for-julys-industrial-cyberattack.jpg"
   },
   {
     "id": "S174",
@@ -141,7 +166,8 @@
     "is_primary": false,
     "vendor_key": null,
     "origin": "query:energy",
-    "added_at": "2026-12-10T04:13:10Z"
+    "added_at": "2026-12-10T04:13:10Z",
+    "image": ""
   },
   {
     "id": "S175",
@@ -157,7 +183,8 @@
     "is_primary": false,
     "vendor_key": null,
     "origin": "query:operational-technology",
-    "added_at": "2026-12-10T04:13:10Z"
+    "added_at": "2026-12-10T04:13:10Z",
+    "image": "https://storage.googleapis.com/media.mwcradio.com/mimesis/2026-12/09/2026-12-09T162842Z_1_LYNXMPEMB81KH_RTROPTP_3_CYBERSECURITY-PHP.JPG"
   },
   {
     "id": "S172",
@@ -173,7 +200,8 @@
     "is_primary": true,
     "vendor_key": "dragos",
     "origin": "query:ot-security",
-    "added_at": "2026-12-10T04:13:10Z"
+    "added_at": "2026-12-10T04:13:10Z",
+    "image": "https://dragos.brightspotcdn.com/dims4/default/a4e9460/2147483647/strip/true/crop/1120x630+0+0/resize/1440x810!/format/webp/quality/90/?url=https%3A%2F%2Fdragos-production-dragos.s3.us-west-2.amazonaws.com%2Fbrightspot%2F75%2F97%2Facece5ab4bc9bd521b3e01436c27%2Fdragos-turntag-landscape-social0-share-card.png"
   },
   {
     "id": "S173",
@@ -189,7 +217,8 @@
     "is_primary": false,
     "vendor_key": "dragos",
     "origin": "query:water",
-    "added_at": "2026-12-10T04:13:10Z"
+    "added_at": "2026-12-10T04:13:10Z",
+    "image": "https://images.highwise.com/media/tech_cybersecurity.jpg"
   },
   {
     "id": "S166",
@@ -205,7 +234,8 @@
     "is_primary": true,
     "vendor_key": "comptia",
     "origin": "query:ot-security",
-    "added_at": "2026-12-09T12:51:17Z"
+    "added_at": "2026-12-09T12:51:17Z",
+    "image": "https://images.highwise.com/stories/528052-1796819394293.jpg"
   },
   {
     "id": "S167",
@@ -221,7 +251,8 @@
     "is_primary": true,
     "vendor_key": "cytur",
     "origin": "feed:industrial-cyber",
-    "added_at": "2026-12-09T12:51:17Z"
+    "added_at": "2026-12-09T12:51:17Z",
+    "image": "https://industrialcyber.co/wp-content/uploads/2026/12/2026.12.08-CYTUR-identifies-growing-ransomware-risks-exposed-satellite-systems-network-segmentation-gaps-across-maritime.webp"
   },
   {
     "id": "S176",
@@ -237,7 +268,8 @@
     "is_primary": true,
     "vendor_key": "nozomi networks",
     "origin": "query:ot-security",
-    "added_at": "2026-12-10T04:13:10Z"
+    "added_at": "2026-12-10T04:13:10Z",
+    "image": "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/lovp_6zyd3yhke38a9888q30x65enba/8cd16e94292173b50436c56c74c70b59_1796135569987.png"
   },
   {
     "id": "S168",
@@ -253,7 +285,8 @@
     "is_primary": false,
     "vendor_key": null,
     "origin": "query:transport",
-    "added_at": "2026-12-09T12:51:17Z"
+    "added_at": "2026-12-09T12:51:17Z",
+    "image": "https://tvcnews.tv/wp-content/uploads/2026/12/Southy.jpg"
   },
   {
     "id": "S161",
@@ -269,7 +302,8 @@
     "is_primary": true,
     "vendor_key": null,
     "origin": "feed:bleepingcomputer",
-    "added_at": "2026-12-09T00:46:31Z"
+    "added_at": "2026-12-09T00:46:31Z",
+    "image": "https://www.bleepstatic.com/content/hl-images/2026/12/08/agco.jpg"
   },
   {
     "id": "S164",
@@ -285,7 +319,8 @@
     "is_primary": true,
     "vendor_key": "palo alto networks",
     "origin": "query:ot-security",
-    "added_at": "2026-12-09T12:51:17Z"
+    "added_at": "2026-12-09T12:51:17Z",
+    "image": "https://www.paloaltonetworks.com/blog/wp-content/uploads/2026/12/attackpath-230x135.png"
   },
   {
     "id": "S163",
@@ -301,7 +336,8 @@
     "is_primary": false,
     "vendor_key": null,
     "origin": "query:manufacturing",
-    "added_at": "2026-12-09T00:46:31Z"
+    "added_at": "2026-12-09T00:46:31Z",
+    "image": "https://images.dailycaller.com/image/width=1280,height=549,fit=cover,format=webp,f=auto/https://cdn01.dailycaller.com/wp-content/uploads/2023/02/GettyImages-1229209981.jpg"
   },
   {
     "id": "S162",
@@ -317,7 +353,8 @@
     "is_primary": false,
     "vendor_key": null,
     "origin": "query:ics-scada",
-    "added_at": "2026-12-09T00:46:31Z"
+    "added_at": "2026-12-09T00:46:31Z",
+    "image": "https://socprime.com/wp-content/uploads/Image_bg-1.png"
   },
   {
     "id": "S165",
@@ -333,7 +370,8 @@
     "is_primary": true,
     "vendor_key": null,
     "origin": "query:ci-policy",
-    "added_at": "2026-12-09T12:51:17Z"
+    "added_at": "2026-12-09T12:51:17Z",
+    "image": ""
   },
   {
     "id": "S159",
@@ -349,7 +387,8 @@
     "is_primary": true,
     "vendor_key": null,
     "origin": "query:water",
-    "added_at": "2026-12-08T13:19:05Z"
+    "added_at": "2026-12-08T13:19:05Z",
+    "image": "https://images.lrus.wolterskluwer.com/cpr_topstoryimage_12072026_300x180.jpeg"
   },
   {
     "id": "S157",
@@ -365,7 +404,8 @@
     "is_primary": false,
     "vendor_key": null,
     "origin": "query:ot-security-market",
-    "added_at": "2026-12-08T02:07:35Z"
+    "added_at": "2026-12-08T02:07:35Z",
+    "image": ""
   },
   {
     "id": "S160",
@@ -381,7 +421,8 @@
     "is_primary": false,
     "vendor_key": null,
     "origin": "query:manufacturing",
-    "added_at": "2026-12-08T13:19:05Z"
+    "added_at": "2026-12-08T13:19:05Z",
+    "image": ""
   },
   {
     "id": "S158",
@@ -397,7 +438,8 @@
     "is_primary": true,
     "vendor_key": "rockwell automation",
     "origin": "query:automation-vendor-security",
-    "added_at": "2026-12-08T02:07:35Z"
+    "added_at": "2026-12-08T02:07:35Z",
+    "image": "https://s.yimg.com/lo/mysterio/api/f90108b4393c52edff1650e1dff92969bfaa3ab95bdf606ed1bd9c6e7a6db8d6/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fzacks.com%2Fc43cd6b24146e78eb6dd03c0794ba70e.jpg_up.jpg"
   },
   {
     "id": "S156",
@@ -413,7 +455,8 @@
     "is_primary": false,
     "vendor_key": null,
     "origin": "feed:utility-dive",
-    "added_at": "2026-12-08T02:07:35Z"
+    "added_at": "2026-12-08T02:07:35Z",
+    "image": ""
   },
   {
     "id": "S149",
@@ -429,7 +472,8 @@
     "is_primary": false,
     "vendor_key": null,
     "origin": "query:ci-policy",
-    "added_at": "2026-12-07T11:39:03Z"
+    "added_at": "2026-12-07T11:39:03Z",
+    "image": ""
   },
   {
     "id": "S151",
@@ -445,7 +489,8 @@
     "is_primary": false,
     "vendor_key": null,
     "origin": "query:frameworks",
-    "added_at": "2026-12-07T11:39:03Z"
+    "added_at": "2026-12-07T11:39:03Z",
+    "image": "https://images.highwise.com/stories/507155-1796639091406.jpg"
   },
   {
     "id": "S152",
@@ -461,7 +506,8 @@
     "is_primary": false,
     "vendor_key": null,
     "origin": "query:manufacturing",
-    "added_at": "2026-12-07T11:39:03Z"
+    "added_at": "2026-12-07T11:39:03Z",
+    "image": ""
   },
   {
     "id": "S153",
@@ -477,7 +523,8 @@
     "is_primary": false,
     "vendor_key": null,
     "origin": "query:ot-security",
-    "added_at": "2026-12-07T11:39:03Z"
+    "added_at": "2026-12-07T11:39:03Z",
+    "image": "https://pimg.mk.co.kr/news/cms/202612/08/20261208_01160103000001_L00.jpg"
   },
   {
     "id": "S154",
@@ -493,7 +540,8 @@
     "is_primary": false,
     "vendor_key": "zscaler",
     "origin": "feed:industrial-cyber",
-    "added_at": "2026-12-07T11:39:03Z"
+    "added_at": "2026-12-07T11:39:03Z",
+    "image": "https://industrialcyber.co/wp-content/uploads/2026/12/2026.12.07-Mirai-botnet-command-injection-and-decade-old-flaws-drive-attacks-on-industrial-IoT-devices-Zscaler-finds.webp"
   },
   {
     "id": "S150",
@@ -509,7 +557,8 @@
     "is_primary": true,
     "vendor_key": null,
     "origin": "feed:industrial-cyber",
-    "added_at": "2026-12-07T11:39:03Z"
+    "added_at": "2026-12-07T11:39:03Z",
+    "image": "https://industrialcyber.co/wp-content/uploads/2026/12/2023.04.04-Australia-proposes-reform-to-aviation-maritime-transport-security-settings-seeks-industry-feedback.webp"
   },
   {
     "id": "S155",
@@ -525,7 +574,8 @@
     "is_primary": false,
     "vendor_key": "sans",
     "origin": "feed:industrial-cyber",
-    "added_at": "2026-12-07T11:39:03Z"
+    "added_at": "2026-12-07T11:39:03Z",
+    "image": "https://industrialcyber.co/wp-content/uploads/2026/12/2026.12.07-Adaptive-malware-supply-chain-compromises-and-removable-media-attacks-expose-OT-security-weaknesses-SANS-finds.webp"
   },
   {
     "id": "S148",
@@ -541,7 +591,8 @@
     "is_primary": true,
     "vendor_key": null,
     "origin": "query:manufacturing",
-    "added_at": "2026-12-07T01:54:11Z"
+    "added_at": "2026-12-07T01:54:11Z",
+    "image": "https://cphoto.asiae.co.kr/listimglink/1/2026120713585936958_1796619538.jpg"
   },
   {
     "id": "S146",
@@ -557,7 +608,8 @@
     "is_primary": true,
     "vendor_key": null,
     "origin": "query:oil-gas",
-    "added_at": "2026-12-06T19:19:12Z"
+    "added_at": "2026-12-06T19:19:12Z",
+    "image": ""
   },
   {
     "id": "S147",
@@ -573,7 +625,8 @@
     "is_primary": false,
     "vendor_key": null,
     "origin": "query:ci-policy",
-    "added_at": "2026-12-06T19:19:12Z"
+    "added_at": "2026-12-06T19:19:12Z",
+    "image": "https://www.israeldefense.co.il/sites/default/files/2026-12/c_73645_0.jpg"
   },
   {
     "id": "S145",
@@ -589,7 +642,8 @@
     "is_primary": false,
     "vendor_key": null,
     "origin": "query:threat-actors",
-    "added_at": "2026-12-06T01:44:10Z"
+    "added_at": "2026-12-06T01:44:10Z",
+    "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2021/11/08/rkv48uUwt/rkv48uUwt_0_0_850_479_0_large.jpg"
   },
   {
     "id": "S144",
@@ -605,7 +659,8 @@
     "is_primary": false,
     "vendor_key": null,
     "origin": "query:ci-policy",
-    "added_at": "2026-12-05T19:18:54Z"
+    "added_at": "2026-12-05T19:18:54Z",
+    "image": "https://news.lavx.hu/api/media/file/fbi-warns-hackers-use-autonomous-ai-frameworks-against-government-and-critical-infrastructure_gen_1796537486021-1200x630.jpg"
   },
   {
     "id": "S143",
@@ -621,7 +676,8 @@
     "is_primary": false,
     "vendor_key": null,
     "origin": "query:ics-scada",
-    "added_at": "2026-12-04T19:09:58Z"
+    "added_at": "2026-12-04T19:09:58Z",
+    "image": ""
   },
   {
     "id": "S142",
@@ -637,7 +693,8 @@
     "is_primary": false,
     "vendor_key": null,
     "origin": "feed:helpnetsecurity",
-    "added_at": "2026-12-04T09:44:54Z"
+    "added_at": "2026-12-04T09:44:54Z",
+    "image": "https://img.helpnetsecurity.com/wp-content/uploads/2026/07/28092757/ot-critical-infrastructure-1500.webp"
   },
   {
     "id": "S136",
@@ -653,7 +710,8 @@
     "is_primary": false,
     "vendor_key": "codesys",
     "origin": "feed:the-hacker-news",
-    "added_at": "2026-12-03T18:16:15Z"
+    "added_at": "2026-12-03T18:16:15Z",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEix8Ig7r0TqBGEuWxq9zvl9R_J_6uk11m1PtHoA8dUTyszn_U7G7rrWmvfdeKln900CYbjGFh_oJ4KFr_YObq87Ype9_9uA0SMA-FRJO31xec54M6nrzdK901ZFRlE6y6751ohY3J5wfxz2oEmPVGP2ckobpP0Sh5mRlbfAUyrpJaPHvXgzqkmYoP9MpQY/s1600/plc2shell.jpg"
   },
   {
     "id": "S137",
@@ -669,7 +727,8 @@
     "is_primary": true,
     "vendor_key": null,
     "origin": "feed:the-hacker-news",
-    "added_at": "2026-12-03T18:16:15Z"
+    "added_at": "2026-12-03T18:16:15Z",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgZQqU6b1iqH4-VsBg1RwK7oAiQBbY9bg-TBfZK5xFCoEUTtqwgYYjvaCtKNs6gysNk3vwi_-G7mzsNXWhlaaN331jcfPby9oHoTpFThFyk31cgbxd9EQ47L6LdIzZgEBmVOXSr4T_szYFQiBKK4lw-Yvo0UnT62kwwhyXwNeT4hYyPDrBCkeplDkK2exgL/s1600/uk-ransomware.png"
   },
   {
     "id": "S139",
@@ -685,7 +744,8 @@
     "is_primary": true,
     "vendor_key": null,
     "origin": "feed:cybersecurity-dive",
-    "added_at": "2026-12-03T18:16:15Z"
+    "added_at": "2026-12-03T18:16:15Z",
+    "image": ""
   },
   {
     "id": "S140",
@@ -701,7 +761,8 @@
     "is_primary": true,
     "vendor_key": "nozomi networks",
     "origin": "query:ot-security",
-    "added_at": "2026-12-03T18:16:15Z"
+    "added_at": "2026-12-03T18:16:15Z",
+    "image": ""
   },
   {
     "id": "S138",
@@ -717,7 +778,8 @@
     "is_primary": false,
     "vendor_key": null,
     "origin": "feed:the-hacker-news",
-    "added_at": "2026-12-03T18:16:15Z"
+    "added_at": "2026-12-03T18:16:15Z",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi04wGsOJTMIwKTOmQH5by1t0x9TzcdnaQ6X6eYV332OTXq7HI5GbANSatMxd73imbuFQsIFFY0epLe4_3ePSzAYbTM6WoAHWrgBJs5kAMuHWua3M-HcD_N21k5KcC2xB_wAwP15R9WV4KEGasR5SYKxOyUPmhcqBpuEAexCTg4FyngLQSXov-ajiwVufKk/s1600/iran-hackers.png"
   },
   {
     "id": "S141",
@@ -733,7 +795,8 @@
     "is_primary": false,
     "vendor_key": null,
     "origin": "feed:cybersecurity-dive",
-    "added_at": "2026-12-03T18:16:15Z"
+    "added_at": "2026-12-03T18:16:15Z",
+    "image": ""
   },
   {
     "id": "S133",
@@ -749,7 +812,8 @@
     "is_primary": true,
     "vendor_key": null,
     "origin": "feed:the-record",
-    "added_at": "2026-12-02T16:13:11Z"
+    "added_at": "2026-12-02T16:13:11Z",
+    "image": "https://cms.therecord.media/uploads/Kyiv_electricity_1_a6d92e2c6f.jpg"
   },
   {
     "id": "S132",
@@ -765,7 +829,8 @@
     "is_primary": true,
     "vendor_key": "palo alto networks",
     "origin": "feed:unit42",
-    "added_at": "2026-12-02T16:13:11Z"
+    "added_at": "2026-12-02T16:13:11Z",
+    "image": "https://unit42.paloaltonetworks.com/wp-content/uploads/2026/12/AdobeStock_799983387-1-1-scaled.jpg"
   },
   {
     "id": "S134",
@@ -781,7 +846,8 @@
     "is_primary": false,
     "vendor_key": null,
     "origin": "query:transport",
-    "added_at": "2026-12-02T16:13:11Z"
+    "added_at": "2026-12-02T16:13:11Z",
+    "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/11/27/Immagini/Ritagli/Imagoeconomica_2663228-U87742520377wKO-1440x752@IlSole24Ore-Web.jpg?r=1170x507"
   },
   {
     "id": "S135",
@@ -797,7 +863,8 @@
     "is_primary": true,
     "vendor_key": null,
     "origin": "feed:industrial-cyber",
-    "added_at": "2026-12-02T16:13:11Z"
+    "added_at": "2026-12-02T16:13:11Z",
+    "image": "https://industrialcyber.co/wp-content/uploads/2025/05/CISA-Advisory-left.webp"
   },
   {
     "id": "S127",
@@ -813,7 +880,8 @@
     "is_primary": true,
     "vendor_key": null,
     "origin": "feed:industrial-cyber",
-    "added_at": "2026-12-01T19:34:17Z"
+    "added_at": "2026-12-01T19:34:17Z",
+    "image": "https://industrialcyber.co/wp-content/uploads/2026/07/CISA-global-partners.webp"
   },
   {
     "id": "S129",
@@ -829,7 +897,8 @@
     "is_primary": true,
     "vendor_key": "waterfall security",
     "origin": "feed:waterfall",
-    "added_at": "2026-12-01T19:34:17Z"
+    "added_at": "2026-12-01T19:34:17Z",
+    "image": "https://waterfall-security.com/wp-content/uploads/2026/12/13-ways-sra-ebook-banner-1920.webp"
   },
   {
     "id": "S130",
@@ -845,7 +914,8 @@
     "is_primary": false,
     "vendor_key": null,
     "origin": "query:ot-vendor-sites",
-    "added_at": "2026-12-01T19:34:17Z"
+    "added_at": "2026-12-01T19:34:17Z",
+    "image": "https://cdn.prod.website-files.com/645a45d56fc4750d4edd96fe/6b118070fc0d364bc68cf240_2026-AI-agents-used-against-CH_FEATURED.webp"
   },
   {
     "id": "S128",
@@ -861,7 +931,8 @@
     "is_primary": true,
     "vendor_key": null,
     "origin": "feed:industrial-cyber",
-    "added_at": "2026-12-01T19:34:17Z"
+    "added_at": "2026-12-01T19:34:17Z",
+    "image": "https://industrialcyber.co/wp-content/uploads/2026/12/2026.12.01-Peninsula-Energy-cyber-incident-disrupts-Wyoming-uranium-operations-as-Osaki-Electric-prepares-staged-production-restart.webp"
   },
   {
     "id": "S131",
@@ -877,7 +948,8 @@
     "is_primary": true,
     "vendor_key": "waterfall security solutions",
     "origin": "query:ot-security",
-    "added_at": "2026-12-01T19:34:17Z"
+    "added_at": "2026-12-01T19:34:17Z",
+    "image": "https://images.highwise.com/media/tech_cybersecurity.jpg"
   },
   {
     "id": "S124",
@@ -893,7 +965,8 @@
     "is_primary": true,
     "vendor_key": "palo alto networks",
     "origin": "feed:unit42",
-    "added_at": "2026-12-01T02:16:48Z"
+    "added_at": "2026-12-01T02:16:48Z",
+    "image": "https://unit42.paloaltonetworks.com/wp-content/uploads/2026/11/08_Cybercrime_Category_1920x900-1.jpg"
   },
   {
     "id": "S125",
@@ -909,7 +982,8 @@
     "is_primary": false,
     "vendor_key": null,
     "origin": "query:water",
-    "added_at": "2026-12-01T02:16:48Z"
+    "added_at": "2026-12-01T02:16:48Z",
+    "image": "https://files.cyberriskalliance.com/wp-content/uploads/2024/12/121724_water_treatment_plant.jpg"
   },
   {
     "id": "S126",
@@ -925,7 +999,8 @@
     "is_primary": false,
     "vendor_key": null,
     "origin": "feed:industrial-cyber",
-    "added_at": "2026-12-01T02:16:48Z"
+    "added_at": "2026-12-01T02:16:48Z",
+    "image": "https://industrialcyber.co/wp-content/uploads/2026/11/2026.11.30-Japans-economic-security-law-draws-on-ISA-IEC-62443-to-strengthen-cybersecurity-oversight-of-critical-infrastructure.webp"
   },
   {
     "id": "S123",
@@ -941,7 +1016,8 @@
     "is_primary": true,
     "vendor_key": null,
     "origin": "query:ci-policy",
-    "added_at": "2026-11-28T20:57:49Z"
+    "added_at": "2026-11-28T20:57:49Z",
+    "image": "https://www.quiverquant.com/images/W000830_congress.png"
   },
   {
     "id": "S122",

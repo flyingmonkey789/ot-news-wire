@@ -6,7 +6,15 @@
     <description>The OT security news aggregator</description>
     <language>en-us</language>
     <atom:link href="https://otnewswire.com/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 10 Dec 2026 15:25:47 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 22:13:07 +0000</lastBuildDate>
+    <item>
+      <title>Foreign hackers breached US Cyber Command networks, Pentagon halts software pipeline, NBC reports</title>
+      <link>https://ceoeconomy.com/article/foreign-hackers-breached-us-cyber-command-networks-pentagon-halts-soft</link>
+      <guid isPermaLink="true">https://ceoeconomy.com/article/foreign-hackers-breached-us-cyber-command-networks-pentagon-halts-soft</guid>
+      <pubDate>Thu, 10 Dec 2026 22:13:07 +0000</pubDate>
+      <category>Incidents</category>
+      <description>NBC reports foreign hackers breached US Cyber Command networks and the Pentagon halted a software pipeline, an IT-focused government intrusion with limited OT impact reported. (Source: CEO Economy)</description>
+    </item>
     <item>
       <title>UK unveils National Cyber Action Plan to counter state-backed cyberattacks, ransomware and emerging AI-enabled threats</title>
       <link>https://industrialcyber.co/regulation-standards-and-compliance/uk-unveils-national-cyber-action-plan-to-counter-state-backed-cyberattacks-ransomware-and-emerging-ai-enabled-threats/</link>
