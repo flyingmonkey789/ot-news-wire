@@ -1,5 +1,56 @@
 [
   {
+    "id": "S188",
+    "url": "https://timesofindia.indiatimes.com/videos/international/uk-nuclear-research-agency-shuts-down-after-shock-cyberattack-sensitive-data-at-risk/videoshow/136688273.cms",
+    "published": "2026-12-12T18:35:04Z",
+    "category": "Incidents",
+    "source": "The Times of India",
+    "sector": "Government",
+    "title": "UK Nuclear Research Agency Shuts Down After Shock Cyberattack; Sensitive Data At Risk?",
+    "summary": "A UK nuclear research agency shut down after a cyberattack, with reports that sensitive data may be at risk, highlighting the threat to government-linked nuclear research operations.",
+    "score": 7,
+    "source_type": "media",
+    "is_primary": false,
+    "vendor_key": null,
+    "origin": "query:manufacturing",
+    "added_at": "2026-12-12T19:50:08Z",
+    "image": "https://static.toiimg.com/thumb/msid-136688273,width-1280,height-720,imgsize-28964,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg"
+  },
+  {
+    "id": "S189",
+    "url": "https://wisevoter.com/world/2026/12/12/ukrainian-missile-drone-maker-cyberattack-germany",
+    "published": "2026-12-12T17:15:00Z",
+    "category": "Incidents",
+    "source": "Wisevoter",
+    "sector": "Manufacturing",
+    "title": "Ukrainian Missile-Drone Maker Reports Cyberattack and Surveillance at Its German Factories",
+    "summary": "A Ukrainian missile-drone manufacturer reported a cyberattack and surveillance activity at its German factories, indicating a targeted intrusion affecting industrial production sites.",
+    "score": 7,
+    "source_type": "media",
+    "is_primary": false,
+    "vendor_key": null,
+    "origin": "query:manufacturing",
+    "added_at": "2026-12-12T19:50:08Z",
+    "image": "https://images.highwise.com/stories/557513-1797095872774.jpg"
+  },
+  {
+    "id": "S190",
+    "url": "https://www.thecooldown.com/green-business/lg-energy-solution-cyberattack-production-halt/",
+    "published": "2026-12-12T08:50:00Z",
+    "category": "Incidents",
+    "source": "The Cool Down",
+    "sector": "Cross-sector",
+    "title": "Tesla, GM battery supplier resumes after cyberattack halted production at every factory worldwide",
+    "summary": "A battery supplier to Tesla and GM resumed production after a cyberattack halted output at its factories worldwide, showing supply-chain manufacturing disruption.",
+    "score": 7,
+    "source_type": "media",
+    "is_primary": false,
+    "vendor_key": null,
+    "origin": "query:manufacturing",
+    "added_at": "2026-12-12T19:50:08Z",
+    "image": "https://www.thecooldown.com/wp-content/uploads/2026/12/LG-Energy-Solution-cyberattackimage-recLZUa1L8dlvqttd-1.jpg"
+  },
+  {
     "id": "S183",
     "url": "https://wisevoter.com/world/2026/12/11/salto-iec-62443-4-1-certification",
     "published": "2026-12-11T09:26:00Z",
@@ -3073,7 +3124,8 @@
     "is_primary": true,
     "vendor_key": null,
     "origin": "feed:industrial-cyber",
-    "added_at": "2026-10-24T22:00:30Z"
+    "added_at": "2026-10-24T22:00:30Z",
+    "image": "https://industrialcyber.co/wp-content/uploads/2025/07/2025.07.24-US-Coast-Guard-unveils-cybersecurity-FAQs-for-MTSA-regulated-facilities-and-vessels.webp"
   },
   {
     "id": "S1",
@@ -3089,7 +3141,8 @@
     "is_primary": true,
     "vendor_key": null,
     "origin": "feed:eset",
-    "added_at": "2026-10-24T21:57:07Z"
+    "added_at": "2026-10-24T21:57:07Z",
+    "image": "https://web-assets.esetstatic.com/blog/2026/10-26/mythicratatoskr/mythicratatoskr-yggdrasil-uac0099-sandworm.jpg"
   },
   {
     "id": "S5",
@@ -3105,7 +3158,8 @@
     "is_primary": true,
     "vendor_key": "forescout",
     "origin": "feed:forescout",
-    "added_at": "2026-10-24T21:58:40Z"
+    "added_at": "2026-10-24T21:58:40Z",
+    "image": ""
   },
   {
     "id": "S3",
@@ -3121,7 +3175,8 @@
     "is_primary": false,
     "vendor_key": null,
     "origin": "feed:industrial-cyber",
-    "added_at": "2026-10-24T21:58:40Z"
+    "added_at": "2026-10-24T21:58:40Z",
+    "image": "https://industrialcyber.co/wp-content/uploads/2026/07/CISA-Advisory-FBI-left.webp"
   },
   {
     "id": "S7",
@@ -3137,7 +3192,8 @@
     "is_primary": true,
     "vendor_key": "dragos",
     "origin": "feed:industrial-cyber",
-    "added_at": "2026-10-24T22:00:30Z"
+    "added_at": "2026-10-24T22:00:30Z",
+    "image": "https://industrialcyber.co/wp-content/uploads/2026/10/2026.10.21-Accenture-Dragos-and-SANS-Institute-launch-10-million-initiative-to-strengthen-cybersecurity-at-US-utilities.webp"
   },
   {
     "id": "S4",
@@ -3153,6 +3209,7 @@
     "is_primary": true,
     "vendor_key": null,
     "origin": "feed:cisa-news",
-    "added_at": "2026-10-24T21:58:40Z"
+    "added_at": "2026-10-24T21:58:40Z",
+    "image": ""
   }
 ]

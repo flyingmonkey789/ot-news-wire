@@ -1,5 +1,3 @@
-{"ts": "2026-11-21T11:11:27Z", "fetched": 1250, "new": 39, "prefiltered_out": 35, "reviewed": 4, "published": 1, "regrouped": 0, "failing_feeds": 2, "api_calls": 1, "input_tokens": 3779, "output_tokens": 378, "feed_size": 94}
-{"ts": "2026-11-21T18:00:06Z", "fetched": 1245, "new": 32, "prefiltered_out": 30, "reviewed": 2, "published": 0, "regrouped": 0, "failing_feeds": 2, "api_calls": 1, "input_tokens": 3503, "output_tokens": 159, "feed_size": 94}
 {"ts": "2026-11-21T23:22:58Z", "fetched": 1263, "new": 23, "prefiltered_out": 21, "reviewed": 2, "published": 0, "regrouped": 0, "failing_feeds": 2, "api_calls": 1, "input_tokens": 3445, "output_tokens": 157, "feed_size": 94}
 {"ts": "2026-11-22T06:55:53Z", "fetched": 1203, "new": 29, "prefiltered_out": 24, "reviewed": 5, "published": 0, "regrouped": 0, "failing_feeds": 2, "api_calls": 1, "input_tokens": 3734, "output_tokens": 331, "feed_size": 94}
 {"ts": "2026-11-22T15:23:20Z", "fetched": 1259, "new": 32, "prefiltered_out": 25, "reviewed": 7, "published": 1, "regrouped": 0, "failing_feeds": 2, "api_calls": 1, "input_tokens": 3650, "output_tokens": 586, "feed_size": 95}
@@ -52,3 +50,4 @@
 {"ts": "2026-12-11T02:06:05Z", "fetched": 1437, "new": 64, "prefiltered_out": 53, "reviewed": 11, "published": 1, "regrouped": 0, "failing_feeds": 2, "api_calls": 1, "input_tokens": 5050, "output_tokens": 906, "feed_size": 181}
 {"ts": "2026-12-11T10:18:50Z", "fetched": 1429, "new": 79, "prefiltered_out": 63, "reviewed": 16, "published": 3, "regrouped": 1, "failing_feeds": 2, "api_calls": 1, "input_tokens": 5796, "output_tokens": 1225, "feed_size": 184}
 {"ts": "2026-12-12T04:15:42Z", "fetched": 1393, "new": 166, "prefiltered_out": 140, "reviewed": 26, "published": 2, "regrouped": 0, "failing_feeds": 2, "api_calls": 2, "input_tokens": 9847, "output_tokens": 1859, "feed_size": 186}
+{"ts": "2026-12-12T19:50:08Z", "fetched": 1350, "new": 100, "prefiltered_out": 89, "reviewed": 11, "published": 3, "regrouped": 0, "failing_feeds": 2, "api_calls": 1, "input_tokens": 4495, "output_tokens": 982, "feed_size": 189}

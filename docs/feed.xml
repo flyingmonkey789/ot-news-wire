@@ -6,7 +6,31 @@
     <description>The OT security news aggregator</description>
     <language>en-us</language>
     <atom:link href="https://otnewswire.com/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 11 Dec 2026 09:26:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 18:35:04 +0000</lastBuildDate>
+    <item>
+      <title>UK Nuclear Research Agency Shuts Down After Shock Cyberattack; Sensitive Data At Risk?</title>
+      <link>https://timesofindia.indiatimes.com/videos/international/uk-nuclear-research-agency-shuts-down-after-shock-cyberattack-sensitive-data-at-risk/videoshow/136688273.cms</link>
+      <guid isPermaLink="true">https://timesofindia.indiatimes.com/videos/international/uk-nuclear-research-agency-shuts-down-after-shock-cyberattack-sensitive-data-at-risk/videoshow/136688273.cms</guid>
+      <pubDate>Sat, 12 Dec 2026 18:35:04 +0000</pubDate>
+      <category>Incidents</category>
+      <description>A UK nuclear research agency shut down after a cyberattack, with reports that sensitive data may be at risk, highlighting the threat to government-linked nuclear research operations. (Source: The Times of India)</description>
+    </item>
+    <item>
+      <title>Ukrainian Missile-Drone Maker Reports Cyberattack and Surveillance at Its German Factories</title>
+      <link>https://wisevoter.com/world/2026/12/12/ukrainian-missile-drone-maker-cyberattack-germany</link>
+      <guid isPermaLink="true">https://wisevoter.com/world/2026/12/12/ukrainian-missile-drone-maker-cyberattack-germany</guid>
+      <pubDate>Sat, 12 Dec 2026 17:15:00 +0000</pubDate>
+      <category>Incidents</category>
+      <description>A Ukrainian missile-drone manufacturer reported a cyberattack and surveillance activity at its German factories, indicating a targeted intrusion affecting industrial production sites. (Source: Wisevoter)</description>
+    </item>
+    <item>
+      <title>Tesla, GM battery supplier resumes after cyberattack halted production at every factory worldwide</title>
+      <link>https://www.thecooldown.com/green-business/lg-energy-solution-cyberattack-production-halt/</link>
+      <guid isPermaLink="true">https://www.thecooldown.com/green-business/lg-energy-solution-cyberattack-production-halt/</guid>
+      <pubDate>Sat, 12 Dec 2026 08:50:00 +0000</pubDate>
+      <category>Incidents</category>
+      <description>A battery supplier to Tesla and GM resumed production after a cyberattack halted output at its factories worldwide, showing supply-chain manufacturing disruption. (Source: The Cool Down)</description>
+    </item>
     <item>
       <title>Salto Secure Development Lifecycle Achieves IEC 62443-4-1 Certification</title>
       <link>https://wisevoter.com/world/2026/12/11/salto-iec-62443-4-1-certification</link>
