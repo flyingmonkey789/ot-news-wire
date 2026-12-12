@@ -17,6 +17,23 @@
     "image": "https://images.highwise.com/stories/547668-1796983554044.jpg"
   },
   {
+    "id": "S186",
+    "url": "https://www.newsbytesapp.com/news/science/changi-airport-cyberattack-exposed-17-million-travelers-booking-and-passport-details/tldr",
+    "published": "2026-12-11T08:30:26Z",
+    "category": "Incidents",
+    "source": "NewsBytes",
+    "sector": "Government",
+    "title": "Changi Airport cyberattack exposed 1.7 million travelers' booking and passport details",
+    "summary": "Singapore's Changi Airport suffered a cyberattack exposing booking and passport details of about 1.7 million travelers, an IT-side breach with critical-infrastructure relevance.",
+    "score": 6,
+    "source_type": "media",
+    "is_primary": false,
+    "vendor_key": null,
+    "origin": "query:transport",
+    "added_at": "2026-12-12T04:15:42Z",
+    "image": ""
+  },
+  {
     "id": "S184",
     "url": "https://industrialcyber.co/ransomware/caspian-raven-targets-energy-defense-and-government-organizations-across-caspian-region-check-point-finds/",
     "published": "2026-12-11T06:46:32Z",
@@ -100,6 +117,23 @@
     "origin": "feed:industrial-cyber",
     "added_at": "2026-12-10T19:47:26Z",
     "image": "https://mmx.prnewswire.com/media/MS2051278/Platform-Overview.jpg?id=OA3124056"
+  },
+  {
+    "id": "S187",
+    "url": "https://ics-cert.kaspersky.com/publications/reports/2026/12/10/a-brief-overview-of-the-main-incidents-in-industrial-cybersecurity-q3-2026/?utm_source=ics-cert.kaspersky.com&utm_medium=rss&utm_campaign=main",
+    "published": "2026-12-10T09:00:00Z",
+    "category": "Research",
+    "source": "Kaspersky ICS CERT",
+    "sector": "Water",
+    "title": "A brief overview of the main incidents in industrial cybersecurity. Q3 2026",
+    "summary": "Kaspersky ICS CERT's Q3 2026 review of major industrial cybersecurity incidents highlights continued exposure of US water utilities due to underinvestment in security.",
+    "score": 6,
+    "source_type": "research",
+    "is_primary": true,
+    "vendor_key": "kaspersky",
+    "origin": "feed:kaspersky-ics",
+    "added_at": "2026-12-12T04:15:42Z",
+    "image": ""
   },
   {
     "id": "S181",
@@ -2053,7 +2087,8 @@
     "is_primary": false,
     "vendor_key": null,
     "origin": "feed:helpnetsecurity",
-    "added_at": "2026-11-12T15:09:59Z"
+    "added_at": "2026-11-12T15:09:59Z",
+    "image": "https://img.helpnetsecurity.com/wp-content/uploads/2026/11/11171410/key-red-1500.webp"
   },
   {
     "id": "S62",
@@ -2069,7 +2104,8 @@
     "is_primary": false,
     "vendor_key": "nozomi networks",
     "origin": "query:automation-vendor-security",
-    "added_at": "2026-11-12T15:09:59Z"
+    "added_at": "2026-11-12T15:09:59Z",
+    "image": ""
   },
   {
     "id": "S65",
@@ -2085,7 +2121,8 @@
     "is_primary": true,
     "vendor_key": "siemens",
     "origin": "feed:cisa-ics",
-    "added_at": "2026-11-12T18:02:05Z"
+    "added_at": "2026-11-12T18:02:05Z",
+    "image": ""
   },
   {
     "id": "S64",
@@ -2101,7 +2138,8 @@
     "is_primary": false,
     "vendor_key": null,
     "origin": "query:ot-security",
-    "added_at": "2026-11-12T16:17:57Z"
+    "added_at": "2026-11-12T16:17:57Z",
+    "image": ""
   },
   {
     "id": "S69",
@@ -2117,7 +2155,8 @@
     "is_primary": true,
     "vendor_key": null,
     "origin": "query:transport",
-    "added_at": "2026-11-13T09:13:22Z"
+    "added_at": "2026-11-13T09:13:22Z",
+    "image": "https://logos-pres.md/wp-content/uploads/2026/11/kiberataka2.webp"
   },
   {
     "id": "S58",
@@ -2133,7 +2172,8 @@
     "is_primary": true,
     "vendor_key": "cloud range",
     "origin": "feed:industrial-cyber",
-    "added_at": "2026-11-12T10:18:52Z"
+    "added_at": "2026-11-12T10:18:52Z",
+    "image": "https://industrialcyber.co/wp-content/uploads/2024/10/cloud-range-news.webp"
   },
   {
     "id": "S59",
@@ -2149,7 +2189,8 @@
     "is_primary": false,
     "vendor_key": null,
     "origin": "query:manufacturing",
-    "added_at": "2026-11-12T10:18:52Z"
+    "added_at": "2026-11-12T10:18:52Z",
+    "image": ""
   },
   {
     "id": "S60",
@@ -2165,7 +2206,8 @@
     "is_primary": false,
     "vendor_key": null,
     "origin": "feed:bleepingcomputer",
-    "added_at": "2026-11-12T10:18:52Z"
+    "added_at": "2026-11-12T10:18:52Z",
+    "image": "https://www.bleepstatic.com/content/hl-images/2024/03/05/hand.jpg"
   },
   {
     "id": "S57",
@@ -2181,7 +2223,8 @@
     "is_primary": false,
     "vendor_key": "cisco",
     "origin": "query:ot-security",
-    "added_at": "2026-11-12T08:27:39Z"
+    "added_at": "2026-11-12T08:27:39Z",
+    "image": ""
   },
   {
     "id": "S56",
@@ -2197,7 +2240,8 @@
     "is_primary": false,
     "vendor_key": null,
     "origin": "feed:helpnetsecurity",
-    "added_at": "2026-11-12T06:21:17Z"
+    "added_at": "2026-11-12T06:21:17Z",
+    "image": "https://img.helpnetsecurity.com/wp-content/uploads/2026/09/10094946/industrial_network-1500.webp"
   },
   {
     "id": "S55",
@@ -2213,7 +2257,8 @@
     "is_primary": false,
     "vendor_key": "simspace",
     "origin": "query:operational-technology",
-    "added_at": "2026-11-11T20:14:59Z"
+    "added_at": "2026-11-11T20:14:59Z",
+    "image": "https://securitybrief.co.nz/uploads/story/2026/11/11/compatible_industrial-control-room-factory-floor-cybersecurity-simulation-story-324191.jpg"
   },
   {
     "id": "S54",
@@ -2229,7 +2274,8 @@
     "is_primary": true,
     "vendor_key": null,
     "origin": "query:ci-policy",
-    "added_at": "2026-11-11T15:05:44Z"
+    "added_at": "2026-11-11T15:05:44Z",
+    "image": "https://homeland411.com/wp-content/uploads/2026/11/hero_ncsc_cyas_command_center_wire.webp"
   },
   {
     "id": "S53",
@@ -2245,7 +2291,8 @@
     "is_primary": false,
     "vendor_key": null,
     "origin": "query:transport",
-    "added_at": "2026-11-11T12:10:52Z"
+    "added_at": "2026-11-11T12:10:52Z",
+    "image": "https://www.atribuna.com.br/image/policy:1.536523:1794479817/image.jpg?f=3x2"
   },
   {
     "id": "S52",
@@ -2261,7 +2308,8 @@
     "is_primary": false,
     "vendor_key": null,
     "origin": "query:operational-technology",
-    "added_at": "2026-11-10T17:57:42Z"
+    "added_at": "2026-11-10T17:57:42Z",
+    "image": "https://cmg-cmg-tv-10090-prod.cdn.arcpublishing.com/resizer/v2/https%3A%2F%2Fcloudfront-us-east-1.images.arcpublishing.com%2Fcmg%2FI7YDM2XWWNEK3BTG6DL6YJ3HLE.jpg?auth=1dcf55c2caa9566b2693bf075ffc50016b9d56e07276da8e316b39d5a146a5c3&width=1200&height=630&smart=true"
   },
   {
     "id": "S51",
@@ -2277,7 +2325,8 @@
     "is_primary": false,
     "vendor_key": null,
     "origin": "query:ci-policy",
-    "added_at": "2026-11-10T17:06:28Z"
+    "added_at": "2026-11-10T17:06:28Z",
+    "image": "https://assets.infosecurity-magazine.com/webpage/og/99115bf3-ff92-49ce-9e4b-039d2c961a14.jpg"
   },
   {
     "id": "S48",
@@ -2293,7 +2342,8 @@
     "is_primary": true,
     "vendor_key": null,
     "origin": "feed:industrial-cyber",
-    "added_at": "2026-11-10T07:27:37Z"
+    "added_at": "2026-11-10T07:27:37Z",
+    "image": "https://industrialcyber.co/wp-content/uploads/2026/11/2026.11.10-CISAs-Installed-Base-Program-to-help-OEMs-identify-and-secure-internet-exposed-OT-assets-across-critical-infrastructure.webp"
   },
   {
     "id": "S49",
@@ -2309,7 +2359,8 @@
     "is_primary": true,
     "vendor_key": "nozomi networks",
     "origin": "feed:industrial-cyber",
-    "added_at": "2026-11-10T07:27:37Z"
+    "added_at": "2026-11-10T07:27:37Z",
+    "image": "https://industrialcyber.co/wp-content/uploads/2026/01/Nozomi-vendro-news2.webp"
   },
   {
     "id": "S50",
@@ -2325,7 +2376,8 @@
     "is_primary": false,
     "vendor_key": null,
     "origin": "query:ci-policy",
-    "added_at": "2026-11-10T09:05:51Z"
+    "added_at": "2026-11-10T09:05:51Z",
+    "image": ""
   },
   {
     "id": "S46",
@@ -2341,7 +2393,8 @@
     "is_primary": true,
     "vendor_key": null,
     "origin": "feed:the-record",
-    "added_at": "2026-11-09T19:11:24Z"
+    "added_at": "2026-11-09T19:11:24Z",
+    "image": "https://cms.therecord.media/uploads/fridge_eeb57556f3.jpg"
   },
   {
     "id": "S45",
@@ -2357,7 +2410,8 @@
     "is_primary": false,
     "vendor_key": null,
     "origin": "query:oil-gas",
-    "added_at": "2026-11-09T18:02:38Z"
+    "added_at": "2026-11-09T18:02:38Z",
+    "image": ""
   },
   {
     "id": "S47",
@@ -2373,7 +2427,8 @@
     "is_primary": false,
     "vendor_key": null,
     "origin": "query:energy",
-    "added_at": "2026-11-09T21:58:59Z"
+    "added_at": "2026-11-09T21:58:59Z",
+    "image": "https://d341l694dl30ad.cloudfront.net/images/aa/2026/06/05/6a22e3dbd98bb718e22bdf1c/original/36ea164d-fd5e-4ca1-9d7e-9decf0cd8a96-1780671451025.jpg?width=1080&format=jpg&quality=80"
   },
   {
     "id": "S44",
@@ -2389,7 +2444,8 @@
     "is_primary": false,
     "vendor_key": null,
     "origin": "query:ci-policy",
-    "added_at": "2026-11-09T12:09:21Z"
+    "added_at": "2026-11-09T12:09:21Z",
+    "image": "https://www.cpomagazine.com/wp-content/uploads/2026/11/uk-government-warning-critical-infrastructure-organizations-must-be-fully-ready-for-ai-powered-malware-by-2028_1500.jpg"
   },
   {
     "id": "S42",
@@ -2405,7 +2461,8 @@
     "is_primary": true,
     "vendor_key": null,
     "origin": "feed:industrial-cyber",
-    "added_at": "2026-11-09T09:26:13Z"
+    "added_at": "2026-11-09T09:26:13Z",
+    "image": "https://industrialcyber.co/wp-content/uploads/2026/11/2026.11.09-CISA-NSA-Australian-cyber-agencies-urge-early-vendor-readiness-for-PQC-transition-across-critical-systems.webp"
   },
   {
     "id": "S43",
@@ -2421,7 +2478,8 @@
     "is_primary": false,
     "vendor_key": null,
     "origin": "query:energy",
-    "added_at": "2026-11-09T11:11:17Z"
+    "added_at": "2026-11-09T11:11:17Z",
+    "image": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/f/5/953012/f5518f7776facefccf5ffa5e88cc699b.jpeg?w=1200&q=85&stamp=1794184804"
   },
   {
     "id": "S41",
@@ -2437,7 +2495,8 @@
     "is_primary": false,
     "vendor_key": null,
     "origin": "feed:security-affairs",
-    "added_at": "2026-11-06T10:16:08Z"
+    "added_at": "2026-11-06T10:16:08Z",
+    "image": "https://securityaffairs.com/wp-content/uploads/2025/09/enisa.png"
   },
   {
     "id": "S40",
@@ -2453,7 +2512,8 @@
     "is_primary": true,
     "vendor_key": null,
     "origin": "feed:cisa-news",
-    "added_at": "2026-11-05T20:05:01Z"
+    "added_at": "2026-11-05T20:05:01Z",
+    "image": ""
   },
   {
     "id": "S39",
@@ -2469,7 +2529,8 @@
     "is_primary": true,
     "vendor_key": "industrial defender",
     "origin": "query:ot-security",
-    "added_at": "2026-11-05T19:12:28Z"
+    "added_at": "2026-11-05T19:12:28Z",
+    "image": ""
   },
   {
     "id": "S38",
@@ -2485,7 +2546,8 @@
     "is_primary": true,
     "vendor_key": "rockwell automation",
     "origin": "query:automation-vendor-security",
-    "added_at": "2026-11-05T13:28:19Z"
+    "added_at": "2026-11-05T13:28:19Z",
+    "image": ""
   },
   {
     "id": "S37",
@@ -2501,7 +2563,8 @@
     "is_primary": false,
     "vendor_key": null,
     "origin": "feed:utility-dive",
-    "added_at": "2026-11-04T17:09:53Z"
+    "added_at": "2026-11-04T17:09:53Z",
+    "image": ""
   },
   {
     "id": "S36",
@@ -2517,7 +2580,8 @@
     "is_primary": false,
     "vendor_key": null,
     "origin": "feed:industrial-cyber",
-    "added_at": "2026-11-04T10:20:20Z"
+    "added_at": "2026-11-04T10:20:20Z",
+    "image": "https://industrialcyber.co/wp-content/uploads/2026/11/2026.11.04-Australias-CISC-sharpens-critical-infrastructure-risk-guidance-urges-stronger-cyber-and-supply-chain-controls.webp"
   },
   {
     "id": "S35",
@@ -2533,7 +2597,8 @@
     "is_primary": false,
     "vendor_key": "eset",
     "origin": "feed:industrial-cyber",
-    "added_at": "2026-11-04T09:11:21Z"
+    "added_at": "2026-11-04T09:11:21Z",
+    "image": "https://industrialcyber.co/wp-content/uploads/2026/11/2026.11.04-ESET-uncovers-Gorbag-cyberespionage-campaign-targeting-Ukraines-administrations-defense-sector-transportation-hub.webp"
   },
   {
     "id": "S34",
@@ -2549,7 +2614,8 @@
     "is_primary": true,
     "vendor_key": null,
     "origin": "feed:industrial-cyber",
-    "added_at": "2026-11-03T13:21:19Z"
+    "added_at": "2026-11-03T13:21:19Z",
+    "image": "https://industrialcyber.co/wp-content/uploads/2026/07/CISA-global-partners.webp"
   },
   {
     "id": "S33",
@@ -2565,7 +2631,8 @@
     "is_primary": false,
     "vendor_key": null,
     "origin": "feed:helpnetsecurity",
-    "added_at": "2026-11-03T13:21:19Z"
+    "added_at": "2026-11-03T13:21:19Z",
+    "image": "https://img.helpnetsecurity.com/wp-content/uploads/2026/11/03134721/node-red-1500.webp"
   },
   {
     "id": "S32",
@@ -2581,7 +2648,8 @@
     "is_primary": true,
     "vendor_key": null,
     "origin": "query:ci-policy",
-    "added_at": "2026-11-03T11:58:53Z"
+    "added_at": "2026-11-03T11:58:53Z",
+    "image": "https://assets.infosecurity-magazine.com/webpage/og/93d21558-2aa2-43bd-b192-6fc4f0328191.jpg"
   },
   {
     "id": "S31",
@@ -2597,7 +2665,8 @@
     "is_primary": false,
     "vendor_key": "siemens",
     "origin": "feed:the-hacker-news",
-    "added_at": "2026-11-03T06:06:31Z"
+    "added_at": "2026-11-03T06:06:31Z",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiLg0QvfH0SD_sz2pFnyrG6Zcs-ltrKaf42ZY7PYKTsA26Nu4alNeqarZZ9HGEjO0UJFr5Wfsb7WBSDYoRnGi6X1jXZ8_4xx1VJtYshtPXYX9DVJYu4lln_IqEhf-NQJC7MKWI1JVzzR5heu6O_OnWezfKsj3AnBs5NKVp5dOVgR-7XuKMIAiyiKflPlT9E/s1600/siemens-hack.jpg"
   },
   {
     "id": "S30",
@@ -2613,7 +2682,8 @@
     "is_primary": true,
     "vendor_key": "industrial defender",
     "origin": "query:operational-technology",
-    "added_at": "2026-11-02T21:54:48Z"
+    "added_at": "2026-11-02T21:54:48Z",
+    "image": "https://storage.googleapis.com/accesswire/featureimages/1245399.jpg"
   },
   {
     "id": "S29",
@@ -2629,7 +2699,8 @@
     "is_primary": true,
     "vendor_key": null,
     "origin": "feed:forescout",
-    "added_at": "2026-11-02T19:11:13Z"
+    "added_at": "2026-11-02T19:11:13Z",
+    "image": ""
   },
   {
     "id": "S24",
@@ -2645,7 +2716,8 @@
     "is_primary": false,
     "vendor_key": null,
     "origin": "feed:security-affairs",
-    "added_at": "2026-11-02T10:21:33Z"
+    "added_at": "2026-11-02T10:21:33Z",
+    "image": "https://securityaffairs.com/wp-content/uploads/2026/11/image.png"
   },
   {
     "id": "S25",
@@ -2661,7 +2733,8 @@
     "is_primary": false,
     "vendor_key": "ivanti",
     "origin": "feed:rapid7",
-    "added_at": "2026-11-02T10:21:33Z"
+    "added_at": "2026-11-02T10:21:33Z",
+    "image": "https://www.rapid7.com/cdn/images/blt65a432ba319f4043/6846abddaf18306debe6cf4d/ETR.webp"
   },
   {
     "id": "S26",
@@ -2677,7 +2750,8 @@
     "is_primary": true,
     "vendor_key": "lumen technologies",
     "origin": "feed:industrial-cyber",
-    "added_at": "2026-11-02T10:21:33Z"
+    "added_at": "2026-11-02T10:21:33Z",
+    "image": "https://industrialcyber.co/wp-content/uploads/2026/02/2026.02.09-IISS-notes-Volt-Typhoons-targeting-of-US-infrastructure-signals-disruptive-intent-beyond-espionage.webp"
   },
   {
     "id": "S27",
@@ -2693,7 +2767,8 @@
     "is_primary": true,
     "vendor_key": "axonius",
     "origin": "feed:industrial-cyber",
-    "added_at": "2026-11-02T10:21:33Z"
+    "added_at": "2026-11-02T10:21:33Z",
+    "image": "https://industrialcyber.co/wp-content/uploads/2026/04/Axonius-vendor-news.webp"
   },
   {
     "id": "S28",
@@ -2709,7 +2784,8 @@
     "is_primary": true,
     "vendor_key": "rockwell automation",
     "origin": "feed:industrial-cyber",
-    "added_at": "2026-11-02T10:21:33Z"
+    "added_at": "2026-11-02T10:21:33Z",
+    "image": "https://industrialcyber.co/wp-content/uploads/2025/11/Rockwell-Automation-Vendor-news.webp"
   },
   {
     "id": "S23",
@@ -2725,7 +2801,8 @@
     "is_primary": false,
     "vendor_key": null,
     "origin": "query:water",
-    "added_at": "2026-11-02T08:32:10Z"
+    "added_at": "2026-11-02T08:32:10Z",
+    "image": "https://static.nv.ua/shared/system/Article/posters/003/393/680/original/017831a7ba7d588f857cc2796667d0f5.png?q=85&stamp=20261102095159&f=webp"
   },
   {
     "id": "S22",
@@ -2741,7 +2818,8 @@
     "is_primary": false,
     "vendor_key": null,
     "origin": "query:ics-scada",
-    "added_at": "2026-11-01T15:48:21Z"
+    "added_at": "2026-11-01T15:48:21Z",
+    "image": "https://wimg.sedaily.com/news/cms/2026/11/01/news-p.v1.20261101.43f587276bd94739b94010dede3350f0_P1.png"
   },
   {
     "id": "S21",
@@ -2757,7 +2835,8 @@
     "is_primary": false,
     "vendor_key": "nozomi networks",
     "origin": "query:ot-vendors-business",
-    "added_at": "2026-10-31T08:55:16Z"
+    "added_at": "2026-10-31T08:55:16Z",
+    "image": ""
   },
   {
     "id": "S20",
@@ -2773,7 +2852,8 @@
     "is_primary": true,
     "vendor_key": "odva",
     "origin": "query:frameworks",
-    "added_at": "2026-10-30T14:11:53Z"
+    "added_at": "2026-10-30T14:11:53Z",
+    "image": ""
   },
   {
     "id": "S19",
@@ -2789,7 +2869,8 @@
     "is_primary": false,
     "vendor_key": null,
     "origin": "query:cyber-physical",
-    "added_at": "2026-10-30T09:10:55Z"
+    "added_at": "2026-10-30T09:10:55Z",
+    "image": "https://etedge-insights.com/wp-content/uploads/2026/10/eef346f3-0f06-4522-af1a-7d7163227d02.jpg"
   },
   {
     "id": "S18",
@@ -2805,7 +2886,8 @@
     "is_primary": false,
     "vendor_key": null,
     "origin": "query:energy",
-    "added_at": "2026-10-30T03:01:02Z"
+    "added_at": "2026-10-30T03:01:02Z",
+    "image": "https://www.greenbuildingafrica.co.za/wp-content/uploads/2026/10/Huatacondo-solar-park-EIFFAGE.jpg"
   },
   {
     "id": "S17",
@@ -2821,7 +2903,8 @@
     "is_primary": false,
     "vendor_key": null,
     "origin": "query:ci-policy",
-    "added_at": "2026-10-29T19:06:45Z"
+    "added_at": "2026-10-29T19:06:45Z",
+    "image": "https://diplo-media.s3.eu-central-1.amazonaws.com/2026/10/lauren-seo-YAf3-xZBc0I-unsplash.jpg"
   },
   {
     "id": "S16",
@@ -2837,7 +2920,8 @@
     "is_primary": true,
     "vendor_key": "rockwell automation",
     "origin": "query:ot-security",
-    "added_at": "2026-10-29T14:17:24Z"
+    "added_at": "2026-10-29T14:17:24Z",
+    "image": "https://content-media.pa.media/press-release/picture/2026/10/29/01M63ZD472BJR38RXDDX6PQ76A.jpg?fix=bounds&w=1200"
   },
   {
     "id": "S13",
@@ -2853,7 +2937,8 @@
     "is_primary": true,
     "vendor_key": "omnitrust",
     "origin": "feed:industrial-cyber",
-    "added_at": "2026-10-29T12:58:41Z"
+    "added_at": "2026-10-29T12:58:41Z",
+    "image": "https://industrialcyber.co/wp-content/uploads/2026/10/Omintrust-vendor-news.webp"
   },
   {
     "id": "S12",
@@ -2869,7 +2954,8 @@
     "is_primary": false,
     "vendor_key": "cisco",
     "origin": "feed:the-hacker-news",
-    "added_at": "2026-10-29T12:58:41Z"
+    "added_at": "2026-10-29T12:58:41Z",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiDuVB5nQJHwAnAATDQxAqD8KtWk7IpNvBqXQq6RPkqJ72joLVDp5dUDDdYmRHlrbUhJQpaQQ59p245XjotvW2DNx_fKk7cPp0wJUsK0z5IQY2jXA1oP-YcYKLtSdBXnZJDNECWOzX9tP3-12cKXJm2A1KKoBsu9CEiOYKbgJDVqvQt7YRF8Fzd706YumA/s1600/cisco-sdwan.jpg"
   },
   {
     "id": "S14",
@@ -2885,7 +2971,8 @@
     "is_primary": false,
     "vendor_key": "ssenstone",
     "origin": "query:ot-security",
-    "added_at": "2026-10-29T12:58:41Z"
+    "added_at": "2026-10-29T12:58:41Z",
+    "image": ""
   },
   {
     "id": "S10",
@@ -2901,7 +2988,8 @@
     "is_primary": false,
     "vendor_key": null,
     "origin": "query:water",
-    "added_at": "2026-10-28T17:57:33Z"
+    "added_at": "2026-10-28T17:57:33Z",
+    "image": "https://meduza.io/image/attachments/images/012/904/669/original/qbjepbKvyV9Lx0lL0lcbcw"
   },
   {
     "id": "S9",
@@ -2917,7 +3005,8 @@
     "is_primary": true,
     "vendor_key": null,
     "origin": "query:threat-actors",
-    "added_at": "2026-10-28T16:04:18Z"
+    "added_at": "2026-10-28T16:04:18Z",
+    "image": "https://assets.lumen.com/is/image/Lumen/image-silent-train-hero-resource-card?Creativeid=5b8f6216-5542-412c-9495-841c5a566c28"
   },
   {
     "id": "S11",
@@ -2933,7 +3022,8 @@
     "is_primary": false,
     "vendor_key": null,
     "origin": "query:energy",
-    "added_at": "2026-10-29T01:13:58Z"
+    "added_at": "2026-10-29T01:13:58Z",
+    "image": "https://www.cpomagazine.com/wp-content/uploads/2026/10/safepay-ransomware-breached-over-600-critical-infrastructure-organizations-cisa-warns_1500.jpg"
   },
   {
     "id": "S15",
@@ -2949,7 +3039,8 @@
     "is_primary": false,
     "vendor_key": null,
     "origin": "feed:securityweek-ics",
-    "added_at": "2026-10-29T12:58:41Z"
+    "added_at": "2026-10-29T12:58:41Z",
+    "image": "https://www.securityweek.com/wp-content/uploads/2026/10/research-laboratory-physics-laser.jpeg"
   },
   {
     "id": "S8",
@@ -2965,7 +3056,8 @@
     "is_primary": true,
     "vendor_key": null,
     "origin": "feed:cisa-news",
-    "added_at": "2026-10-26T15:44:06Z"
+    "added_at": "2026-10-26T15:44:06Z",
+    "image": ""
   },
   {
     "id": "S6",
