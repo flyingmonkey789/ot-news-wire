@@ -1,165 +1,5 @@
 {
   "seen": {
-    "u:bb48d6f8868d0053": "2026-11-12T20:06:29Z",
-    "t:59fc962b3a81f6e5": "2026-11-12T20:06:29Z",
-    "u:9cb2b44a4924a733": "2026-11-12T20:06:29Z",
-    "t:036cee698340b3c8": "2026-11-12T20:06:29Z",
-    "u:4d2baf54099d885d": "2026-11-12T20:06:29Z",
-    "t:4a3e840a2a9f49c6": "2026-11-12T20:06:29Z",
-    "u:e46d73937d4bfea8": "2026-11-12T20:06:29Z",
-    "t:95686e9ddbdb806c": "2026-11-12T20:06:29Z",
-    "t:caf9eadca9384c46": "2026-11-12T20:06:29Z",
-    "u:288b612cc2044651": "2026-11-12T20:06:29Z",
-    "t:c778a70424daea9c": "2026-11-12T20:06:29Z",
-    "u:e9a906669a955a2c": "2026-11-12T20:06:29Z",
-    "u:5c1bd1275b28052b": "2026-11-12T20:06:29Z",
-    "t:e184ad2df3e71486": "2026-11-12T20:06:29Z",
-    "u:c7f9e1ea52878fc4": "2026-11-12T21:02:18Z",
-    "t:a1cf20a6a9befb6f": "2026-11-12T21:02:18Z",
-    "u:902df14331cd0c17": "2026-11-12T21:02:18Z",
-    "t:d46316a079b6a1a2": "2026-11-12T21:02:18Z",
-    "u:ab1dc203a99d3622": "2026-11-12T21:02:18Z",
-    "t:55094db85bc1ff64": "2026-11-12T21:02:18Z",
-    "t:0225758068638eb8": "2026-11-12T21:02:18Z",
-    "u:2abeb68b73347724": "2026-11-12T21:02:18Z",
-    "u:94d38e54e537884c": "2026-11-12T21:02:18Z",
-    "t:b897122db868da5d": "2026-11-12T21:02:18Z",
-    "u:a4cf8f411221734b": "2026-11-12T21:02:18Z",
-    "t:31a7d46de4ee9d42": "2026-11-12T21:02:18Z",
-    "t:5779b0ac49ebd937": "2026-11-12T21:02:18Z",
-    "u:c39fce69d7f74677": "2026-11-12T21:02:18Z",
-    "t:534f3c44c8e0129f": "2026-11-12T21:59:07Z",
-    "u:e52fb1952d02967a": "2026-11-12T21:59:07Z",
-    "u:b69304afad3a7632": "2026-11-12T21:59:07Z",
-    "t:7ffb8bc6b899e46a": "2026-11-12T21:59:07Z",
-    "u:748a57714ad04425": "2026-11-12T21:59:07Z",
-    "t:94aaf2e16f41a177": "2026-11-12T21:59:07Z",
-    "u:6c11cbe5e9763574": "2026-11-12T21:59:07Z",
-    "t:af7ccc47ded764f8": "2026-11-12T21:59:07Z",
-    "t:2b61a33dd18de957": "2026-11-12T21:59:07Z",
-    "u:d75906ea6bc6758a": "2026-11-12T21:59:07Z",
-    "u:283a87397e757b3d": "2026-11-12T21:59:07Z",
-    "t:b3dc8508d67aae0a": "2026-11-12T21:59:07Z",
-    "t:7c258bdccc2b1ea2": "2026-11-12T21:59:07Z",
-    "u:b091d964222a5bf0": "2026-11-12T21:59:07Z",
-    "u:644c493948377a04": "2026-11-12T21:59:07Z",
-    "t:fc72d42bfd9c1a17": "2026-11-12T21:59:07Z",
-    "u:28aec638a3d8b96a": "2026-11-12T21:59:07Z",
-    "t:efa55661a48605a8": "2026-11-12T21:59:07Z",
-    "t:e6e6fbaf623e5d42": "2026-11-12T21:59:07Z",
-    "u:0675b0d50c068b5f": "2026-11-12T21:59:07Z",
-    "t:bb3365ffb9314c99": "2026-11-12T21:59:07Z",
-    "u:ac46826e070c2f3b": "2026-11-12T21:59:07Z",
-    "u:d285248d722621b6": "2026-11-12T21:59:07Z",
-    "t:04dbce84e581fc5d": "2026-11-12T21:59:07Z",
-    "u:912e44bc2f3e6347": "2026-11-12T21:59:07Z",
-    "t:a005833d22677368": "2026-11-12T21:59:07Z",
-    "u:bcb5eb51f68080dc": "2026-11-12T21:59:07Z",
-    "t:1d7014746de70890": "2026-11-12T21:59:07Z",
-    "u:b65e76add6fb601d": "2026-11-12T21:59:07Z",
-    "t:bf7deb56f170b668": "2026-11-12T21:59:07Z",
-    "t:e05a12544de5270b": "2026-11-12T22:58:43Z",
-    "u:a9ddc63596346bff": "2026-11-12T22:58:43Z",
-    "t:30a2983fe7e278b0": "2026-11-12T22:58:43Z",
-    "u:6947b84f5dbea81d": "2026-11-12T22:58:43Z",
-    "u:952b452890e28b34": "2026-11-12T22:58:43Z",
-    "t:141a92417f71895e": "2026-11-12T22:58:43Z",
-    "t:76aeea72923ecee8": "2026-11-12T22:58:43Z",
-    "u:14a4750137e00e41": "2026-11-12T22:58:43Z",
-    "u:e57099561a7a5ec9": "2026-11-12T22:58:43Z",
-    "t:85c6fb607a2b35cd": "2026-11-12T22:58:43Z",
-    "u:60eab6fc5682233f": "2026-11-12T23:56:28Z",
-    "t:36ef708218e94762": "2026-11-12T23:56:28Z",
-    "t:1ea2ec6805597e90": "2026-11-12T23:56:28Z",
-    "u:5a0d36d5a6b972de": "2026-11-12T23:56:28Z",
-    "t:548e21b98e6613b5": "2026-11-12T23:56:28Z",
-    "u:28876cddbb84aea4": "2026-11-12T23:56:28Z",
-    "t:b9678f2fcc8ce38e": "2026-11-12T23:56:28Z",
-    "u:caf3474d803378e5": "2026-11-12T23:56:28Z",
-    "t:4dfaeffe2ef20586": "2026-11-12T23:56:28Z",
-    "u:5e25786a01a792a3": "2026-11-12T23:56:28Z",
-    "t:b810add3af9a204d": "2026-11-12T23:56:28Z",
-    "u:9d2c3e22c3481e01": "2026-11-12T23:56:28Z",
-    "t:8623dacd546e8f4d": "2026-11-13T01:25:24Z",
-    "u:b3603d94b20a5980": "2026-11-13T01:25:24Z",
-    "u:8dc2bdd4d7bc202a": "2026-11-13T01:25:24Z",
-    "t:020d68ec8f6ca03c": "2026-11-13T01:25:24Z",
-    "u:251bffb67cb34cd9": "2026-11-13T01:25:24Z",
-    "t:a507dfa12939157e": "2026-11-13T01:25:24Z",
-    "t:4733093600a31900": "2026-11-13T01:25:24Z",
-    "u:468e286a375d88fd": "2026-11-13T01:25:24Z",
-    "t:85d25723812e098d": "2026-11-13T01:25:24Z",
-    "u:8bf04f509f23fd18": "2026-11-13T01:25:24Z",
-    "t:63a612b24ca0db02": "2026-11-13T03:00:01Z",
-    "u:66113d17cafda4f0": "2026-11-13T03:00:01Z",
-    "t:2246977f33a46d1b": "2026-11-13T03:00:01Z",
-    "u:77fe9cd99bf3e4ca": "2026-11-13T03:00:01Z",
-    "t:2b8262c8937dc78b": "2026-11-13T03:00:01Z",
-    "u:188204686569100f": "2026-11-13T03:00:01Z",
-    "u:2f24da9738517299": "2026-11-13T03:00:01Z",
-    "t:ff6d01f219c8868a": "2026-11-13T03:00:01Z",
-    "u:52040aeff13d6052": "2026-11-13T03:00:01Z",
-    "t:076733a6ab4115ea": "2026-11-13T03:00:01Z",
-    "u:4540c3f37adb306f": "2026-11-13T04:09:53Z",
-    "t:0e3b45df90821fc8": "2026-11-13T04:09:53Z",
-    "u:b9c5805946f05f1e": "2026-11-13T04:09:53Z",
-    "t:6811e2f48956957c": "2026-11-13T04:09:53Z",
-    "u:b91abb594bd2b17b": "2026-11-13T04:09:53Z",
-    "t:1ba8428c80779d0d": "2026-11-13T04:09:53Z",
-    "t:aea88b513b14c30c": "2026-11-13T04:09:53Z",
-    "u:7b8f0d67e5861fd3": "2026-11-13T04:09:53Z",
-    "u:5b4497b330700de4": "2026-11-13T04:09:53Z",
-    "t:d627c40ae30a6cba": "2026-11-13T04:09:53Z",
-    "t:dde0995da9e60b78": "2026-11-13T04:09:53Z",
-    "u:6df5c09a85ba79c6": "2026-11-13T04:09:53Z",
-    "t:3284ab1c18e0a61e": "2026-11-13T04:09:53Z",
-    "u:90bb1c157c966f29": "2026-11-13T04:09:53Z",
-    "t:dc65ff49b54d128f": "2026-11-13T04:09:53Z",
-    "u:e95792d5ba7beb9d": "2026-11-13T04:09:53Z",
-    "u:f8fd249797e51cb0": "2026-11-13T04:09:53Z",
-    "t:b57dcb9dff8495de": "2026-11-13T04:09:53Z",
-    "t:d5d29f99618b2115": "2026-11-13T05:14:06Z",
-    "u:9736312c9d0f18f0": "2026-11-13T05:14:06Z",
-    "u:5b43700197cb6890": "2026-11-13T05:14:06Z",
-    "t:c0fd614d818ec956": "2026-11-13T05:14:06Z",
-    "t:119fbf5b7cc91192": "2026-11-13T05:14:06Z",
-    "u:5e086809e1bbc841": "2026-11-13T05:14:06Z",
-    "u:2af677660ad255ab": "2026-11-13T05:14:06Z",
-    "t:9832fc544bbccb0d": "2026-11-13T05:14:06Z",
-    "u:ae3484a8e6569488": "2026-11-13T06:16:55Z",
-    "t:247b3beaba492134": "2026-11-13T06:16:55Z",
-    "u:625c2f4435a647d7": "2026-11-13T06:16:55Z",
-    "t:c7d83c35d10b3187": "2026-11-13T06:16:55Z",
-    "t:7a72335ecb72f9c6": "2026-11-13T06:16:55Z",
-    "u:9e0cc84d062dbe41": "2026-11-13T06:16:55Z",
-    "u:3eb96fcedf0a34af": "2026-11-13T06:16:55Z",
-    "t:cf759e0c7b350a5c": "2026-11-13T06:16:55Z",
-    "t:807d7762ccfd6c74": "2026-11-13T06:16:55Z",
-    "u:52a172f185a7e519": "2026-11-13T06:16:55Z",
-    "t:6c19e76fc6559345": "2026-11-13T06:16:55Z",
-    "u:b26c82afa47dbbc2": "2026-11-13T06:16:55Z",
-    "t:97522e0da35bce12": "2026-11-13T06:16:55Z",
-    "u:4a44ae8c56719faf": "2026-11-13T06:16:55Z",
-    "t:a33434145bfefa86": "2026-11-13T07:41:27Z",
-    "u:7683b44038cf86da": "2026-11-13T07:41:27Z",
-    "u:c7f2b6acc083be53": "2026-11-13T07:41:27Z",
-    "t:7f7b6c62b3ea756f": "2026-11-13T07:41:27Z",
-    "u:d1fd16434430dda9": "2026-11-13T07:41:27Z",
-    "t:86c6362c4a5d7a46": "2026-11-13T07:41:27Z",
-    "u:ba74f5c9d88b6c07": "2026-11-13T07:41:27Z",
-    "t:da7f6a32d7878aa1": "2026-11-13T07:41:27Z",
-    "t:86ed4fc9ae6ab4ab": "2026-11-13T07:41:27Z",
-    "u:deef3e0ea66d19d2": "2026-11-13T07:41:27Z",
-    "t:81725b6520714fb1": "2026-11-13T07:41:27Z",
-    "u:7db9009981caa9e8": "2026-11-13T07:41:27Z",
-    "t:1b61178abb8ac285": "2026-11-13T07:41:27Z",
-    "u:0cdf08dec72aa762": "2026-11-13T07:41:27Z",
-    "t:bbf3b9d581eb95d8": "2026-11-13T07:41:27Z",
-    "u:2b051224db682e3d": "2026-11-13T07:41:27Z",
-    "t:55dd68a636d06577": "2026-11-13T07:41:27Z",
-    "u:a2f3281a2cbbf13c": "2026-11-13T07:41:27Z",
-    "u:ca21fa6e658cdc6d": "2026-11-13T07:41:27Z",
-    "t:1446dc429c5eeb28": "2026-11-13T07:41:27Z",
     "u:0cdfb5e15dff1520": "2026-11-13T09:13:22Z",
     "t:4ee759b1c22fd108": "2026-11-13T09:13:22Z",
     "u:c0eea237828e0534": "2026-11-13T09:13:22Z",
@@ -12979,37 +12819,150 @@
     "t:10eee06e9f97e21f": "2026-12-12T19:50:08Z",
     "u:6c29fa8e8a37453e": "2026-12-12T19:50:08Z",
     "t:3d892e81aaecea52": "2026-12-12T19:50:08Z",
-    "u:255db28372094679": "2026-12-12T19:50:08Z"
+    "u:255db28372094679": "2026-12-12T19:50:08Z",
+    "t:c76e5507c11a03ed": "2026-12-13T08:39:02Z",
+    "u:de6d2c1203bdd848": "2026-12-13T08:39:02Z",
+    "u:912f51175d4431be": "2026-12-13T08:39:02Z",
+    "t:36efa9a1bdc8eefd": "2026-12-13T08:39:02Z",
+    "t:613152598a736be8": "2026-12-13T08:39:02Z",
+    "u:56a924eb7a65c88e": "2026-12-13T08:39:02Z",
+    "u:1988a9f164085e7d": "2026-12-13T08:39:02Z",
+    "t:3cf87a17ce38abca": "2026-12-13T08:39:02Z",
+    "u:21b78651f42d3c4f": "2026-12-13T08:39:02Z",
+    "t:f83e98184ec56dda": "2026-12-13T08:39:02Z",
+    "t:52221ce9c5a9c60f": "2026-12-13T08:39:02Z",
+    "u:2c2f4906ee2d483f": "2026-12-13T08:39:02Z",
+    "u:b5083020d4e30d68": "2026-12-13T08:39:02Z",
+    "t:3c323e49931b865a": "2026-12-13T08:39:02Z",
+    "t:9f45acee2ab3c4d6": "2026-12-13T08:39:02Z",
+    "u:25653c89d61c3bb9": "2026-12-13T08:39:02Z",
+    "t:7e59318d2b0029f8": "2026-12-13T08:39:02Z",
+    "u:911053dda54e969f": "2026-12-13T08:39:02Z",
+    "t:2b444f0ba8c300bf": "2026-12-13T08:39:02Z",
+    "u:cc59cd3d06255c1b": "2026-12-13T08:39:02Z",
+    "u:75d4a03983f4438e": "2026-12-13T08:39:02Z",
+    "t:681ad06706bd5db5": "2026-12-13T08:39:02Z",
+    "u:65906fae8a04fde8": "2026-12-13T08:39:02Z",
+    "t:cd3261ceaa35edf1": "2026-12-13T08:39:02Z",
+    "u:05635de14c55839f": "2026-12-13T08:39:02Z",
+    "t:b26266405f46565c": "2026-12-13T08:39:02Z",
+    "u:aa583f7f069c0665": "2026-12-13T08:39:02Z",
+    "t:934ec488ef482079": "2026-12-13T08:39:02Z",
+    "t:f43554e211451db9": "2026-12-13T08:39:02Z",
+    "u:4f7aa3214caa651b": "2026-12-13T08:39:02Z",
+    "t:c9fa44de9dce9e27": "2026-12-13T08:39:02Z",
+    "u:bac0d47e75de4f78": "2026-12-13T08:39:02Z",
+    "u:c0708e5a7ec3b506": "2026-12-13T08:39:02Z",
+    "t:96c879843536e334": "2026-12-13T08:39:02Z",
+    "t:fefe36f27a13b129": "2026-12-13T08:39:02Z",
+    "u:6c3bd26614bd215c": "2026-12-13T08:39:02Z",
+    "t:f4b3710e0b03d64f": "2026-12-13T08:39:02Z",
+    "u:770b5361d25cb128": "2026-12-13T08:39:02Z",
+    "u:a6c6f2c48a23114f": "2026-12-13T08:39:02Z",
+    "t:e42820bfa7a23c3c": "2026-12-13T08:39:02Z",
+    "u:4fb3233d8bd67e60": "2026-12-13T08:39:02Z",
+    "t:f2607c5781fa345a": "2026-12-13T08:39:02Z",
+    "u:36da46101f0b4e21": "2026-12-13T08:39:02Z",
+    "t:b2d2425026b80c90": "2026-12-13T08:39:02Z",
+    "u:d59f8f7fdf5127fa": "2026-12-13T08:39:02Z",
+    "t:fb6b5c4f76fb3632": "2026-12-13T08:39:02Z",
+    "t:4fc16f935e8a85c5": "2026-12-13T08:39:02Z",
+    "u:e446df2d84b390ae": "2026-12-13T08:39:02Z",
+    "u:14748218a700c036": "2026-12-13T08:39:02Z",
+    "t:7fa9637a80ea05e9": "2026-12-13T08:39:02Z",
+    "t:9e8dd1eae2649024": "2026-12-13T08:39:02Z",
+    "u:9159c81f545b02a3": "2026-12-13T08:39:02Z",
+    "u:c13962f1a58fde8d": "2026-12-13T08:39:02Z",
+    "t:968962025c7a8b5b": "2026-12-13T08:39:02Z",
+    "t:779ab75548765ce1": "2026-12-13T08:39:02Z",
+    "u:d081d7f3fbddba96": "2026-12-13T08:39:02Z",
+    "t:8dc1a67abdab5e33": "2026-12-13T08:39:02Z",
+    "u:5ca1060e4eb14d3b": "2026-12-13T08:39:02Z",
+    "u:834325e4632872dc": "2026-12-13T08:39:02Z",
+    "t:c992f36055c7ac72": "2026-12-13T08:39:02Z",
+    "u:56799bdb46028013": "2026-12-13T08:39:02Z",
+    "t:a05cc7dd8335b3b6": "2026-12-13T08:39:02Z",
+    "u:3fe13e77b48b137c": "2026-12-13T08:39:02Z",
+    "t:423e1ee300fccf6f": "2026-12-13T08:39:02Z",
+    "u:fc55551d326d3d43": "2026-12-13T08:39:02Z",
+    "t:a6e02a9e4ab25062": "2026-12-13T08:39:02Z",
+    "u:874a82b6702c800e": "2026-12-13T08:39:02Z",
+    "t:d1ceb6beb6bdc66d": "2026-12-13T08:39:02Z",
+    "t:ba551f372b04aad6": "2026-12-13T08:39:02Z",
+    "u:9eda771e119adf34": "2026-12-13T08:39:02Z",
+    "t:c939d28c83cb4cb7": "2026-12-13T08:39:02Z",
+    "u:99dce8c1b7dc84d7": "2026-12-13T08:39:02Z",
+    "u:f0598b4d9c744ef2": "2026-12-13T08:39:02Z",
+    "t:63f11d41b36100e6": "2026-12-13T08:39:02Z",
+    "u:aada3390138545e2": "2026-12-13T08:39:02Z",
+    "t:f3e2019f4993802c": "2026-12-13T08:39:02Z",
+    "t:fbc7e9b4989db97a": "2026-12-13T08:39:02Z",
+    "u:e8e6b46cc563ac76": "2026-12-13T08:39:02Z",
+    "t:217d6d7ad9c69eca": "2026-12-13T08:39:02Z",
+    "u:236a6ef6c89e8557": "2026-12-13T08:39:02Z",
+    "t:aca5098f7d1a265e": "2026-12-13T08:39:02Z",
+    "u:c6af30351be5c1b1": "2026-12-13T08:39:02Z",
+    "u:e19ed19da26a1888": "2026-12-13T08:39:02Z",
+    "t:c7f87e150cae63c7": "2026-12-13T08:39:02Z",
+    "u:8e6124bb5aaf577b": "2026-12-13T08:39:02Z",
+    "t:fd1eee611f86ff58": "2026-12-13T08:39:02Z",
+    "t:4868b31782aa22a7": "2026-12-13T08:39:02Z",
+    "u:b0cd285729497d0d": "2026-12-13T08:39:02Z",
+    "t:0ccd03b99b7cb6f4": "2026-12-13T08:39:02Z",
+    "u:4d06cd4d7299f21f": "2026-12-13T08:39:02Z",
+    "u:e02576a4904523ca": "2026-12-13T08:39:02Z",
+    "t:68d7faa2e40f4aa7": "2026-12-13T08:39:02Z",
+    "t:bc65dff9197664ec": "2026-12-13T08:39:02Z",
+    "u:0684f2e282cec11a": "2026-12-13T08:39:02Z",
+    "t:2a99d9822245f198": "2026-12-13T08:39:02Z",
+    "u:388578b8a0012304": "2026-12-13T08:39:02Z",
+    "u:fe5c6fc0edcea860": "2026-12-13T08:39:02Z",
+    "t:fc384573f5117dcf": "2026-12-13T08:39:02Z",
+    "t:19cc1f13deeec212": "2026-12-13T08:39:02Z",
+    "u:3f99feb8dfd4115f": "2026-12-13T08:39:02Z",
+    "t:84503851cc58341c": "2026-12-13T08:39:02Z",
+    "u:487030da6e0e202a": "2026-12-13T08:39:02Z",
+    "u:fca50c5e3c0ecdf1": "2026-12-13T08:39:02Z",
+    "t:15dcfc289f85eb53": "2026-12-13T08:39:02Z",
+    "u:91aedfecad43a536": "2026-12-13T08:39:02Z",
+    "t:1e606274cd5e7a07": "2026-12-13T08:39:02Z",
+    "u:f898a0c307012294": "2026-12-13T08:39:02Z",
+    "t:93aac663dc8f1a13": "2026-12-13T08:39:02Z",
+    "u:4f671f7026d04d82": "2026-12-13T08:39:02Z",
+    "t:6f78eb42c720ccb4": "2026-12-13T08:39:02Z",
+    "u:1be75872b9006704": "2026-12-13T08:39:02Z",
+    "t:de38b8886d128876": "2026-12-13T08:39:02Z",
+    "t:08b7ef8f7f4b2aed": "2026-12-13T08:39:02Z",
+    "u:2b7e2a1c6e715a91": "2026-12-13T08:39:02Z"
   },
   "gnews_cache": {
     "https://news.google.com/rss/articles/CBMiowFBVV95cUxNV0d0aVNSa1R4b2MzRUNaaTdfWUhWVjkwWU9ROU5mSXFMZnJUQWh2eWFnTmdwN2hpVlZ2SUUxRkRzdEZDN0hyemljczlHMnJ2RVIwdWQzUm9DNnR0TEJSeGhtLUtZLTZPdU83RHp5azhHUDJMdmM4aWMxM2VtbHo5b1NoRXhJY2tlWWpRUWN1NFJtaHQ0eGdnVGdXaFgtYVFNVEFR?oc=5": "https://wisevoter.com/world/us/2026/12/09/comptia-launches-secot-operational-technology-certification",
-    "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPN3BUZkE1TnY5VzNqSjhSN1F4MEpyWFJCVnUxSTdkRFBXbmQzenU2RzZTY1dpak1wcE5kelJoNEI5ZFEtQmg0WDdzajVtYnZIVl93NDlUSllnbXExd0pxOFlBSFNaR050UlM3eUwtaTI4Tm1jcHhNZ044TUIxSmNQTEtJcTFGNnk2clE1eUhFVU9GUF9mYm1Palk2OXRicGhBLTB6X1AtczZiWDFHUkpoc0tyS2JaT0tybGVTcUx3WG1BZTlkQS1xUG9TR3ljNjM2MTc4YmZucEhyNzNJRmN0RXY1bUNtWjhPbDQyM051LUx5OEI5VXpKeNIB_gFBVV95cUxNbHUxQXNyN1VfYlN1ZkZFcE9BTGxxQ3VtdXhMYXhkMjdUT3FlQ3BMRnJKRmJTVVJWbW5TXzdCSHBjQkdHbDFvZjZSWllXQ2RaQ1FZSDNNV2RabzU1OENIWS1la0cydHBxeEo0ZFlYVERwNmsxaDhkaENoRGZvMXRJRnhBM2lVY2labUZDVEdiN3BKTkU1RnpjbFhVZ2kxQkxqZ3pHTmdpMXBhbWdxQ1YyX2JrM3laRkxSaVFhZ0Nmc1RDS3hGR0VhdDByYzUwT29wOVduS2dVMzNQSFRBMWJLMWU1eURnd3VPM3hzR3QwdGowNGxjTTRiMGdyNVgzdw?oc=5": "https://timesofindia.indiatimes.com/videos/international/uk-nuclear-research-agency-shuts-down-after-shock-cyberattack-sensitive-data-at-risk/videoshow/136688273.cms",
     "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSXd6ekJpa0FuUlVCMGhCeUttZ0o4U0xxYVJxcWsxcFhJUlFKSWhTMG1FOFQ5NDRKYVI4Wkt0bGRXT0ZScVhkNUZ5ZDhiclFmM2FhZzFNQlItMnpXRmxGVXg4dmZLN2lJRmlXNGFRQnZLRGpJMEVwUkVmT0lyYVpPWlhQbUtUOG1rOTM3WDNPLXV1UQ?oc=5": "https://wisevoter.com/world/2026/12/12/ukrainian-missile-drone-maker-cyberattack-germany",
     "https://news.google.com/rss/articles/CBMilAFBVV95cUxQc1FWNFJJRWhmRlJ4Yk1FVWxqVy1BcllSaU9DQ2U1aDk4UXE4X1V6OHl0dXhSNEQ5SFA3Z3VfM05UQk1sSXFqZkR2VXhTMGoxQWNnbXNNRVBpaGV4bHJxMUtRYWpmQ01nWS1FanA5aVpoTjh1UnlhTFRuT0tQamx1NmtvZUNTX0VCb202TVVUUzhNZnNK?oc=5": "https://www.thecooldown.com/green-business/lg-energy-solution-cyberattack-production-halt/"
   },
   "feeds": {
     "feed:cisa-ics": {
-      "last_success": "2026-12-12T19:50:08Z",
+      "last_success": "2026-12-13T08:39:02Z",
       "last_count": 30
     },
     "feed:cisa-advisories": {
-      "last_success": "2026-12-12T19:50:08Z",
+      "last_success": "2026-12-13T08:39:02Z",
       "last_count": 10
     },
     "feed:cisa-alerts": {
-      "last_success": "2026-12-12T19:50:08Z",
+      "last_success": "2026-12-13T08:39:02Z",
       "last_count": 30
     },
     "feed:cisa-news": {
-      "last_success": "2026-12-12T19:50:08Z",
+      "last_success": "2026-12-13T08:39:02Z",
       "last_count": 10
     },
     "feed:ncsc-uk": {
-      "last_success": "2026-12-12T19:50:08Z",
+      "last_success": "2026-12-13T08:39:02Z",
       "last_count": 20
     },
     "feed:cccs": {
-      "last_success": "2026-12-12T19:50:08Z",
+      "last_success": "2026-12-13T08:39:02Z",
       "last_count": 50
     },
     "feed:acsc-alerts": {
@@ -13023,163 +12976,163 @@
       "issue": 2
     },
     "feed:cert-eu": {
-      "last_success": "2026-12-12T19:50:08Z",
+      "last_success": "2026-12-13T08:39:02Z",
       "last_count": 10
     },
     "feed:ms-isac": {
-      "last_success": "2026-12-12T19:50:08Z",
+      "last_success": "2026-12-13T08:39:02Z",
       "last_count": 50
     },
     "feed:forescout": {
-      "last_success": "2026-12-12T19:50:08Z",
+      "last_success": "2026-12-13T08:39:02Z",
       "last_count": 10
     },
     "feed:kaspersky-ics": {
-      "last_success": "2026-12-12T19:50:08Z",
+      "last_success": "2026-12-13T08:39:02Z",
       "last_count": 477
     },
     "feed:waterfall": {
-      "last_success": "2026-12-12T19:50:08Z",
+      "last_success": "2026-12-13T08:39:02Z",
       "last_count": 10
     },
     "feed:talos": {
-      "last_success": "2026-12-12T19:50:08Z",
+      "last_success": "2026-12-13T08:39:02Z",
       "last_count": 15
     },
     "feed:unit42": {
-      "last_success": "2026-12-12T19:50:08Z",
+      "last_success": "2026-12-13T08:39:02Z",
       "last_count": 15
     },
     "feed:microsoft-security": {
-      "last_success": "2026-12-12T19:50:08Z",
+      "last_success": "2026-12-13T08:39:02Z",
       "last_count": 10
     },
     "feed:eset": {
-      "last_success": "2026-12-12T19:50:08Z",
+      "last_success": "2026-12-13T08:39:02Z",
       "last_count": 100
     },
     "feed:rapid7": {
-      "last_success": "2026-12-12T19:50:08Z",
+      "last_success": "2026-12-13T08:39:02Z",
       "last_count": 20
     },
     "feed:industrial-cyber": {
-      "last_success": "2026-12-12T19:50:08Z",
+      "last_success": "2026-12-13T08:39:02Z",
       "last_count": 9
     },
     "feed:securityweek-ics": {
-      "last_success": "2026-12-12T19:50:08Z",
+      "last_success": "2026-12-13T08:39:02Z",
       "last_count": 10
     },
     "feed:the-record": {
-      "last_success": "2026-12-12T19:50:08Z",
+      "last_success": "2026-12-13T08:39:02Z",
       "last_count": 5
     },
     "feed:bleepingcomputer": {
-      "last_success": "2026-12-12T19:50:08Z",
+      "last_success": "2026-12-13T08:39:02Z",
       "last_count": 15
     },
     "feed:dark-reading": {
-      "last_success": "2026-12-12T19:50:08Z",
+      "last_success": "2026-12-13T08:39:02Z",
       "last_count": 50
     },
     "feed:cybersecurity-dive": {
-      "last_success": "2026-12-12T19:50:08Z",
+      "last_success": "2026-12-13T08:39:02Z",
       "last_count": 10
     },
     "feed:utility-dive": {
-      "last_success": "2026-12-12T19:50:08Z",
+      "last_success": "2026-12-13T08:39:02Z",
       "last_count": 10
     },
     "feed:helpnetsecurity": {
-      "last_success": "2026-12-12T19:50:08Z",
+      "last_success": "2026-12-13T08:39:02Z",
       "last_count": 10
     },
     "feed:the-hacker-news": {
-      "last_success": "2026-12-12T19:50:08Z",
+      "last_success": "2026-12-13T08:39:02Z",
       "last_count": 50
     },
     "feed:security-affairs": {
-      "last_success": "2026-12-12T19:50:08Z",
+      "last_success": "2026-12-13T08:39:02Z",
       "last_count": 10
     },
     "query:ot-security": {
-      "last_success": "2026-12-12T19:50:08Z",
-      "last_count": 4
+      "last_success": "2026-12-13T08:39:02Z",
+      "last_count": 2
     },
     "query:operational-technology": {
-      "last_success": "2026-12-12T19:50:08Z",
-      "last_count": 7
+      "last_success": "2026-12-13T08:39:02Z",
+      "last_count": 10
     },
     "query:ics-scada": {
-      "last_success": "2026-12-12T19:50:08Z",
+      "last_success": "2026-12-13T08:39:02Z",
       "last_count": 0
     },
     "query:plc": {
-      "last_success": "2026-12-12T19:50:08Z",
-      "last_count": 1
+      "last_success": "2026-12-13T08:39:02Z",
+      "last_count": 0
     },
     "query:cyber-physical": {
-      "last_success": "2026-12-12T19:50:08Z",
-      "last_count": 2
+      "last_success": "2026-12-13T08:39:02Z",
+      "last_count": 3
     },
     "query:water": {
-      "last_success": "2026-12-12T19:50:08Z",
-      "last_count": 5
+      "last_success": "2026-12-13T08:39:02Z",
+      "last_count": 4
     },
     "query:energy": {
-      "last_success": "2026-12-12T19:50:08Z",
-      "last_count": 6
+      "last_success": "2026-12-13T08:39:02Z",
+      "last_count": 4
     },
     "query:oil-gas": {
-      "last_success": "2026-12-12T19:50:08Z",
-      "last_count": 2
+      "last_success": "2026-12-13T08:39:02Z",
+      "last_count": 5
     },
     "query:manufacturing": {
-      "last_success": "2026-12-12T19:50:08Z",
-      "last_count": 19
+      "last_success": "2026-12-13T08:39:02Z",
+      "last_count": 20
     },
     "query:transport": {
-      "last_success": "2026-12-12T19:50:08Z",
-      "last_count": 49
+      "last_success": "2026-12-13T08:39:02Z",
+      "last_count": 47
     },
     "query:threat-actors": {
-      "last_success": "2026-12-12T19:50:08Z",
+      "last_success": "2026-12-13T08:39:02Z",
       "last_count": 4
     },
     "query:ot-malware": {
-      "last_success": "2026-12-12T19:50:08Z",
-      "last_count": 2
+      "last_success": "2026-12-13T08:39:02Z",
+      "last_count": 1
     },
     "query:ci-policy": {
-      "last_success": "2026-12-12T19:50:08Z",
-      "last_count": 29
+      "last_success": "2026-12-13T08:39:02Z",
+      "last_count": 17
     },
     "query:frameworks": {
-      "last_success": "2026-12-12T19:50:08Z",
-      "last_count": 3
+      "last_success": "2026-12-13T08:39:02Z",
+      "last_count": 1
     },
     "query:ot-vendors-business": {
-      "last_success": "2026-12-12T19:50:08Z",
+      "last_success": "2026-12-13T08:39:02Z",
       "last_count": 100
     },
     "query:ot-security-market": {
-      "last_success": "2026-12-12T19:50:08Z",
-      "last_count": 2
+      "last_success": "2026-12-13T08:39:02Z",
+      "last_count": 1
     },
     "query:ot-research": {
-      "last_success": "2026-12-12T19:50:08Z",
-      "last_count": 6
+      "last_success": "2026-12-13T08:39:02Z",
+      "last_count": 3
     },
     "query:ot-vendor-sites": {
-      "last_success": "2026-12-12T19:50:08Z",
+      "last_success": "2026-12-13T08:39:02Z",
       "last_count": 0
     },
     "query:ot-product-launches": {
-      "last_success": "2026-12-12T19:50:08Z",
-      "last_count": 62
+      "last_success": "2026-12-13T08:39:02Z",
+      "last_count": 60
     },
     "query:automation-vendor-security": {
-      "last_success": "2026-12-12T19:50:08Z",
+      "last_success": "2026-12-13T08:39:02Z",
       "last_count": 1
     }
   },
