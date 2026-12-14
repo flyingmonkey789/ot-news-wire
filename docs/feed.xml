@@ -6,7 +6,31 @@
     <description>The OT security news aggregator</description>
     <language>en-us</language>
     <atom:link href="https://otnewswire.com/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sat, 12 Dec 2026 18:35:04 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 14:41:14 +0000</lastBuildDate>
+    <item>
+      <title>White House issues NSPM-19 to address super intelligence-enabled cyber threats, strengthen critical infrastructure defenses</title>
+      <link>https://industrialcyber.co/threats-attacks/white-house-issues-nspm-19-to-address-super-intelligence-enabled-cyber-threats-strengthen-critical-infrastructure-defenses/</link>
+      <guid isPermaLink="true">https://industrialcyber.co/threats-attacks/white-house-issues-nspm-19-to-address-super-intelligence-enabled-cyber-threats-strengthen-critical-infrastructure-defenses/</guid>
+      <pubDate>Mon, 14 Dec 2026 14:41:14 +0000</pubDate>
+      <category>Policy</category>
+      <description>The White House issued NSPM-19, directing federal civilian agencies to strengthen critical infrastructure cyber defenses against AI-enabled threats. (Source: Industrial Cyber)</description>
+    </item>
+    <item>
+      <title>Xage Security raises $65 million to expand identity security for critical infrastructure and AI</title>
+      <link>https://industrialcyber.co/news/xage-security-raises-65-million-to-expand-identity-security-for-critical-infrastructure-and-ai/</link>
+      <guid isPermaLink="true">https://industrialcyber.co/news/xage-security-raises-65-million-to-expand-identity-security-for-critical-infrastructure-and-ai/</guid>
+      <pubDate>Mon, 14 Dec 2026 14:37:33 +0000</pubDate>
+      <category>Technology</category>
+      <description>Xage Security raised $65 million in equity led by GI Partners to expand identity security for critical infrastructure and AI. (Source: Industrial Cyber)</description>
+    </item>
+    <item>
+      <title>Mitsubishi Electric and Nozomi Networks team up to deliver Advanced Cybersecurity Solutions to OT and IoT Environments Across Europe</title>
+      <link>https://www.pandct.com/news/mitsubishi-electric-and-nozomi-networks-team-up-to-deliver-advanced-cybersecurity-solutions-to-ot-and-iot-environments-across-europe</link>
+      <guid isPermaLink="true">https://www.pandct.com/news/mitsubishi-electric-and-nozomi-networks-team-up-to-deliver-advanced-cybersecurity-solutions-to-ot-and-iot-environments-across-europe</guid>
+      <pubDate>Mon, 14 Dec 2026 05:03:25 +0000</pubDate>
+      <category>Technology</category>
+      <description>Mitsubishi Electric and Nozomi Networks announced a partnership to deliver combined OT and IoT security solutions across Europe, a partnership between an automation vendor and a security vendor. (Source: Process and Control Today)</description>
+    </item>
     <item>
       <title>UK Nuclear Research Agency Shuts Down After Shock Cyberattack; Sensitive Data At Risk?</title>
       <link>https://timesofindia.indiatimes.com/videos/international/uk-nuclear-research-agency-shuts-down-after-shock-cyberattack-sensitive-data-at-risk/videoshow/136688273.cms</link>
