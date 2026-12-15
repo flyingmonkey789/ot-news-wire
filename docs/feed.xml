@@ -6,7 +6,39 @@
     <description>The OT security news aggregator</description>
     <language>en-us</language>
     <atom:link href="https://otnewswire.com/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 14 Dec 2026 14:41:14 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 12:20:15 +0000</lastBuildDate>
+    <item>
+      <title>South Asia Leads in Industrial Cyber Threats: Kaspersky Report</title>
+      <link>https://www.itvoice.in/south-asia-leads-the-world-in-internet-borne-threats-to-industrial-systems-kaspersky-urges-indian-manufacturers-to-build-ot-resilience</link>
+      <guid isPermaLink="true">https://www.itvoice.in/south-asia-leads-the-world-in-internet-borne-threats-to-industrial-systems-kaspersky-urges-indian-manufacturers-to-build-ot-resilience</guid>
+      <pubDate>Tue, 15 Dec 2026 12:20:15 +0000</pubDate>
+      <category>Research</category>
+      <description>Kaspersky report finds South Asia faces rising industrial cyber threats, with regional figures on OT attacks affecting manufacturing and critical infrastructure. (Source: IT Voice Media)</description>
+    </item>
+    <item>
+      <title>Hitachi, Sakana AI partner on cyber defense and sovereign AI platforms for industrial and social infrastructure</title>
+      <link>https://industrialcyber.co/news/hitachi-sakana-ai-partner-on-cyber-defense-and-sovereign-ai-platforms-for-industrial-and-social-infrastructure/</link>
+      <guid isPermaLink="true">https://industrialcyber.co/news/hitachi-sakana-ai-partner-on-cyber-defense-and-sovereign-ai-platforms-for-industrial-and-social-infrastructure/</guid>
+      <pubDate>Tue, 15 Dec 2026 07:47:39 +0000</pubDate>
+      <category>Technology</category>
+      <description>Hitachi and Sakana AI announced a strategic alliance on cybersecurity and sovereign AI for industrial and social infrastructure, without a shipped product yet. (Source: Industrial Cyber)</description>
+    </item>
+    <item>
+      <title>Russian cyberattack took out a UK power plant</title>
+      <link>https://www.thetimes.com/uk/defence/article/russia-hack-britain-energy-network-putin-hh2jm688q</link>
+      <guid isPermaLink="true">https://www.thetimes.com/uk/defence/article/russia-hack-britain-energy-network-putin-hh2jm688q</guid>
+      <pubDate>Mon, 14 Dec 2026 21:50:00 +0000</pubDate>
+      <category>Incidents</category>
+      <description>The Times reports a Russian cyberattack took a UK power plant offline, raising concerns about attacks on electricity generation operations. (Source: The Times)</description>
+    </item>
+    <item>
+      <title>New York orders utilities to strengthen encryption amid AI-driven cybersecurity concerns</title>
+      <link>https://statescoop.com/new-york-orders-utilities-to-strengthen-encryption-amid-ai-driven-cybersecurity-concerns/</link>
+      <guid isPermaLink="true">https://statescoop.com/new-york-orders-utilities-to-strengthen-encryption-amid-ai-driven-cybersecurity-concerns/</guid>
+      <pubDate>Mon, 14 Dec 2026 20:18:59 +0000</pubDate>
+      <category>Policy</category>
+      <description>New York has ordered utilities to strengthen encryption of their systems amid rising AI-driven cybersecurity concerns. (Source: StateScoop)</description>
+    </item>
     <item>
       <title>White House issues NSPM-19 to address super intelligence-enabled cyber threats, strengthen critical infrastructure defenses</title>
       <link>https://industrialcyber.co/threats-attacks/white-house-issues-nspm-19-to-address-super-intelligence-enabled-cyber-threats-strengthen-critical-infrastructure-defenses/</link>
