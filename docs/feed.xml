@@ -6,7 +6,47 @@
     <description>The OT security news aggregator</description>
     <language>en-us</language>
     <atom:link href="https://otnewswire.com/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 15 Dec 2026 12:20:15 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 06:10:00 +0000</lastBuildDate>
+    <item>
+      <title>Cyberattack leaves Brazil’s main port ‘limping’ during several days in November</title>
+      <link>https://en.mercopress.com/2026/12/16/cyberattack-leaves-brazil-s-main-port-limping-during-several-days-in-november</link>
+      <guid isPermaLink="true">https://en.mercopress.com/2026/12/16/cyberattack-leaves-brazil-s-main-port-limping-during-several-days-in-november</guid>
+      <pubDate>Wed, 16 Dec 2026 06:10:00 +0000</pubDate>
+      <category>Incidents</category>
+      <description>A cyberattack disrupted operations at Brazil's main port for several days in November, slowing cargo handling and showing port-sector exposure to ransomware-style disruption. (Source: MercoPress)</description>
+    </item>
+    <item>
+      <title>Braskem Strengthens Industrial Cybersecurity with SecureOT Platform by Rockwell Automation</title>
+      <link>https://www.pandct.com/news/braskem-strengthens-industrial-cybersecurity-with-secureot-platform-by-rockwell-automation</link>
+      <guid isPermaLink="true">https://www.pandct.com/news/braskem-strengthens-industrial-cybersecurity-with-secureot-platform-by-rockwell-automation</guid>
+      <pubDate>Wed, 16 Dec 2026 05:05:01 +0000</pubDate>
+      <category>Technology</category>
+      <description>Braskem is deploying Rockwell Automation's SecureOT platform to strengthen industrial cybersecurity across its petrochemical operations. (Source: Process and Control Today)</description>
+    </item>
+    <item>
+      <title>Exploited in Days, Dangerous for Years: New Cyolo Research Shows Why OT Security Cannot Rely on Patching Alone</title>
+      <link>https://vmblog.com/news/exploited-in-days-dangerous-for-years-new-cyolo-research-shows-why-ot-security-cannot-rely-on-patching-alone/</link>
+      <guid isPermaLink="true">https://vmblog.com/news/exploited-in-days-dangerous-for-years-new-cyolo-research-shows-why-ot-security-cannot-rely-on-patching-alone/</guid>
+      <pubDate>Tue, 15 Dec 2026 18:47:34 +0000</pubDate>
+      <category>Research</category>
+      <description>Cyolo research argues that OT systems are exploited within days of disclosure and remain exposed for years, so patching alone is insufficient for OT defense. (Source: VMblog)</description>
+    </item>
+    <item>
+      <title>Europol-led operation disrupts Akira ransomware infrastructure, arrests suspect in Romania, seizes over €3 million in crypto</title>
+      <link>https://industrialcyber.co/ransomware/europol-led-operation-disrupts-akira-ransomware-infrastructure-arrests-suspect-in-romania-seizes-over-e3-million-in-crypto/</link>
+      <guid isPermaLink="true">https://industrialcyber.co/ransomware/europol-led-operation-disrupts-akira-ransomware-infrastructure-arrests-suspect-in-romania-seizes-over-e3-million-in-crypto/</guid>
+      <pubDate>Tue, 15 Dec 2026 13:51:12 +0000</pubDate>
+      <category>Incidents</category>
+      <description>Europol-led operation disrupted Akira ransomware infrastructure, arrested one suspect in Romania and seized over €3 million in cryptocurrency; the group has hit industrial victims. (Source: Industrial Cyber)</description>
+    </item>
+    <item>
+      <title>LG Probe Puts South Korea's Industrial Cyber Defenses Under Scrutiny</title>
+      <link>https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses</link>
+      <guid isPermaLink="true">https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses</guid>
+      <pubDate>Tue, 15 Dec 2026 13:00:00 +0000</pubDate>
+      <category>Incidents</category>
+      <description>Three cyberattacks on LG companies in South Korea shut down 15 battery plants, prompting government and law enforcement investigations into industrial cyber defenses. (Source: Dark Reading)</description>
+    </item>
     <item>
       <title>South Asia Leads in Industrial Cyber Threats: Kaspersky Report</title>
       <link>https://www.itvoice.in/south-asia-leads-the-world-in-internet-borne-threats-to-industrial-systems-kaspersky-urges-indian-manufacturers-to-build-ot-resilience</link>
@@ -14,6 +54,14 @@
       <pubDate>Tue, 15 Dec 2026 12:20:15 +0000</pubDate>
       <category>Research</category>
       <description>Kaspersky report finds South Asia faces rising industrial cyber threats, with regional figures on OT attacks affecting manufacturing and critical infrastructure. (Source: IT Voice Media)</description>
+    </item>
+    <item>
+      <title>Schneider Electric Modicon, PacDrive, EcoStruxure Microgrid, Battery Energy Storage System</title>
+      <link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-04</link>
+      <guid isPermaLink="true">https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-04</guid>
+      <pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
+      <category>Advisory</category>
+      <description>Schneider Electric warns that a critical CODESYS Control runtime flaw (CVE-2026-127148, PLC2Shell) affects multiple Schneider products, enabling unauthenticated remote code execution if unmitigated. (Source: CISA)</description>
     </item>
     <item>
       <title>Hitachi, Sakana AI partner on cyber defense and sovereign AI platforms for industrial and social infrastructure</title>
@@ -32,12 +80,12 @@
       <description>The Times reports a Russian cyberattack took a UK power plant offline, raising concerns about attacks on electricity generation operations. (Source: The Times)</description>
     </item>
     <item>
-      <title>New York orders utilities to strengthen encryption amid AI-driven cybersecurity concerns</title>
-      <link>https://statescoop.com/new-york-orders-utilities-to-strengthen-encryption-amid-ai-driven-cybersecurity-concerns/</link>
-      <guid isPermaLink="true">https://statescoop.com/new-york-orders-utilities-to-strengthen-encryption-amid-ai-driven-cybersecurity-concerns/</guid>
+      <title>New York orders utilities to improve encryption, develop manual operation plans</title>
+      <link>https://www.utilitydive.com/news/new-york-orders-utilities-to-improve-encryption-develop-manual-operation-p/877366/</link>
+      <guid isPermaLink="true">https://www.utilitydive.com/news/new-york-orders-utilities-to-improve-encryption-develop-manual-operation-p/877366/</guid>
       <pubDate>Mon, 14 Dec 2026 20:18:59 +0000</pubDate>
       <category>Policy</category>
-      <description>New York has ordered utilities to strengthen encryption of their systems amid rising AI-driven cybersecurity concerns. (Source: StateScoop)</description>
+      <description>New York has ordered utilities to strengthen encryption of their systems amid rising AI-driven cybersecurity concerns. (Source: Utility Dive)</description>
     </item>
     <item>
       <title>White House issues NSPM-19 to address super intelligence-enabled cyber threats, strengthen critical infrastructure defenses</title>

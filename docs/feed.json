@@ -1,5 +1,55 @@
 [
   {
+    "url": "https://en.mercopress.com/2026/12/16/cyberattack-leaves-brazil-s-main-port-limping-during-several-days-in-november",
+    "published": "2026-12-16T06:10:00Z",
+    "category": "Incidents",
+    "source": "MercoPress",
+    "sector": "Transportation",
+    "title": "Cyberattack leaves Brazil’s main port ‘limping’ during several days in November",
+    "summary": "A cyberattack disrupted operations at Brazil's main port for several days in November, slowing cargo handling and showing port-sector exposure to ransomware-style disruption.",
+    "image": "https://en.mercopress.com/data/cache/noticias/112457/600x315/santos-port.gif"
+  },
+  {
+    "url": "https://www.pandct.com/news/braskem-strengthens-industrial-cybersecurity-with-secureot-platform-by-rockwell-automation",
+    "published": "2026-12-16T05:05:01Z",
+    "category": "Technology",
+    "source": "Process and Control Today",
+    "sector": "Chemical",
+    "title": "Braskem Strengthens Industrial Cybersecurity with SecureOT Platform by Rockwell Automation",
+    "summary": "Braskem is deploying Rockwell Automation's SecureOT platform to strengthen industrial cybersecurity across its petrochemical operations.",
+    "image": ""
+  },
+  {
+    "url": "https://vmblog.com/news/exploited-in-days-dangerous-for-years-new-cyolo-research-shows-why-ot-security-cannot-rely-on-patching-alone/",
+    "published": "2026-12-15T18:47:34Z",
+    "category": "Research",
+    "source": "VMblog",
+    "sector": "Cross-sector",
+    "title": "Exploited in Days, Dangerous for Years: New Cyolo Research Shows Why OT Security Cannot Rely on Patching Alone",
+    "summary": "Cyolo research argues that OT systems are exploited within days of disclosure and remain exposed for years, so patching alone is insufficient for OT defense.",
+    "image": ""
+  },
+  {
+    "url": "https://industrialcyber.co/ransomware/europol-led-operation-disrupts-akira-ransomware-infrastructure-arrests-suspect-in-romania-seizes-over-e3-million-in-crypto/",
+    "published": "2026-12-15T13:51:12Z",
+    "category": "Incidents",
+    "source": "Industrial Cyber",
+    "sector": "Cross-sector",
+    "title": "Europol-led operation disrupts Akira ransomware infrastructure, arrests suspect in Romania, seizes over €3 million in crypto",
+    "summary": "Europol-led operation disrupted Akira ransomware infrastructure, arrested one suspect in Romania and seized over €3 million in cryptocurrency; the group has hit industrial victims.",
+    "image": "https://industrialcyber.co/wp-content/uploads/2024/07/2024.07.05-Operation-Morpheus-Europol-leads-global-crackdown-dismantles-593-Criminal-Cobalt-Strike-servers.jpg"
+  },
+  {
+    "url": "https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses",
+    "published": "2026-12-15T13:00:00Z",
+    "category": "Incidents",
+    "source": "Dark Reading",
+    "sector": "Manufacturing",
+    "title": "LG Probe Puts South Korea's Industrial Cyber Defenses Under Scrutiny",
+    "summary": "Three cyberattacks on LG companies in South Korea shut down 15 battery plants, prompting government and law enforcement investigations into industrial cyber defenses.",
+    "image": ""
+  },
+  {
     "url": "https://www.itvoice.in/south-asia-leads-the-world-in-internet-borne-threats-to-industrial-systems-kaspersky-urges-indian-manufacturers-to-build-ot-resilience",
     "published": "2026-12-15T12:20:15Z",
     "category": "Research",
@@ -8,6 +58,16 @@
     "title": "South Asia Leads in Industrial Cyber Threats: Kaspersky Report",
     "summary": "Kaspersky report finds South Asia faces rising industrial cyber threats, with regional figures on OT attacks affecting manufacturing and critical infrastructure.",
     "image": "https://www.itvoice.in/wp-content/uploads/2026/12/ITVoice-Feature-Image-2026-12-15T174950.679.jpg"
+  },
+  {
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-04",
+    "published": "2026-12-15T12:00:00Z",
+    "category": "Advisory",
+    "source": "CISA",
+    "sector": "Electric",
+    "title": "Schneider Electric Modicon, PacDrive, EcoStruxure Microgrid, Battery Energy Storage System",
+    "summary": "Schneider Electric warns that a critical CODESYS Control runtime flaw (CVE-2026-127148, PLC2Shell) affects multiple Schneider products, enabling unauthenticated remote code execution if unmitigated.",
+    "image": ""
   },
   {
     "url": "https://industrialcyber.co/news/hitachi-sakana-ai-partner-on-cyber-defense-and-sovereign-ai-platforms-for-industrial-and-social-infrastructure/",
@@ -30,12 +90,12 @@
     "image": ""
   },
   {
-    "url": "https://statescoop.com/new-york-orders-utilities-to-strengthen-encryption-amid-ai-driven-cybersecurity-concerns/",
+    "url": "https://www.utilitydive.com/news/new-york-orders-utilities-to-improve-encryption-develop-manual-operation-p/877366/",
     "published": "2026-12-14T20:18:59Z",
     "category": "Policy",
-    "source": "StateScoop",
+    "source": "Utility Dive",
     "sector": "Electric",
-    "title": "New York orders utilities to strengthen encryption amid AI-driven cybersecurity concerns",
+    "title": "New York orders utilities to improve encryption, develop manual operation plans",
     "summary": "New York has ordered utilities to strengthen encryption of their systems amid rising AI-driven cybersecurity concerns.",
     "image": "https://statescoop.com/wp-content/uploads/sites/6/2025/12/GettyImages-2161455362.jpg"
   },
