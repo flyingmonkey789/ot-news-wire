@@ -6,7 +6,47 @@
     <description>The OT security news aggregator</description>
     <language>en-us</language>
     <atom:link href="https://otnewswire.com/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 16 Dec 2026 06:10:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 12:00:05 +0000</lastBuildDate>
+    <item>
+      <title>LG Energy Solution Cyberattack: Plant Restarts, Dec 2026</title>
+      <link>https://admiralmarkets.com/analytics/traders-blog/lg-energy-solution-cyberattack</link>
+      <guid isPermaLink="true">https://admiralmarkets.com/analytics/traders-blog/lg-energy-solution-cyberattack</guid>
+      <pubDate>Wed, 16 Dec 2026 12:00:05 +0000</pubDate>
+      <category>Incidents</category>
+      <description>LG Energy Solution reports a cyberattack and says a plant has restarted operations, indicating production was disrupted by the incident. (Source: Admirals)</description>
+    </item>
+    <item>
+      <title>ENISA warns of firewall vulnerabilities as European market expands amid AI adoption and regulatory pressures</title>
+      <link>https://industrialcyber.co/reports/enisa-warns-of-firewall-vulnerabilities-as-european-market-expands-amid-ai-adoption-and-regulatory-pressures/</link>
+      <guid isPermaLink="true">https://industrialcyber.co/reports/enisa-warns-of-firewall-vulnerabilities-as-european-market-expands-amid-ai-adoption-and-regulatory-pressures/</guid>
+      <pubDate>Wed, 16 Dec 2026 09:09:42 +0000</pubDate>
+      <category>Advisory</category>
+      <description>ENISA warns of exploitation risks affecting firewall products, a warning relevant to industrial network perimeter defenders. (Source: Industrial Cyber)</description>
+    </item>
+    <item>
+      <title>Censys validates TURNTAG attacks against industrial PLCs, traces exposed Rockwell controller targets across countries</title>
+      <link>https://industrialcyber.co/industrial-cyber-attacks/censys-validates-turntag-attacks-against-industrial-plcs-traces-exposed-rockwell-controller-targets-across-countries/</link>
+      <guid isPermaLink="true">https://industrialcyber.co/industrial-cyber-attacks/censys-validates-turntag-attacks-against-industrial-plcs-traces-exposed-rockwell-controller-targets-across-countries/</guid>
+      <pubDate>Wed, 16 Dec 2026 09:09:01 +0000</pubDate>
+      <category>Research</category>
+      <description>Censys reports on the TURNTAG malware campaign targeting internet-exposed Rockwell PLCs used in water and wastewater, tracing targets across countries. (Source: Industrial Cyber)</description>
+    </item>
+    <item>
+      <title>French parliament passes cybersecurity law implementing NIS2, CER obligations</title>
+      <link>https://www.telecompaper.com/news/french-parliament-passes-cybersecurity-law-implementing-nis2-cer-obligations--1592059</link>
+      <guid isPermaLink="true">https://www.telecompaper.com/news/french-parliament-passes-cybersecurity-law-implementing-nis2-cer-obligations--1592059</guid>
+      <pubDate>Wed, 16 Dec 2026 09:00:03 +0000</pubDate>
+      <category>Policy</category>
+      <description>France's parliament passed a law transposing NIS2 and CER obligations, expanding cybersecurity duties for essential and critical-infrastructure entities. (Source: Telecompaper)</description>
+    </item>
+    <item>
+      <title>Nozomi Networks Targets Manual Spreadsheet Audits With Automated Defence Compliance Tool Built With Lockheed Martin – SMBtech</title>
+      <link>https://smbtech.au/news/nozomi-networks-targets-manual-spreadsheet-audits-with-automated-defence-compliance-tool-built-with-lockheed-martin/</link>
+      <guid isPermaLink="true">https://smbtech.au/news/nozomi-networks-targets-manual-spreadsheet-audits-with-automated-defence-compliance-tool-built-with-lockheed-martin/</guid>
+      <pubDate>Wed, 16 Dec 2026 07:15:37 +0000</pubDate>
+      <category>Technology</category>
+      <description>Nozomi Networks launched an automated defence compliance tool, built with Lockheed Martin, to replace manual spreadsheet audits for OT environments. (Source: SMBtech)</description>
+    </item>
     <item>
       <title>Cyberattack leaves Brazil’s main port ‘limping’ during several days in November</title>
       <link>https://en.mercopress.com/2026/12/16/cyberattack-leaves-brazil-s-main-port-limping-during-several-days-in-november</link>

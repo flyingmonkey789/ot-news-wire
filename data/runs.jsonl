@@ -1,4 +1,3 @@
-{"ts": "2026-11-25T15:40:00Z", "fetched": 1359, "new": 114, "prefiltered_out": 100, "reviewed": 14, "published": 2, "regrouped": 0, "failing_feeds": 2, "api_calls": 1, "input_tokens": 4899, "output_tokens": 976, "feed_size": 110}
 {"ts": "2026-11-26T00:25:20Z", "fetched": 1281, "new": 71, "prefiltered_out": 57, "reviewed": 14, "published": 1, "regrouped": 0, "failing_feeds": 2, "api_calls": 1, "input_tokens": 4886, "output_tokens": 970, "feed_size": 111}
 {"ts": "2026-11-26T09:35:23Z", "fetched": 1312, "new": 67, "prefiltered_out": 51, "reviewed": 16, "published": 4, "regrouped": 0, "failing_feeds": 2, "api_calls": 1, "input_tokens": 4669, "output_tokens": 1296, "feed_size": 115}
 {"ts": "2026-11-26T19:39:24Z", "fetched": 1339, "new": 79, "prefiltered_out": 64, "reviewed": 15, "published": 1, "regrouped": 0, "failing_feeds": 2, "api_calls": 1, "input_tokens": 5386, "output_tokens": 1246, "feed_size": 116}
@@ -46,3 +45,4 @@
 {"ts": "2026-12-14T15:43:21Z", "fetched": 1372, "new": 172, "prefiltered_out": 146, "reviewed": 26, "published": 3, "regrouped": 0, "failing_feeds": 2, "api_calls": 2, "input_tokens": 8225, "output_tokens": 1935, "feed_size": 192}
 {"ts": "2026-12-15T12:43:23Z", "fetched": 1464, "new": 229, "prefiltered_out": 186, "reviewed": 43, "published": 4, "regrouped": 0, "failing_feeds": 2, "api_calls": 3, "input_tokens": 13274, "output_tokens": 2983, "feed_size": 196}
 {"ts": "2026-12-16T06:36:22Z", "fetched": 1456, "new": 205, "prefiltered_out": 161, "reviewed": 44, "published": 6, "regrouped": 1, "failing_feeds": 2, "api_calls": 3, "input_tokens": 16135, "output_tokens": 3186, "feed_size": 202}
+{"ts": "2026-12-16T17:59:47Z", "fetched": 957, "new": 170, "prefiltered_out": 134, "reviewed": 36, "published": 5, "regrouped": 0, "failing_feeds": 3, "api_calls": 2, "input_tokens": 10278, "output_tokens": 2363, "feed_size": 207}
