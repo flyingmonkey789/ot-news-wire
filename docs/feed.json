@@ -1,5 +1,45 @@
 [
   {
+    "url": "https://www.arageek.com/en/cyberattack-hits-polands-orlen-cutting-its-refinery-off-it-systems-and-halting-gas-trading",
+    "published": "2026-12-17T17:48:16Z",
+    "category": "Incidents",
+    "source": "Arageek",
+    "sector": "Oil & Gas",
+    "title": "Cyberattack Hits Poland’s Orlen, Cutting Its Refinery Off IT Systems and Halting Gas Trading",
+    "summary": "Cyberattack on Poland's Orlen forced its Plock refinery to disconnect from IT systems and halted gas trading on the power exchange.",
+    "image": "https://cdn.arageek.com/en-magazine/arageek-en-2026-12-17-1716-orlen-cyberattack.jpg"
+  },
+  {
+    "url": "https://www.govinfosecurity.com/russia-used-unpatched-fortigate-devices-to-hack-polish-grid-a-33740",
+    "published": "2026-12-17T16:51:32Z",
+    "category": "Incidents",
+    "source": "GovInfoSecurity",
+    "sector": "Electric",
+    "title": "Russia Used Unpatched FortiGate Devices to Hack Polish Grid",
+    "summary": "Russian actors reportedly used unpatched FortiGate devices to breach Polish power grid operators, raising risk for internet-exposed grid edge equipment.",
+    "image": "https://ismg-cdn.nyc3.cdn.digitaloceanspaces.com/articles/russia-used-unpatched-fortigate-devices-to-hack-polish-grid-image_large-8-a-33740.jpg"
+  },
+  {
+    "url": "https://cybermagazine.com/cyber-security/articles/irelands-ncsc-to-lead-nis2-as-cyber-security-bill-published",
+    "published": "2026-12-17T15:45:00Z",
+    "category": "Policy",
+    "source": "Cyber Magazine",
+    "sector": "Cross-sector",
+    "title": "Ireland's NCSC to Lead NIS2 as Cyber Security Bill Published",
+    "summary": "Ireland published its Cyber Security Bill, designating the NCSC to lead NIS2 implementation for operators of essential services including critical infrastructure.",
+    "image": "https://cdn.strapline.io/cdn-cgi/image/f=auto,w=1200/https://cdn.strapline.io/tenantbizclikmedia/images/hfwwuofeibpgo8lh.webp"
+  },
+  {
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02",
+    "published": "2026-12-17T12:00:00Z",
+    "category": "Advisory",
+    "source": "CISA",
+    "sector": "Electric",
+    "title": "DPS Telecom NetGuardian832-G5",
+    "summary": "CISA advisory covering 16 CVEs in DPS Telecom NetGuardian832-G5 remote telemetry units, several allowing full device control; relevant to utilities and telecom-linked monitoring sites.",
+    "image": ""
+  },
+  {
     "url": "https://therecord.media/swiss-ncsc-warns-of-ai-driving-attacks-on-critical-infrastructure",
     "published": "2026-12-17T10:45:38Z",
     "category": "Policy",

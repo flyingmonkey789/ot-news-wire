@@ -6,7 +6,39 @@
     <description>The OT security news aggregator</description>
     <language>en-us</language>
     <atom:link href="https://otnewswire.com/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 17 Dec 2026 10:45:38 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 17:48:16 +0000</lastBuildDate>
+    <item>
+      <title>Cyberattack Hits Poland’s Orlen, Cutting Its Refinery Off IT Systems and Halting Gas Trading</title>
+      <link>https://www.arageek.com/en/cyberattack-hits-polands-orlen-cutting-its-refinery-off-it-systems-and-halting-gas-trading</link>
+      <guid isPermaLink="true">https://www.arageek.com/en/cyberattack-hits-polands-orlen-cutting-its-refinery-off-it-systems-and-halting-gas-trading</guid>
+      <pubDate>Thu, 17 Dec 2026 17:48:16 +0000</pubDate>
+      <category>Incidents</category>
+      <description>Cyberattack on Poland's Orlen forced its Plock refinery to disconnect from IT systems and halted gas trading on the power exchange. (Source: Arageek)</description>
+    </item>
+    <item>
+      <title>Russia Used Unpatched FortiGate Devices to Hack Polish Grid</title>
+      <link>https://www.govinfosecurity.com/russia-used-unpatched-fortigate-devices-to-hack-polish-grid-a-33740</link>
+      <guid isPermaLink="true">https://www.govinfosecurity.com/russia-used-unpatched-fortigate-devices-to-hack-polish-grid-a-33740</guid>
+      <pubDate>Thu, 17 Dec 2026 16:51:32 +0000</pubDate>
+      <category>Incidents</category>
+      <description>Russian actors reportedly used unpatched FortiGate devices to breach Polish power grid operators, raising risk for internet-exposed grid edge equipment. (Source: GovInfoSecurity)</description>
+    </item>
+    <item>
+      <title>Ireland's NCSC to Lead NIS2 as Cyber Security Bill Published</title>
+      <link>https://cybermagazine.com/cyber-security/articles/irelands-ncsc-to-lead-nis2-as-cyber-security-bill-published</link>
+      <guid isPermaLink="true">https://cybermagazine.com/cyber-security/articles/irelands-ncsc-to-lead-nis2-as-cyber-security-bill-published</guid>
+      <pubDate>Thu, 17 Dec 2026 15:45:00 +0000</pubDate>
+      <category>Policy</category>
+      <description>Ireland published its Cyber Security Bill, designating the NCSC to lead NIS2 implementation for operators of essential services including critical infrastructure. (Source: Cyber Magazine)</description>
+    </item>
+    <item>
+      <title>DPS Telecom NetGuardian832-G5</title>
+      <link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02</link>
+      <guid isPermaLink="true">https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02</guid>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
+      <category>Advisory</category>
+      <description>CISA advisory covering 16 CVEs in DPS Telecom NetGuardian832-G5 remote telemetry units, several allowing full device control; relevant to utilities and telecom-linked monitoring sites. (Source: CISA)</description>
+    </item>
     <item>
       <title>Switzerland warns of surge in cyberattacks on its critical infrastructure</title>
       <link>https://therecord.media/swiss-ncsc-warns-of-ai-driving-attacks-on-critical-infrastructure</link>
