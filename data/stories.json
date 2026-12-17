@@ -17,6 +17,23 @@
     "image": "https://itbrief.asia/uploads/story/2026/12/17/compatible_Casey_Welch-story-328964.jpg"
   },
   {
+    "id": "S210",
+    "url": "https://cyberscoop.com/eset-randreaper-uefi-wiper-malware-israeli-firm-iran-aligned/",
+    "published": "2026-12-16T21:13:36Z",
+    "category": "Research",
+    "source": "CyberScoop",
+    "sector": "Cross-sector",
+    "title": "ESET identifies new wiper malware targeting Israeli critical infrastructure",
+    "summary": "ESET has identified a new wiper malware family targeting Israeli critical infrastructure organizations, raising the risk of destructive attacks on operational environments.",
+    "score": 7,
+    "source_type": "media",
+    "is_primary": false,
+    "vendor_key": "eset",
+    "origin": "query:ot-malware",
+    "added_at": "2026-12-17T05:57:53Z",
+    "image": "https://cyberscoop.com/wp-content/uploads/sites/3/2026/12/wiper-malware.jpeg"
+  },
+  {
     "id": "S206",
     "url": "https://admiralmarkets.com/analytics/traders-blog/lg-energy-solution-cyberattack",
     "published": "2026-12-16T12:00:05Z",
