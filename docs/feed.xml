@@ -6,14 +6,22 @@
     <description>The OT security news aggregator</description>
     <language>en-us</language>
     <atom:link href="https://otnewswire.com/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 17 Dec 2026 17:48:16 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 22:20:09 +0000</lastBuildDate>
     <item>
-      <title>Cyberattack Hits Poland’s Orlen, Cutting Its Refinery Off IT Systems and Halting Gas Trading</title>
-      <link>https://www.arageek.com/en/cyberattack-hits-polands-orlen-cutting-its-refinery-off-it-systems-and-halting-gas-trading</link>
-      <guid isPermaLink="true">https://www.arageek.com/en/cyberattack-hits-polands-orlen-cutting-its-refinery-off-it-systems-and-halting-gas-trading</guid>
+      <title>Russian National Sentenced to 100 Months in U.S. Prison Over Sector16 Oil and Gas SCADA Cyberattacks</title>
+      <link>https://mlq.ai/news/russian-national-sentenced-to-100-months-in-us-prison-over-sector16-oil-and-gas-scada-cyberattacks/</link>
+      <guid isPermaLink="true">https://mlq.ai/news/russian-national-sentenced-to-100-months-in-us-prison-over-sector16-oil-and-gas-scada-cyberattacks/</guid>
+      <pubDate>Thu, 17 Dec 2026 22:20:09 +0000</pubDate>
+      <category>Policy</category>
+      <description>A Russian national was sentenced to 100 months in U.S. prison for SCADA attacks against oil and gas sector targets, a notable enforcement outcome for OT defenders. (Source: MLQ.ai)</description>
+    </item>
+    <item>
+      <title>Orlen Confirms Cyberattack That Cut Płock Refinery Off From IT Systems and Halted Gas Trading</title>
+      <link>https://t.co/BY3zLu7oDn</link>
+      <guid isPermaLink="true">https://t.co/BY3zLu7oDn</guid>
       <pubDate>Thu, 17 Dec 2026 17:48:16 +0000</pubDate>
       <category>Incidents</category>
-      <description>Cyberattack on Poland's Orlen forced its Plock refinery to disconnect from IT systems and halted gas trading on the power exchange. (Source: Arageek)</description>
+      <description>Cyberattack on Poland's Orlen forced its Plock refinery to disconnect from IT systems and halted gas trading on the power exchange. (Source: Howl.Link)</description>
     </item>
     <item>
       <title>Russia Used Unpatched FortiGate Devices to Hack Polish Grid</title>
