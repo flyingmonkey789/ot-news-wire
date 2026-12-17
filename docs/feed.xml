@@ -6,7 +6,15 @@
     <description>The OT security news aggregator</description>
     <language>en-us</language>
     <atom:link href="https://otnewswire.com/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 16 Dec 2026 12:00:05 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 22:00:00 +0000</lastBuildDate>
+    <item>
+      <title>CompTIA launches SecOT+ for industrial cyber security</title>
+      <link>https://itbrief.asia/story/comptia-launches-secot-for-industrial-cyber-security</link>
+      <guid isPermaLink="true">https://itbrief.asia/story/comptia-launches-secot-for-industrial-cyber-security</guid>
+      <pubDate>Wed, 16 Dec 2026 22:00:00 +0000</pubDate>
+      <category>Technology</category>
+      <description>CompTIA has launched SecOT+, a certification aimed at industrial cybersecurity skills, giving OT defenders a new credential option for workforce training. (Source: IT Brief Asia)</description>
+    </item>
     <item>
       <title>LG Energy Solution Cyberattack: Plant Restarts, Dec 2026</title>
       <link>https://admiralmarkets.com/analytics/traders-blog/lg-energy-solution-cyberattack</link>

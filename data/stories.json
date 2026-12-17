@@ -1,5 +1,22 @@
 [
   {
+    "id": "S209",
+    "url": "https://itbrief.asia/story/comptia-launches-secot-for-industrial-cyber-security",
+    "published": "2026-12-16T22:00:00Z",
+    "category": "Technology",
+    "source": "IT Brief Asia",
+    "sector": "Cross-sector",
+    "title": "CompTIA launches SecOT+ for industrial cyber security",
+    "summary": "CompTIA has launched SecOT+, a certification aimed at industrial cybersecurity skills, giving OT defenders a new credential option for workforce training.",
+    "score": 6,
+    "source_type": "media",
+    "is_primary": true,
+    "vendor_key": "comptia",
+    "origin": "query:ot-security-market",
+    "added_at": "2026-12-17T00:10:21Z",
+    "image": "https://itbrief.asia/uploads/story/2026/12/17/compatible_Casey_Welch-story-328964.jpg"
+  },
+  {
     "id": "S206",
     "url": "https://admiralmarkets.com/analytics/traders-blog/lg-energy-solution-cyberattack",
     "published": "2026-12-16T12:00:05Z",
