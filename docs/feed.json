@@ -1,5 +1,35 @@
 [
   {
+    "url": "https://therecord.media/swiss-ncsc-warns-of-ai-driving-attacks-on-critical-infrastructure",
+    "published": "2026-12-17T10:45:38Z",
+    "category": "Policy",
+    "source": "The Record from Recorded Future News",
+    "sector": "Cross-sector",
+    "title": "Switzerland warns of surge in cyberattacks on its critical infrastructure",
+    "summary": "Swiss authorities warn of a rising number of cyberattacks targeting the country's critical infrastructure operators.",
+    "image": ""
+  },
+  {
+    "url": "https://ics-cert.kaspersky.com/publications/reports/2026/12/17/apt-and-financial-attacks-on-industrial-organizations-in-q3-2026/?utm_source=ics-cert.kaspersky.com&utm_medium=rss&utm_campaign=main",
+    "published": "2026-12-17T09:00:00Z",
+    "category": "Research",
+    "source": "Kaspersky ICS CERT",
+    "sector": "Cross-sector",
+    "title": "APT and financial attacks on industrial organizations in Q3 2026",
+    "summary": "Kaspersky ICS CERT's Q3 2026 review reports APT and financial attacks on industrial organizations, including a rootkit and backdoor that stayed hidden in one victim network for about 13 years.",
+    "image": ""
+  },
+  {
+    "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
+    "published": "2026-12-17T05:16:22Z",
+    "category": "Advisory",
+    "source": "The Hacker News",
+    "sector": "Cross-sector",
+    "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
+    "summary": "A critical FortiWeb flaw (CVE-2026-142383, CVSS 9.8) is being actively exploited to bypass authentication and plant persistent admin backdoors, with patches available.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi3fOj-YnV9sy8CJ8T8i8MyN-KRti0-PFMUxq2s9QA3_VKmsRHOabRgrn2ikkOE63E_5zSH-yBLukKVMbZDZ3khgjSbVBLBjZ12G1bSUGZ9wk_q0de6I_Z3NluLpiCZ7V_cozchu14TQ6gtfJSgrEnAGg08m4FHskAVihbVsLWMWzSO8I8-nkjwGt23wGu-/s1600/fortinet.jpg"
+  },
+  {
     "url": "https://itbrief.asia/story/comptia-launches-secot-for-industrial-cyber-security",
     "published": "2026-12-16T22:00:00Z",
     "category": "Technology",

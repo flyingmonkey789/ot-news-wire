@@ -6,7 +6,31 @@
     <description>The OT security news aggregator</description>
     <language>en-us</language>
     <atom:link href="https://otnewswire.com/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 16 Dec 2026 22:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 10:45:38 +0000</lastBuildDate>
+    <item>
+      <title>Switzerland warns of surge in cyberattacks on its critical infrastructure</title>
+      <link>https://therecord.media/swiss-ncsc-warns-of-ai-driving-attacks-on-critical-infrastructure</link>
+      <guid isPermaLink="true">https://therecord.media/swiss-ncsc-warns-of-ai-driving-attacks-on-critical-infrastructure</guid>
+      <pubDate>Thu, 17 Dec 2026 10:45:38 +0000</pubDate>
+      <category>Policy</category>
+      <description>Swiss authorities warn of a rising number of cyberattacks targeting the country's critical infrastructure operators. (Source: The Record from Recorded Future News)</description>
+    </item>
+    <item>
+      <title>APT and financial attacks on industrial organizations in Q3 2026</title>
+      <link>https://ics-cert.kaspersky.com/publications/reports/2026/12/17/apt-and-financial-attacks-on-industrial-organizations-in-q3-2026/?utm_source=ics-cert.kaspersky.com&amp;utm_medium=rss&amp;utm_campaign=main</link>
+      <guid isPermaLink="true">https://ics-cert.kaspersky.com/publications/reports/2026/12/17/apt-and-financial-attacks-on-industrial-organizations-in-q3-2026/?utm_source=ics-cert.kaspersky.com&amp;utm_medium=rss&amp;utm_campaign=main</guid>
+      <pubDate>Thu, 17 Dec 2026 09:00:00 +0000</pubDate>
+      <category>Research</category>
+      <description>Kaspersky ICS CERT's Q3 2026 review reports APT and financial attacks on industrial organizations, including a rootkit and backdoor that stayed hidden in one victim network for about 13 years. (Source: Kaspersky ICS CERT)</description>
+    </item>
+    <item>
+      <title>Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching</title>
+      <link>https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html</link>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html</guid>
+      <pubDate>Thu, 17 Dec 2026 05:16:22 +0000</pubDate>
+      <category>Advisory</category>
+      <description>A critical FortiWeb flaw (CVE-2026-142383, CVSS 9.8) is being actively exploited to bypass authentication and plant persistent admin backdoors, with patches available. (Source: The Hacker News)</description>
+    </item>
     <item>
       <title>CompTIA launches SecOT+ for industrial cyber security</title>
       <link>https://itbrief.asia/story/comptia-launches-secot-for-industrial-cyber-security</link>
