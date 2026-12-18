@@ -59,9 +59,33 @@ class Prefilter:
         return any(p.search(text) for p in self.inc)
 
 
-def rank(source_type: str, is_primary: bool, score: int, priority: list[str]) -> tuple:
+class Trust:
+    """Source trust tiers from trust.yaml: 3 high, 2 standard (default), 1 low."""
+    def __init__(self, cfg: dict):
+        self.high = [d.lower() for d in cfg.get("high") or []]
+        self.low = [d.lower() for d in cfg.get("low") or []]
+
+    def tier(self, domain: str) -> int:
+        if domain and domain_matches(domain, self.low):
+            return 1
+        if domain and domain_matches(domain, self.high):
+            return 3
+        return 2
+
+    def label(self, domain: str) -> str:
+        return {3: "high", 2: "standard", 1: "low"}[self.tier(domain)]
+
+
+def item_domain(item: dict) -> str:
+    # Google News items carry the publisher's domain; their URL is still news.google.com.
+    return item.get("publisher_domain") or domain_of(item["url"])
+
+
+def rank(source_type: str, is_primary: bool, score: int, priority: list[str], trust: int = 2) -> tuple:
+    """Which coverage of an event to link: most trusted outlet first, then the
+    original/official source, then source type, then score."""
     type_rank = len(priority) - priority.index(source_type) if source_type in priority else 0
-    return (bool(is_primary), type_rank, score)
+    return (trust, bool(is_primary), type_rank, score)
 
 
 def vendor_key(item: dict, decision: dict) -> str | None:
@@ -131,6 +155,7 @@ def main(argv=None) -> None:
     priority = pub.get("source_type_priority", ["gov", "research", "media", "vendor"])
     threshold = pub.get("threshold", 7)
     blocklist = Blocklist(load_yaml("blocklist.yaml"))
+    trust = Trust(load_yaml("trust.yaml"))
     prefilter = Prefilter(cfg.get("prefilter", {}))
 
     state = load_json(STATE_PATH, {})
@@ -226,7 +251,8 @@ def main(argv=None) -> None:
     for members in clusters.values():
         def r(it):
             d = decisions[it["bid"]]
-            return rank(it["source_type"], d.get("is_primary", False), d["score"], priority)
+            return rank(it["source_type"], d.get("is_primary", False), d["score"], priority,
+                        trust.tier(item_domain(it)))
         members.sort(key=r, reverse=True)
         best = members[0]
         top_score = max(decisions[m["bid"]]["score"] for m in members)
@@ -236,8 +262,8 @@ def main(argv=None) -> None:
             s = stories_by_id[linked]
             bd = decisions[best["bid"]]
             better = r(best) > rank(s.get("source_type", "media"), s.get("is_primary", False),
-                                    s.get("score", 0), priority)
-            if better and not s.get("pinned") and bd["score"] >= threshold - 1:
+                                    s.get("score", 0), priority, trust.tier(domain_of(s["url"])))
+            if better and not s.get("pinned") and top_score >= threshold - 1:
                 url = resolve(best["url"], gcache) if best["gnews"] else best["url"]
                 if not blocklist.blocks(url, best["title"]):
                     s.update(url=url, title=best["title"], source=best["source"],

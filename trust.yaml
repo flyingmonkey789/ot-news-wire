@@ -1,0 +1,105 @@
+# Source trust, used only to pick WHICH link a story gets when several outlets
+# cover the same event. It never stops a story from being published: a story
+# covered by just one niche site still goes out with that site's link.
+#
+# When coverage overlaps, the pipeline links the highest tier available, and
+# within a tier it prefers the original/official source (gov > research > media > vendor).
+# If a better-tier outlet covers the story later, the link is upgraded.
+#
+# Matching is by domain and includes subdomains ("gov" matches cisa.gov,
+# "dragos.com" matches www.dragos.com). Anything not listed is "standard".
+
+high:
+  # Government and regulators
+  - gov
+  - mil
+  - gov.uk
+  - gc.ca
+  - gov.au
+  - europa.eu
+  - nerc.com
+  # Original OT / threat research
+  - dragos.com
+  - claroty.com
+  - nozominetworks.com
+  - forescout.com
+  - txone.com
+  - ics-cert.kaspersky.com
+  - welivesecurity.com
+  - unit42.paloaltonetworks.com
+  - talosintelligence.com
+  - microsoft.com
+  - mandiant.com
+  - cloud.google.com
+  - rapid7.com
+  - lumen.com
+  - sans.org
+  - checkpoint.com
+  - research.checkpoint.com
+  # Established security and OT press
+  - industrialcyber.co
+  - securityweek.com
+  - therecord.media
+  - bleepingcomputer.com
+  - darkreading.com
+  - cyberscoop.com
+  - cybersecuritydive.com
+  - utilitydive.com
+  - infosecurity-magazine.com
+  - helpnetsecurity.com
+  - scworld.com
+  - govinfosecurity.com
+  - theregister.com
+  - wired.com
+  - arstechnica.com
+  - nextgov.com
+  - federalnewsnetwork.com
+  - eenews.net
+  - controlglobal.com
+  # Major news organizations
+  - reuters.com
+  - apnews.com
+  - bloomberg.com
+  - wsj.com
+  - nytimes.com
+  - washingtonpost.com
+  - ft.com
+  - bbc.com
+  - bbc.co.uk
+  - theguardian.com
+  - thetimes.com
+  - cnbc.com
+  - nbcnews.com
+  - cnn.com
+  - axios.com
+  - politico.com
+
+low:
+  # Aggregators, AI rewrites, link shorteners, SEO and finance-spam sites
+  - wisevoter.com
+  - mlq.ai
+  - digg.com
+  - t.co
+  - howl.link
+  - the420.in
+  - newsbytesapp.com
+  - thecooldown.com
+  - ceoeconomy.com
+  - finance.yahoo.com
+  - finance.biggo.com
+  - quiverquant.com
+  - simplywall.st
+  - admiralmarkets.com
+  - news.lavx.hu
+  - interiordaily.com
+  - homeland411.com
+  - konsulteer.com
+  - socialnetlink.org
+  - logos-pres.md
+  - pressreleasehub.pa.media
+  - einpresswire.com
+  - tokenpost.com
+  - cryptopolitan.com
+  - techtimes.com
+  - cybersecuritynews.com
+  - gbhackers.com

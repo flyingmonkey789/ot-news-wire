@@ -67,6 +67,16 @@ def build_report() -> tuple[str, str]:
            _table(["Source", "Type", "Stories"],
                   [(src, typ, n) for (src, typ), n in
                    Counter((s["source"], s.get("source_type", "")) for s in stories).most_common()]), ""]
+    from .run import Trust
+    from .util import domain_of
+    tr = Trust(load_yaml("trust.yaml"))
+    lows = [s for s in stories if tr.tier(domain_of(s["url"])) == 1]
+    tiers = Counter(tr.label(domain_of(s["url"])) for s in stories)
+    md += [f"**Link trust:** high {tiers.get('high', 0)}, standard {tiers.get('standard', 0)}, "
+           f"low {tiers.get('low', 0)} (edit `trust.yaml` to re-rate a site)", ""]
+    if lows:
+        md += ["Published with a low-trust link (no better outlet covered it):", ""]
+        md += [f"- [{s['title'][:100]}]({s['url']}) ({domain_of(s['url'])})" for s in lows] + [""]
     md += ["**By category:** " + ", ".join(f"{c} {n}" for c, n in
                                            Counter(s["category"] for s in stories).most_common()), ""]
 

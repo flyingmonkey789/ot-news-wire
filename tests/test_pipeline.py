@@ -164,3 +164,15 @@ def test_social_quote_check():
     art = 'He said the platform "gives operators visibility into every PLC" today.'
     assert unverified_quotes('X said "gives operators visibility into every PLC".', art) == []
     assert unverified_quotes('X said “this is a quote that was invented”.', art)
+
+
+def test_trust_ranking():
+    from pipeline.run import Trust, rank
+    t = Trust({"high": ["gov", "industrialcyber.co"], "low": ["wisevoter.com"]})
+    assert t.tier("cisa.gov") == 3 and t.tier("www.industrialcyber.co") == 3
+    assert t.tier("wisevoter.com") == 1 and t.tier("somesite.com") == 2
+    pr = ["gov", "research", "media", "vendor"]
+    # a trusted outlet's write-up beats a low-trust site even if that site was marked primary
+    assert rank("media", False, 7, pr, 3) > rank("media", True, 8, pr, 1)
+    # within a tier, original/official sources still win
+    assert rank("gov", True, 7, pr, 3) > rank("media", False, 8, pr, 3)
