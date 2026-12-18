@@ -6,7 +6,23 @@
     <description>The OT security news aggregator</description>
     <language>en-us</language>
     <atom:link href="https://otnewswire.com/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 17 Dec 2026 22:20:09 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 09:52:54 +0000</lastBuildDate>
+    <item>
+      <title>Global cyber agencies urge cautious adoption of agentic AI services, warn of privilege and supply chain risks</title>
+      <link>https://industrialcyber.co/threats-attacks/global-cyber-agencies-urge-cautious-adoption-of-agentic-ai-services-warn-of-privilege-and-supply-chain-risks/</link>
+      <guid isPermaLink="true">https://industrialcyber.co/threats-attacks/global-cyber-agencies-urge-cautious-adoption-of-agentic-ai-services-warn-of-privilege-and-supply-chain-risks/</guid>
+      <pubDate>Fri, 18 Dec 2026 09:52:54 +0000</pubDate>
+      <category>Policy</category>
+      <description>Five international cybersecurity agencies issued updated joint guidance urging cautious adoption of agentic AI, citing privilege and supply chain risks for critical infrastructure operators. (Source: Industrial Cyber)</description>
+    </item>
+    <item>
+      <title>Self-Spreading XRed Backdoor Drives Surge in Cyber Threats Against Industrial Control Systems</title>
+      <link>https://cyberpress.org/xred-backdoor-threatens-ics/</link>
+      <guid isPermaLink="true">https://cyberpress.org/xred-backdoor-threatens-ics/</guid>
+      <pubDate>Fri, 18 Dec 2026 07:22:54 +0000</pubDate>
+      <category>Research</category>
+      <description>Researchers describe the self-spreading XRed backdoor, which is driving increased attacks against industrial control systems. (Source: Cyber Press)</description>
+    </item>
     <item>
       <title>Russian man gets 100 months in prison for role in oil and gas hacking conspiracy</title>
       <link>https://cyberscoop.com/russian-access-broker-artem-revenskii-100-months-prison-sector16-scada/</link>
