@@ -518,34 +518,172 @@
 
   @media (min-width: 1081px) { .mast-tag { font-size: 44px; } }
 </style>
+<style>
+  /* ================= FRONT PAGE LAYOUT (mockup) ================= */
+  .fp { max-width: 1240px; margin: 0 auto; padding: 0 32px; }
+  .fp-top { padding: 40px 0 0; display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+  .fp-name { margin: 0; font-size: 44px; font-weight: 700; letter-spacing: -.04em; line-height: 1.05; color: var(--ink); }
+  .fp-name .hilite { border-radius: 4px; }
+  .fp-date { font-size: 14px; font-weight: 600; color: var(--ink-2); }
+  .fp-rule { height: 2px; border-top: 2px solid var(--black); border-bottom: 1px solid var(--black); margin: 18px 0 28px; }
+
+  .sec-h { display: flex; align-items: center; gap: 10px; margin: 0 0 18px; font-size: 22px; font-weight: 700; letter-spacing: -.02em; color: var(--ink); }
+  .sec-h::before { content: ""; width: 12px; height: 12px; border-radius: 3px; background: var(--c, var(--yellow)); border: 1.5px solid var(--black); }
+  .sec-h a { margin-left: auto; font-size: 13px; font-weight: 600; color: var(--muted); text-decoration: none; }
+  .sec-h a:hover { color: var(--black); }
+
+  /* shared image block */
+  .im { position: relative; display: block; aspect-ratio: 16 / 9; border-radius: 10px; overflow: hidden; background: color-mix(in srgb, var(--fb) 28%, #fff); }
+  .im img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: opacity .15s; }
+  .im .pl { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; }
+  .im .pl svg { opacity: .5; }
+  .im .pl i { position: absolute; left: 14px; bottom: 12px; font-style: normal; font-size: 12px; font-weight: 600; color: #3A3A3C; }
+  a:hover .im img { opacity: .88; }
+  a:hover .t { color: var(--link); }
+
+  .st { display: flex; flex-direction: column; gap: 9px; text-decoration: none; color: inherit; }
+  .st .tag { align-self: flex-start; font-size: 10px; padding: 2px 6px; border-width: 1.5px; border-radius: 3px; }
+  .st .t { font-size: 18px; line-height: 1.3; font-weight: 600; letter-spacing: -.015em; color: var(--ink); transition: color .15s; text-wrap: pretty; }
+  .st .s { font-size: 14.5px; line-height: 1.5; color: var(--ink-3); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  .st .m { display: flex; flex-wrap: wrap; gap: 4px 10px; font-size: 13px; color: var(--muted); }
+  .st .m time { font-weight: 700; color: var(--ink); }
+
+  /* top: 3 columns */
+  .lead { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.9fr) 300px; gap: 32px; align-items: start; }
+  .lead-l { display: grid; gap: 28px; }
+  .lead-l .t { font-size: 17px; }
+  .lead-l .s { display: none; }
+  .lead-m .t { font-size: 30px; line-height: 1.18; letter-spacing: -.025em; }
+  .lead-m .s { font-size: 16px; -webkit-line-clamp: 4; }
+  .lead-m .tag { font-size: 11px; padding: 3px 8px; }
+
+  /* list panel (top right + long sidebar) */
+  .lst { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; overflow: hidden; }
+  .lst h2 { margin: 0; padding: 16px 20px 12px; font-size: 15px; font-weight: 600; letter-spacing: -.01em; border-bottom: 1px solid var(--line); display: flex; align-items: center; gap: 8px; }
+  .lst h2::before { content: ""; width: 8px; height: 8px; border-radius: 3px; background: var(--yellow); border: 1.5px solid var(--black); }
+  .lst ul { list-style: none; margin: 0; padding: 0; }
+  .lst li + li { border-top: 1px solid var(--line); }
+  .lst a { display: flex; flex-direction: column; gap: 4px; padding: 14px 20px; text-decoration: none; color: inherit; transition: background .15s; }
+  .lst a:hover { background: #FAFAFC; }
+  .lst .lm { display: flex; align-items: center; gap: 7px; font-size: 12px; font-weight: 500; color: var(--muted); }
+  .lst .dot { width: 7px; height: 7px; border-radius: 50%; flex: none; }
+  .lst .t { font-size: 14.5px; line-height: 1.38; font-weight: 600; color: var(--ink); transition: color .15s; }
+  .lst .src { font-size: 12.5px; color: var(--muted); }
+
+  /* 3 x 2 latest grid */
+  .grid6 { list-style: none; margin: 48px 0 0; padding: 48px 0 0; border-top: 1px solid var(--line); display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 40px 32px; }
+
+  /* categories + long sidebar */
+  .cats { margin-top: 56px; padding-top: 40px; border-top: 2px solid var(--black); display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 40px; align-items: start; }
+  .cat + .cat { margin-top: 48px; padding-top: 32px; border-top: 1px solid var(--line); }
+  .cat ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 32px; }
+  .crow { display: grid; grid-template-columns: 132px minmax(0, 1fr); gap: 14px; align-items: start; text-decoration: none; color: inherit; }
+  .crow .im { aspect-ratio: 4 / 3; border-radius: 8px; }
+  .crow .im .pl i { display: none; }
+  .crow .im .pl svg { width: 20px; height: 20px; }
+  .crow .b { display: flex; flex-direction: column; gap: 5px; }
+  .crow .t { font-size: 15.5px; line-height: 1.32; font-weight: 600; letter-spacing: -.01em; color: var(--ink); transition: color .15s; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+  .crow .m { font-size: 12.5px; color: var(--muted); }
+  .crow .m time { font-weight: 600; color: var(--ink-2); }
+
+  /* footer */
+  .fp-foot { max-width: 1240px; margin: 72px auto 0; padding: 28px 32px 56px; border-top: 2px solid var(--black); display: flex; flex-wrap: wrap; gap: 32px; align-items: flex-start; justify-content: space-between; }
+  .ff-l { display: flex; flex-direction: column; gap: 14px; max-width: 520px; }
+  .ff-name { font-size: 22px; font-weight: 700; letter-spacing: -.03em; }
+  .ff-l p { margin: 0; font-size: 14px; color: var(--muted); line-height: 1.5; }
+  .ff-btns { display: flex; flex-wrap: wrap; gap: 8px; }
+  .ff-btns .mini-btn { margin: 0; }
+  .fp-foot .wk { flex: 0 1 340px; }
+
+  @media (max-width: 1080px) {
+    .lead { grid-template-columns: minmax(0, 1fr) minmax(0, 1.6fr); }
+    .lead-r { grid-column: 1 / -1; }
+    .cats { grid-template-columns: minmax(0, 1fr); }
+    .grid6 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
+  @media (max-width: 720px) {
+    .fp { padding: 0 20px; }
+    .fp-name { font-size: 32px; }
+    .lead { grid-template-columns: minmax(0, 1fr); }
+    .lead-m { order: -1; }
+    .lead-m .t { font-size: 24px; }
+    .grid6, .cat ul { grid-template-columns: minmax(0, 1fr); }
+    .crow { grid-template-columns: 108px minmax(0, 1fr); }
+    .fp-foot { padding: 24px 20px 48px; }
+  }
+
+  /* top row: all three columns share one top and bottom line */
+  .lead { align-items: stretch; }
+  .lead-l { display: flex; flex-direction: column; justify-content: space-between; gap: 28px; }
+  .lead-m { display: flex; }
+  .lead-m .st { flex: 1; }
+  .lead-m .im { aspect-ratio: auto; flex: 1 1 0; min-height: 240px; }
+  .lead-r { display: flex; flex-direction: column; }
+  .lead-r ul { flex: 1; display: flex; flex-direction: column; }
+  .lead-r li { flex: 1; display: flex; }
+  .lead-r li a { flex: 1; justify-content: center; }
+  .lead.fit { align-items: start; }
+  .lead.fit .lead-r ul, .lead.fit .lead-r li { flex: none; display: block; }
+  .lead.fit .lead-m .im { flex: none; aspect-ratio: 16 / 9; }
+  @media (max-width: 1080px) {
+    .lead-m .im { aspect-ratio: 16 / 9; flex: none; min-height: 0; }
+    .lead-r li { flex: none; }
+  }
+
+  .fp-btns { display: flex; flex-wrap: wrap; gap: 8px; }
+  .fp-btns .mini-btn { margin: 0; height: 34px; padding: 0 14px; font-size: 13.5px; }
+  .ff-cats { display: flex; flex-wrap: wrap; gap: 6px; }
+  .ff-cats a { display: inline-flex; align-items: center; gap: 7px; height: 32px; padding: 0 12px; font-size: 13px; font-weight: 600; color: var(--ink-2); text-decoration: none; border: 1.5px solid rgba(0,0,0,.2); border-radius: 5px; transition: border-color .15s, color .15s; }
+  .ff-cats a:hover { border-color: var(--black); color: var(--black); }
+  .ff-cats a i { width: 8px; height: 8px; border-radius: 2px; }
+  .ff-btns a.mini-btn { display: inline-flex; align-items: center; text-decoration: none; color: var(--black); }
+  html { scroll-behavior: smooth; scroll-padding-top: 24px; }
+
+  .fp-foot { max-width: 1176px; width: calc(100% - 64px); padding: 28px 0 56px; }
+  @media (max-width: 720px) { .fp-foot { width: calc(100% - 40px); padding: 24px 0 48px; } }
+
+  .fp-id { display: flex; flex-direction: column; gap: 6px; }
+  .fp-id .byline { margin: 0; }
+  .fp-top { align-items: flex-end; }
+
+  /* header: balanced block, more air */
+  .fp-top { align-items: center; padding-top: 44px; }
+  .fp-id { gap: 12px; }
+  .fp-name { font-size: 40px; line-height: 1; }
+  .fp-id .byline { font-size: 14.5px; line-height: 1.2; }
+  .fp-rule { margin: 26px 0 32px; }
+</style>
 </head>
 <body>
+<div class="fp">
+  <header class="fp-top">
+    <div class="fp-id">
+      <h1 class="fp-name"><mark class="hilite">OT</mark> News Wire</h1>
+      <p class="byline">Maintained by <a href="https://www.linkedin.com/in/kschewitz/" target="_blank" rel="noopener">Kamden Schewitz</a></p>
+    </div>
+    <div class="fp-btns">
+      <button type="button" class="mini-btn how-btn" id="openHow" aria-haspopup="dialog">How it works</button>
+      <button type="button" class="mini-btn how-btn" id="openFollow" aria-haspopup="dialog">Take it with you</button>
+    </div>
+  </header>
+  <div class="fp-rule" role="presentation"></div>
 
-<header class="mast">
-<div class="mast-top">
-<div class="mast-l">
-  <p class="dateline" id="dateline"></p>
-  <h1 class="mast-tag">The daily <mark class="hilite">OT security</mark> wire</h1>
-  <p class="byline">Maintained by <a href="https://www.linkedin.com/in/kschewitz/" target="_blank" rel="noopener">Kamden Schewitz</a></p>
-  <div class="mast-btns">
-  <button type="button" class="mini-btn how-btn" id="openHow" aria-haspopup="dialog">
-    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7v.5"/></svg>
-    How it works
-  </button>
-  <button type="button" class="mini-btn how-btn" id="openFollow" aria-haspopup="dialog">
-    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>
-    Take it with you
-  </button>
-  </div>
+  <main id="top">
+    <section class="lead" aria-label="Latest stories">
+      <div class="lead-l" id="leadL"></div>
+      <div class="lead-m" id="leadM"></div>
+      <aside class="lst lead-r" aria-labelledby="latestH"><h2 id="latestH">Latest</h2><ul id="leadR"></ul></aside>
+    </section>
+
+    <ul class="grid6" id="grid6" aria-label="More latest stories"></ul>
+
+    <div class="cats">
+      <div id="catSections"></div>
+      <aside class="lst" aria-labelledby="moreH"><h2 id="moreH">More stories</h2><ul id="moreList"></ul></aside>
+    </div>
+  </main>
 </div>
-  <aside class="wk" aria-labelledby="wkH">
-    <h2 class="wk-h" id="wkH">This week in numbers</h2>
-    <ul class="wk-list" id="wkList"></ul>
-    <p class="wk-note" id="wkNote"></p>
-  </aside>
-</div>
-  <div class="mast-rule" role="presentation"></div>
-</header>
+
 
 <dialog id="followModal" class="modal card-brut how-modal" aria-labelledby="followTitle">
   <div class="modal-head">
@@ -596,265 +734,146 @@
 </dialog>
 
 
-<main id="top" class="wide">
-  <section id="feed" class="filters" aria-label="Filter the feed">
-    <div class="filter-box">
-      <div class="filter-row">
-        <div class="chips" id="chips" role="group" aria-label="Category"></div>
-        <div class="search" id="searchWrap">
-          <button type="button" class="search-btn" id="searchToggle" aria-label="Search headlines" aria-expanded="false" aria-controls="q">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.75" stroke-linecap="square" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg>
-          </button>
-          <label for="q" class="sr-only">Search headlines</label>
-          <input id="q" class="search-input" type="search" placeholder="Search" autocomplete="off" tabindex="-1">
-        </div>
-      </div>
-    </div>
-  </section>
 
-  <div class="fg" id="fg">
-    <div class="fg-main">
-      <ul class="cards" id="feedList"></ul>
-      <div class="more"><button type="button" class="btn-apple" id="loadMore">Load more stories</button></div>
+<footer class="fp-foot">
+  <div class="ff-l">
+    <span class="ff-name"><mark class="hilite" style="border-radius:4px">OT</mark> News Wire</span>
+    <p>A free public resource. Every headline links to its original publisher.<br>Maintained by <a href="https://www.linkedin.com/in/kschewitz/" target="_blank" rel="noopener">Kamden Schewitz</a>.</p>
+    <nav class="ff-cats" aria-label="Sections" id="ffCats"></nav>
+    <div class="ff-btns">
+      <button type="button" class="mini-btn how-btn" id="copyRss">Copy RSS link</button>
+      <a class="mini-btn how-btn" href="#top">Back to top</a>
     </div>
-    <aside class="ms" id="ms" aria-labelledby="msH">
-      <h2 class="ms-h" id="msH">More stories</h2>
-      <ul class="ms-list" id="moreList"></ul>
-    </aside>
   </div>
-</main>
-
-<footer class="foot">
-  <span>A free public resource. Every headline links to its original publisher.</span>
+  <aside class="wk" aria-labelledby="wkH">
+    <h2 class="wk-h" id="wkH">This week in numbers</h2>
+    <ul class="wk-list" id="wkList"></ul>
+    <p class="wk-note" id="wkNote"></p>
+  </aside>
 </footer>
-
 <script>
-/* ============================================================
-   CONFIG — swap these when the real feed is ready
-   ============================================================ */
-const CONFIG = {
-  rssUrl: new URL("feed.xml", location.href).href,   // outbound RSS, published by the pipeline
-  feedUrl: "feed.json",                               // written hourly by the pipeline
-  pageSize: 15,                                       // stories shown before "Load more"
-  // Each item: { url, published (ISO), category, source, sector, title, summary }
-};
-
+{
+const FEED_URL = "feed.json";
+const RSS_URL = new URL("feed.xml", location.href).href;
 const CATEGORIES = [
-  { name: "Advisory",     color: "var(--tag-advisory)" },
-  { name: "Incidents",    color: "var(--tag-incident)" },
-  { name: "Research",     color: "var(--tag-research)" },
-  { name: "Technology",   color: "var(--tag-tech)" },
-  { name: "Policy",       color: "var(--tag-policy)" },
+  { name: "Incidents",  color: "var(--tag-incident)" },
+  { name: "Advisory",   color: "var(--tag-advisory)" },
+  { name: "Research",   color: "var(--tag-research)" },
+  { name: "Technology", color: "var(--tag-tech)" },
+  { name: "Policy",     color: "var(--tag-policy)" },
 ];
 
-async function loadFeed() {
-  try {
-    // Hour-bucketed cache-buster so visitors get the latest hourly run.
-    const bust = Math.floor(Date.now() / 3.6e6);
-    const res = await fetch(`${CONFIG.feedUrl}?v=${bust}`);
-    if (!res.ok) throw new Error(res.status);
-    const data = await res.json();
-    return Array.isArray(data) ? data : [];
-  } catch (err) {
-    console.warn("OT Wire: could not load feed.json", err);
-    return [];
-  }
-}
-
-/* ============================================================
-   APP
-   ============================================================ */
-const state = { cat: "All", source: "All", query: "", shown: CONFIG.pageSize, items: [] };
 const $ = (id) => document.getElementById(id);
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;" }[c]));
-const catColor = (name) => (CATEGORIES.find((c) => c.name === name) || {}).color || "#fff";
+const color = (n) => (CATEGORIES.find((c) => c.name === n) || {}).color || "#fff";
+const fmt = new Intl.DateTimeFormat("en-US", { month: "long", day: "numeric", year: "numeric" });
+const short = new Intl.DateTimeFormat("en-US", { month: "short", day: "numeric" });
+const PULSE = '<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#1D1D1F" stroke-width="2.6" stroke-linecap="square" aria-hidden="true"><path d="M3 12h4l3-8 4 16 3-8h4"/></svg>';
 
-const timeFmt = new Intl.DateTimeFormat("en-US", { hour: "2-digit", minute: "2-digit", hour12: false });
-const dateFmt = new Intl.DateTimeFormat("en-US", { month: "short", day: "numeric" });
+const img = (d) => `<span class="im" style="--fb:${color(d.category)}"><span class="pl">${PULSE}<i>${esc(d.source)}</i></span>${d.image ? `<img src="${esc(d.image)}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">` : ""}</span>`;
+const link = (d) => `href="${esc(d.url)}" target="_blank" rel="noopener"`;
 
-function matchesQuery(d) {
-  const q = state.query.trim().toLowerCase();
-  if (!q) return true;
-  return `${d.title} ${d.summary} ${d.sector || ""} ${d.source}`.toLowerCase().includes(q);
-}
-function matchesSource(d) { return state.source === "All" || d.source === state.source; }
+const story = (d) => `<a class="st" ${link(d)}>${img(d)}
+  <span class="tag" style="background:${color(d.category)}">${esc(d.category)}</span>
+  <span class="t">${esc(d.title)}</span><span class="s">${esc(d.summary)}</span>
+  <span class="m"><time datetime="${esc(d.published)}">${fmt.format(new Date(d.published))}</time><span>${esc(d.source)}</span></span></a>`;
 
-function renderChips() {
-  const base = state.items.filter((d) => matchesSource(d) && matchesQuery(d));
-  const all = [{ name: "All", color: "var(--black)" }, ...CATEGORIES];
-  $("chips").innerHTML = all.map((c) => {
-    const count = c.name === "All" ? base.length : base.filter((d) => d.category === c.name).length;
-    const pressed = state.cat === c.name;
-    const ink = c.name === "All" ? "#fff" : "var(--black)";
-    return `<button type="button" class="chip" data-cat="${esc(c.name)}" aria-pressed="${pressed}"
-      style="--chip-fill:${c.color};--chip-ink:${ink}">${esc(c.name)} <span class="count">${count}</span></button>`;
-  }).join("");
-}
+const item = (d) => `<li><a ${link(d)}><span class="lm"><span class="dot" style="background:${color(d.category)}"></span><time datetime="${esc(d.published)}">${fmt.format(new Date(d.published))}</time></span>
+  <span class="t">${esc(d.title)}</span><span class="src">${esc(d.source)}</span></a></li>`;
 
-const CARDS = 12, SIDE = 6, PAGE = 12;
-const fullFmt = new Intl.DateTimeFormat("en-US", { month: "long", day: "numeric", year: "numeric" });
-const PULSE = '<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#0A0A0A" stroke-width="3" stroke-linecap="square" aria-hidden="true"><path d="M3 12h4l3-8 4 16 3-8h4"/></svg>';
+const row = (d) => `<li><a class="crow" ${link(d)}>${img(d)}<span class="b"><span class="t">${esc(d.title)}</span>
+  <span class="m"><time datetime="${esc(d.published)}">${short.format(new Date(d.published))}</time> · ${esc(d.source)}</span></span></a></li>`;
 
-function cardHTML(d) {
-  const dt = new Date(d.published);
-  const img = d.image ? `<img src="${esc(d.image)}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">` : "";
-  return `<li class="cd"><a href="${esc(d.url)}" target="_blank" rel="noopener">
-    <span class="cd-img" style="--fb:${catColor(d.category)}">
-      <span class="cd-fb">${PULSE}<i>${esc(d.source)}</i><b>${esc(d.category)}</b></span>${img}
-    </span>
-    <span class="cd-tags"><span class="tag" style="background:${catColor(d.category)}">${esc(d.category)}</span></span>
-    <span class="cd-t">${esc(d.title)}</span>
-    <span class="cd-s">${esc(d.summary)}</span>
-    <span class="cd-m"><time datetime="${esc(d.published)}">${fullFmt.format(dt)}</time><span>${esc(d.source)}</span></span>
-  </a></li>`;
-}
+let items = [];
 
-function sideHTML(d) {
-  return `<li><a href="${esc(d.url)}" target="_blank" rel="noopener">
-    <span class="ms-meta"><span class="ms-dot" style="background:${catColor(d.category)}"></span><time datetime="${esc(d.published)}">${fullFmt.format(new Date(d.published))}</time></span>
-    <span class="ms-t">${esc(d.title)}</span>
-    <span class="ms-src">${esc(d.source)}</span>
-  </a></li>`;
-}
+function render() {
+  if (!items.length) { $("leadM").innerHTML = "<p>No stories yet. The feed updates every hour.</p>"; return; }
+  const used = new Set();
+  const take = (list, n) => { const out = list.filter((d) => !used.has(d)).slice(0, n); out.forEach((d) => used.add(d)); return out; };
+  const withImg = items.filter((d) => d.image);
 
-let sideN = 6;
+  // Rule: the lead, left and 6-up grid only feature stories that have an image.
+  // Image-less stories still show in their category section below.
+  const [lead] = take(withImg, 1);
+  const left = take(withImg, 2);
+  $("leadM").innerHTML = lead ? story(lead) : "";
+  $("leadL").innerHTML = left.map(story).join("");
 
-// Fill "More stories" until it runs as long as the card grid beside it.
-function fitSide(filtered) {
-  const list = $("moreList"), main = $("feedList");
-  list.innerHTML = "";
-  if (window.matchMedia("(max-width: 1080px)").matches) {          // stacked layout: a short list is enough
-    list.innerHTML = filtered.slice(CARDS, CARDS + 6).map(sideHTML).join("");
-    return Math.min(6, Math.max(0, filtered.length - CARDS));
-  }
-  const target = main.getBoundingClientRect().height;
-  const ms = $("ms");
-  let n = 0;
-  while (CARDS + n < filtered.length) {
-    list.insertAdjacentHTML("beforeend", sideHTML(filtered[CARDS + n]));
-    n++;
-    if (ms.getBoundingClientRect().height >= target) {
-      if (ms.getBoundingClientRect().height > target + 40 && n > 1) { list.lastElementChild.remove(); n--; }
-      break;
+  // right column list: as many stories as fit beside the left column, then all three stretch to one height
+  const r = $("leadR"), leadEl = document.querySelector(".lead");
+  r.innerHTML = "";
+  const rest = items.filter((d) => !used.has(d));
+  if (matchMedia("(max-width: 1080px)").matches) {
+    rest.slice(0, 5).forEach((d) => { r.insertAdjacentHTML("beforeend", item(d)); used.add(d); });
+  } else {
+    leadEl.classList.add("fit");
+    const H = Math.max($("leadL").offsetHeight, 0);
+    const panel = document.querySelector(".lead-r");
+    for (const d of rest) {
+      r.insertAdjacentHTML("beforeend", item(d));
+      if (panel.offsetHeight > H) { r.lastElementChild.remove(); break; }
+      used.add(d);
     }
+    leadEl.classList.remove("fit");
   }
-  return n;
+
+  $("grid6").innerHTML = take(withImg, 6).map((d) => `<li>${story(d)}</li>`).join("");
+
+  // category sections: each category's 6 latest (repeats allowed)
+  const shownInCats = new Set();
+  $("catSections").innerHTML = CATEGORIES.map((c) => {
+    const list = items.filter((d) => d.category === c.name).slice(0, 6);
+    list.forEach((d) => shownInCats.add(d));
+    if (!list.length) return "";
+    return `<section class="cat" id="cat-${c.name.toLowerCase()}" aria-label="${esc(c.name)}"><h2 class="sec-h" style="--c:${c.color}">${esc(c.name)}</h2><ul>${list.map(row).join("")}</ul></section>`;
+  }).join("");
+
+  // long sidebar: newest stories not shown anywhere else, filled to the categories' height
+  const m = $("moreList"); m.innerHTML = "";
+  const pool = items.filter((d) => !used.has(d) && !shownInCats.has(d));
+  const catH = $("catSections").offsetHeight - 46;
+  for (const d of pool) {
+    if (!matchMedia("(max-width: 1080px)").matches && m.offsetHeight >= catH) break;
+    if (matchMedia("(max-width: 1080px)").matches && m.children.length >= 8) break;
+    m.insertAdjacentHTML("beforeend", item(d));
+  }
+  if (m.offsetHeight > catH + 60 && m.children.length > 1) m.lastElementChild.remove();
 }
-
-function renderFeed() {
-  const filtered = state.items.filter((d) =>
-    (state.cat === "All" || d.category === state.cat) && matchesSource(d) && matchesQuery(d));
-  const extra = Math.max(0, state.shown - CONFIG.pageSize);
-
-  if (!state.items.length) {
-    $("feedList").innerHTML = `<li class="empty"><p>No stories yet. The feed updates every hour; check back soon.</p></li>`;
-    $("moreList").innerHTML = ""; $("loadMore").hidden = true; return;
-  }
-  if (!filtered.length) {
-    $("feedList").innerHTML = `<li class="empty"><p>Nothing matches those filters.</p>
-      <button type="button" class="btn-brut" id="resetBtn">Clear filters</button></li>`;
-    $("resetBtn").onclick = resetFilters;
-    $("moreList").innerHTML = ""; $("fg").classList.add("solo"); $("loadMore").hidden = true; return;
-  }
-  $("fg").classList.toggle("solo", filtered.length <= CARDS);
-  $("feedList").innerHTML = filtered.slice(0, CARDS).map(cardHTML).join("");
-  sideN = fitSide(filtered);
-  const more = filtered.slice(CARDS + sideN, CARDS + sideN + extra);
-  $("feedList").insertAdjacentHTML("beforeend", more.map(cardHTML).join(""));
-  $("loadMore").hidden = filtered.length <= CARDS + sideN + extra;
-}
-
-let fitTimer;
-addEventListener("resize", () => { clearTimeout(fitTimer); fitTimer = setTimeout(renderFeed, 150); });
 
 function renderWeek() {
   const cutoff = Date.now() - 7 * 864e5;
-  const week = state.items.filter((d) => new Date(d.published).getTime() >= cutoff);
-  const rows = CATEGORIES.map((c) => ({ ...c, n: week.filter((d) => d.category === c.name).length }))
-    .sort((a, b) => b.n - a.n);
+  const week = items.filter((d) => new Date(d.published).getTime() >= cutoff);
+  const rows = CATEGORIES.map((c) => ({ ...c, n: week.filter((d) => d.category === c.name).length })).sort((a, b) => b.n - a.n);
   const max = Math.max(1, ...rows.map((r) => r.n));
-  $("wkList").innerHTML = rows.map((r) => `<li><span>${esc(r.name)}</span>
-    <span class="wk-bar"><i style="width:${(r.n / max) * 100}%;background:${r.color}"></i></span><b>${r.n}</b></li>`).join("");
+  $("wkList").innerHTML = rows.map((r) => `<li><span>${esc(r.name)}</span><span class="wk-bar"><i style="width:${(r.n / max) * 100}%;background:${r.color}"></i></span><b>${r.n}</b></li>`).join("");
   $("wkNote").textContent = `${week.length} ${week.length === 1 ? "story" : "stories"} in the last 7 days`;
 }
 
-function render() { renderChips(); renderFeed(); }
-
-function resetFilters() {
-  Object.assign(state, { cat: "All", source: "All", query: "", shown: CONFIG.pageSize });
-  if ($("src")) $("src").value = "All"; $("q").value = ""; setSearch(false);
-  render();
+async function load() {
+  try {
+    const res = await fetch(`${FEED_URL}?v=${Math.floor(Date.now() / 3.6e6)}`);
+    if (!res.ok) throw 0;
+    const d = await res.json();
+    return Array.isArray(d) ? d : [];
+  } catch { return []; }
 }
 
-function initStatic() {
-  const sources = [...new Set(state.items.map((d) => d.source))].sort();
-  if ($("sourceList")) $("sourceList").innerHTML = sources.map((s) => `<li>${esc(s)}</li>`).join("");
-  if ($("sourceCount")) $("sourceCount").textContent = sources.length;
-  if ($("src")) $("src").innerHTML = `<option value="All">All sources</option>` +
-    sources.map((s) => `<option value="${esc(s)}">${esc(s)}</option>`).join("");
-}
+// modals and buttons
+[["openHow", "howModal", "closeHow"], ["openFollow", "followModal", "closeFollow"]].forEach(([o, m, c]) => {
+  const d = $(m); $(o).onclick = () => d.showModal(); $(c).onclick = () => d.close();
+  d.addEventListener("click", (e) => { if (e.target === d) d.close(); });
+});
+$("copyFeed").onclick = async (e) => { const b = e.currentTarget; try { await navigator.clipboard.writeText($("feedUrl").textContent); b.textContent = "Copied"; } catch { b.textContent = "Copy failed"; } setTimeout(() => (b.textContent = "Copy"), 1800); };
+$("copyRss").onclick = async (e) => { const b = e.currentTarget; try { await navigator.clipboard.writeText(RSS_URL); b.textContent = "Copied"; } catch { b.textContent = RSS_URL; } setTimeout(() => (b.textContent = "Copy RSS link"), 1800); };
 
-$("chips").addEventListener("click", (e) => {
-  const btn = e.target.closest(".chip");
-  if (!btn) return;
-  state.cat = btn.dataset.cat; state.shown = CONFIG.pageSize; render();
-});
-$("src")?.addEventListener("change", (e) => { state.source = e.target.value; state.shown = CONFIG.pageSize; render(); });
-$("q").addEventListener("input", (e) => { state.query = e.target.value; state.shown = CONFIG.pageSize; render(); });
-const modal = $("sourcesModal");
-if (modal) {
-const openModal = (e) => { e.preventDefault(); modal.showModal(); };
-$("openSources")?.addEventListener("click", openModal);
-$("closeSources")?.addEventListener("click", () => modal.close());
-modal.addEventListener("click", (e) => { if (e.target === modal) modal.close(); }); // click backdrop to close
-}
-const searchWrap = $("searchWrap"), qInput = $("q"), sToggle = $("searchToggle");
-function setSearch(open) {
-  searchWrap.classList.toggle("open", open);
-  sToggle.setAttribute("aria-expanded", open);
-  qInput.tabIndex = open ? 0 : -1;
-  if (open) qInput.focus();
-}
-sToggle.addEventListener("click", () => {
-  const open = !searchWrap.classList.contains("open");
-  if (!open && qInput.value) { qInput.value = ""; state.query = ""; render(); }
-  setSearch(open);
-});
-qInput.addEventListener("keydown", (e) => {
-  if (e.key === "Escape") { qInput.value = ""; state.query = ""; render(); setSearch(false); sToggle.focus(); }
-});
-qInput.addEventListener("blur", (e) => { if (!qInput.value && e.relatedTarget !== sToggle) setSearch(false); });
-const followModal = $("followModal");
-$("openFollow").addEventListener("click", () => followModal.showModal());
-$("closeFollow").addEventListener("click", () => followModal.close());
-followModal.addEventListener("click", (e) => { if (e.target === followModal) followModal.close(); });
-$("copyFeed").addEventListener("click", async (e) => {
-  const btn = e.currentTarget;
-  try { await navigator.clipboard.writeText($("feedUrl").textContent); btn.textContent = "Copied"; }
-  catch { const r = document.createRange(); r.selectNodeContents($("feedUrl")); getSelection().removeAllRanges(); getSelection().addRange(r); btn.textContent = "Selected"; }
-  setTimeout(() => (btn.textContent = "Copy"), 1800);
-});
-const howModal = $("howModal");
-$("openHow").addEventListener("click", () => howModal.showModal());
-$("closeHow").addEventListener("click", () => howModal.close());
-howModal.addEventListener("click", (e) => { if (e.target === howModal) howModal.close(); });
-$("loadMore").addEventListener("click", () => { state.shown += PAGE; renderFeed(); });
-$("copyRss")?.addEventListener("click", async (e) => {
-  const btn = e.currentTarget;
-  try { await navigator.clipboard.writeText(CONFIG.rssUrl); btn.textContent = "COPIED ✓"; }
-  catch { btn.textContent = CONFIG.rssUrl; }
-  setTimeout(() => (btn.textContent = "RSS"), 1800);
-});
+$("ffCats").innerHTML = CATEGORIES.map((c) => `<a href="#cat-${c.name.toLowerCase()}"><i style="background:${c.color}"></i>${esc(c.name)}</a>`).join("");
+let t; addEventListener("resize", () => { clearTimeout(t); t = setTimeout(render, 150); });
 
-$("dateline").textContent = new Intl.DateTimeFormat("en-US", { weekday: "long", month: "long", day: "numeric", year: "numeric" }).format(new Date());
-
-(async function init() {
-  const data = await loadFeed();
-  state.items = data.slice().sort((a, b) => new Date(b.published) - new Date(a.published));
-  initStatic();
-  renderWeek();
-  render();
+(async () => {
+  items = (await load()).slice().sort((a, b) => new Date(b.published) - new Date(a.published));
+  renderWeek(); render();
 })();
+}
 </script>
 </body>
 </html>
