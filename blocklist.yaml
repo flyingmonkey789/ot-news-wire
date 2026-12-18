@@ -2,7 +2,8 @@
 # Takes effect on the next run. Matching is case-insensitive.
 
 # Exact story URLs (the published link)
-urls: []
+urls:
+  - https://wisevoter.com/world/us/2026/12/09/comptia-launches-secot-operational-technology-certification   # duplicate of CompTIA SecOT+ story
 #  - https://example.com/some-story
 
 # Any URL on these domains (subdomains included)
