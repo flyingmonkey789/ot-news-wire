@@ -833,23 +833,6 @@
     "image": "https://images.highwise.com/media/tech_cybersecurity.jpg"
   },
   {
-    "id": "S166",
-    "url": "https://wisevoter.com/world/us/2026/12/09/comptia-launches-secot-operational-technology-certification",
-    "published": "2026-12-09T12:29:00Z",
-    "category": "Technology",
-    "source": "Wisevoter",
-    "sector": "Cross-sector",
-    "title": "CompTIA Launches SecOT+, Its First Certification for Securing Operational Technology",
-    "summary": "CompTIA launched SecOT+, its first vendor-neutral certification focused on securing operational technology, aimed at closing the industrial workforce skills gap.",
-    "score": 6,
-    "source_type": "media",
-    "is_primary": true,
-    "vendor_key": "comptia",
-    "origin": "query:ot-security",
-    "added_at": "2026-12-09T12:51:17Z",
-    "image": "https://images.highwise.com/stories/528052-1796819394293.jpg"
-  },
-  {
     "id": "S167",
     "url": "https://industrialcyber.co/reports/cytur-identifies-growing-ransomware-risks-exposed-satellite-systems-network-segmentation-gaps-across-maritime/",
     "published": "2026-12-09T12:09:17Z",
