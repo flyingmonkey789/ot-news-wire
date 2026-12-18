@@ -346,11 +346,184 @@
 
   /* avoid single-word last lines in modal copy */
   .modal .modal-sub, .modal .agent p, .how-close { text-wrap: wrap; }
+
+  /* ================= CARD LAYOUT (mockup) ================= */
+  .wide, .mast { max-width: 1240px; }
+  .wide { margin: 0 auto; padding: 0 32px; }
+  .mast { margin: 0 auto; padding: 48px 32px 0; text-align: left; align-items: flex-start; }
+  .mast-btns { justify-content: flex-start; }
+  .mast-rule { margin-top: 24px; }
+  .filters { padding: 18px 0 22px; }
+  .filter-row { justify-content: flex-start; }
+  .filter-row .chips { justify-content: flex-start; }
+
+  .fg { display: grid; grid-template-columns: minmax(0, 1fr) 340px; gap: 44px; align-items: start; }
+  .fg.solo { grid-template-columns: minmax(0, 1fr); }
+  .fg.solo .ms { display: none; }
+  .cards { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 44px 36px; }
+
+  .cd a { display: flex; flex-direction: column; gap: 12px; text-decoration: none; color: inherit; }
+  .cd-img { position: relative; display: block; aspect-ratio: 16 / 9; border: 3px solid var(--black); box-shadow: 6px 6px 0 var(--black); overflow: hidden; background: #E9E9EC; transition: transform .12s, box-shadow .12s; margin-bottom: 6px; }
+  .cd-img img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
+  .cd a:hover .cd-img { transform: translate(-2px, -2px); box-shadow: 8px 8px 0 var(--black); }
+  .cd a:hover .cd-t { color: var(--link); }
+
+  /* no-image fallback: category color block, on brand */
+  .cd-fb { position: absolute; inset: 0; display: flex; flex-direction: column; justify-content: space-between; padding: 18px 20px; }
+  .cd-fb i { font-style: normal; font-family: var(--mono); font-size: 12px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--black); }
+  .cd-fb b { font-family: var(--grotesk); font-size: clamp(30px, 3.4vw, 44px); font-weight: 700; letter-spacing: -.04em; line-height: 1; color: var(--black); }
+  .cd-fb svg { position: absolute; right: 18px; top: 16px; opacity: .9; }
+
+  .cd-tags { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+  .cd-sector { font-family: var(--mono); font-size: 11px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+  .cd-t { font-size: 21px; line-height: 1.28; letter-spacing: -.02em; font-weight: 600; color: var(--ink); transition: color .15s; text-wrap: pretty; }
+  .cd-s { font-size: 15px; line-height: 1.5; color: var(--ink-3); display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+  .cd-m { display: flex; flex-wrap: wrap; gap: 6px 12px; font-size: 13px; color: var(--muted); }
+  .cd-m time { font-weight: 700; color: var(--ink); }
+
+  /* sidebar */
+  .ms { position: sticky; top: 16px; background: var(--surface); border-radius: 22px; box-shadow: 0 1px 2px rgba(0,0,0,.04), 0 8px 24px rgba(0,0,0,.04); overflow: hidden; }
+  .ms-h { margin: 0; padding: 22px 24px 18px; font-size: 20px; font-weight: 700; letter-spacing: -.02em; border-bottom: 3px solid var(--black); display: flex; align-items: center; gap: 10px; }
+  .ms-h::before { content: ""; width: 12px; height: 12px; background: var(--yellow); border: 2px solid var(--black); }
+  .ms-list { list-style: none; margin: 0; padding: 0; max-height: calc(100vh - 110px); overflow-y: auto; }
+  .ms-list li + li { border-top: 1px solid var(--line); }
+  .ms-list a { display: flex; flex-direction: column; gap: 6px; padding: 18px 24px; text-decoration: none; color: inherit; transition: background .15s; }
+  .ms-list a:hover { background: #FAFAFC; }
+  .ms-list a:hover .ms-t { color: var(--link); }
+  .ms-meta { display: flex; align-items: center; gap: 8px; font-family: var(--mono); font-size: 11px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: var(--ink); }
+  .ms-dot { width: 8px; height: 8px; border: 1.5px solid var(--black); flex: none; }
+  .ms-t { font-size: 15.5px; line-height: 1.38; font-weight: 600; letter-spacing: -.01em; color: var(--ink); transition: color .15s; }
+  .ms-src { font-size: 13px; color: var(--muted); }
+
+  .wide .more { justify-content: flex-start; padding: 48px 0 24px; }
+  .wide .empty { grid-column: 1 / -1; background: var(--surface); border-radius: 22px; }
+  .foot { max-width: 1240px; margin: 0 auto; text-align: left; padding: 40px 32px 56px; }
+
+  @media (max-width: 1080px) {
+    .fg { grid-template-columns: minmax(0, 1fr); }
+    .ms { position: static; }
+    .ms-list { max-height: none; }
+  }
+  @media (max-width: 720px) {
+    .wide { padding: 0 20px; }
+    .mast { padding: 32px 20px 0; }
+    .cards { grid-template-columns: minmax(0, 1fr); gap: 36px; }
+    .cd-t { font-size: 19px; }
+    .foot { padding: 32px 20px 48px; }
+    .filter-row { justify-content: flex-start; }
+  }
+
+  /* ---- quieter pass ---- */
+  .cd a { gap: 10px; }
+  .cd-img { border: 0; box-shadow: none; margin-bottom: 4px; background: #E9E9EC; }
+  .cd a:hover .cd-img { transform: none; box-shadow: none; }
+  .cd-img img { transition: opacity .15s; }
+  .cd a:hover .cd-img img { opacity: .88; }
+  .cd-fb { padding: 16px 18px; justify-content: flex-end; gap: 6px; }
+  .cd-fb svg { width: 18px; height: 18px; top: 16px; right: 16px; opacity: .35; }
+  .cd-fb i { position: absolute; top: 16px; left: 18px; font-size: 11px; color: var(--muted); letter-spacing: .04em; }
+  .cd-fb b { font-family: inherit; font-size: 22px; font-weight: 600; letter-spacing: -.02em; color: var(--ink-2); }
+  .cd-fb::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 6px; background: var(--fb); }
+  .cd-img { --fbx: 1; }
+  .cd-t { font-size: 19px; line-height: 1.3; }
+  .cd-s { font-size: 14.5px; -webkit-line-clamp: 2; }
+  .cd-tags .tag { font-size: 10px; padding: 2px 6px; border-width: 1.5px; }
+  .cards { gap: 40px 32px; }
+
+  .ms { box-shadow: none; border: 1px solid var(--line); border-radius: 16px; }
+  .ms-h { font-size: 15px; font-weight: 600; letter-spacing: -.01em; padding: 18px 22px 14px; border-bottom: 1px solid var(--line); }
+  .ms-h::before { width: 8px; height: 8px; border-width: 1.5px; }
+  .ms-list a { padding: 16px 22px; gap: 5px; }
+  .ms-meta { font-family: inherit; font-size: 12px; font-weight: 500; letter-spacing: 0; text-transform: none; color: var(--muted); }
+  .ms-dot { width: 7px; height: 7px; border: 0; }
+  .ms-t { font-size: 15px; font-weight: 600; }
+  .ms-src { font-size: 12.5px; }
+
+  .cd-fb b, .cd-fb::before { display: none; }
+  .cd-fb { justify-content: center; align-items: center; }
+  .cd-fb svg { position: static; width: 28px; height: 28px; opacity: .25; }
+  .cd-fb i { top: auto; bottom: 14px; left: 16px; opacity: .8; }
+
+  /* sidebar sticks with the page; no inner scrolling */
+  .ms { position: sticky; top: 84px; }
+  .ms-list { max-height: none; overflow: visible; }
+  .ms-list a { padding: 14px 22px; }
+  .ms-t { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  @media (max-width: 1080px) { .ms { position: static; } }
+
+  /* readable type for buttons and filters */
+  .mini-btn, .how-btn { font-family: var(--sans); font-size: 13px; font-weight: 600; letter-spacing: 0; text-transform: none; }
+  .chip { font-family: var(--sans); font-size: 13px; font-weight: 600; letter-spacing: 0; }
+  .chip .count { font-family: var(--sans); font-size: 12px; font-weight: 500; }
+
+  .dateline { font-family: var(--sans); font-size: 14px; font-weight: 600; letter-spacing: 0; }
+
+  /* consistent rounding: 16px for panels and images, 8px for controls, 4px for tags */
+  .ms, .cd-img, .modal, .how-close, .wide .empty { border-radius: 16px !important; }
+  .mini-btn, .how-btn, .chip, .search-btn, .search-input, .btn-apple, .btn-brut, .modal-close, .feed-url { border-radius: 8px !important; }
+  .feed-url { overflow: hidden; }
+  .copy-btn { border-radius: 0 !important; }
+  .tag, .agent-mark, .ms-dot, .ms-h::before { border-radius: 4px !important; }
+  .ms-dot { border-radius: 50% !important; }
+
+  .mast-tag .hilite { border-radius: 6px; }
+
+  /* softer rounding: 10 / 5 / 3 */
+  .ms, .cd-img, .modal, .how-close, .wide .empty { border-radius: 10px !important; }
+  .mini-btn, .how-btn, .chip, .search-btn, .search-input, .btn-apple, .btn-brut, .modal-close, .feed-url { border-radius: 5px !important; }
+  .tag, .agent-mark, .ms-h::before { border-radius: 3px !important; }
+  .mast-tag .hilite { border-radius: 4px; }
+
+  /* this week in numbers */
+  .mast-top { align-self: stretch; width: 100%; display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 32px; }
+  .mast-l { flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; align-items: flex-start; }
+  .wk { flex: 0 1 340px; background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 20px 22px 16px; }
+  .wk-h { margin: 0 0 14px; font-size: 15px; font-weight: 600; letter-spacing: -.01em; color: var(--ink); }
+  .wk-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+  .wk-list li { display: grid; grid-template-columns: 92px minmax(0, 1fr) 28px; align-items: center; gap: 12px; font-size: 14px; color: var(--ink-2); }
+  .wk-bar { height: 10px; background: #ECECEF; border-radius: 3px; overflow: hidden; }
+  .wk-bar i { display: block; height: 100%; border-radius: 3px; transition: width .4s ease; }
+  .wk-list b { text-align: right; font-weight: 600; color: var(--ink); font-variant-numeric: tabular-nums; }
+  .wk-note { margin: 14px 0 0; font-size: 12.5px; color: var(--muted); }
+  @media (max-width: 720px) { .wk { flex-basis: 100%; } }
+
+  /* balance header: compact chart, left column spans the same height */
+  .mast-top { align-items: stretch; }
+  .mast-l { justify-content: space-between; }
+  .mast-l .dateline { margin-bottom: 0; }
+  .mast-tag { font-size: 38px; margin: 10px 0 0; }
+  .wk { padding: 14px 18px 12px; }
+  .wk-h { font-size: 14px; margin-bottom: 10px; }
+  .wk-list { gap: 6px; }
+  .wk-list li { grid-template-columns: 84px minmax(0, 1fr) 24px; gap: 10px; font-size: 13px; }
+  .wk-bar, .wk-bar i { height: 8px; }
+  .wk-note { margin-top: 10px; font-size: 12px; }
+  @media (max-width: 720px) { .mast-tag { font-size: 28px; } }
+
+  /* a little more air in the chart */
+  .wk { padding: 18px 20px 14px; }
+  .wk-h { margin-bottom: 14px; }
+  .wk-list { gap: 10px; }
+  .wk-note { margin-top: 14px; }
+
+  /* no-image placeholder: soft category tint */
+  .cd-img { background: color-mix(in srgb, var(--fb) 28%, #fff); }
+  .cd-fb svg { width: 30px; height: 30px; opacity: .5; }
+  .cd-fb svg path { stroke: #1D1D1F; }
+  .cd-fb i { font-family: var(--sans); font-size: 12px; font-weight: 600; letter-spacing: 0; text-transform: none; color: #3A3A3C; left: 14px; bottom: 12px; opacity: 1; }
+
+  /* sidebar now runs the full height of the card grid */
+  .ms { position: static; }
+  .ms-t { display: block; -webkit-line-clamp: unset; overflow: visible; }
+
+  @media (min-width: 1081px) { .mast-tag { font-size: 44px; } }
 </style>
 </head>
 <body>
 
 <header class="mast">
+<div class="mast-top">
+<div class="mast-l">
   <p class="dateline" id="dateline"></p>
   <h1 class="mast-tag">The daily <mark class="hilite">OT security</mark> wire</h1>
   <p class="byline">Maintained by <a href="https://www.linkedin.com/in/kschewitz/" target="_blank" rel="noopener">Kamden Schewitz</a></p>
@@ -364,6 +537,13 @@
     Take it with you
   </button>
   </div>
+</div>
+  <aside class="wk" aria-labelledby="wkH">
+    <h2 class="wk-h" id="wkH">This week in numbers</h2>
+    <ul class="wk-list" id="wkList"></ul>
+    <p class="wk-note" id="wkNote"></p>
+  </aside>
+</div>
   <div class="mast-rule" role="presentation"></div>
 </header>
 
@@ -416,7 +596,7 @@
 </dialog>
 
 
-<main id="top" class="col">
+<main id="top" class="wide">
   <section id="feed" class="filters" aria-label="Filter the feed">
     <div class="filter-box">
       <div class="filter-row">
@@ -432,9 +612,16 @@
     </div>
   </section>
 
-  <ul class="feed" id="feedList"></ul>
-
-  <div class="more"><button type="button" class="btn-apple" id="loadMore">Load more</button></div>
+  <div class="fg" id="fg">
+    <div class="fg-main">
+      <ul class="cards" id="feedList"></ul>
+      <div class="more"><button type="button" class="btn-apple" id="loadMore">Load more stories</button></div>
+    </div>
+    <aside class="ms" id="ms" aria-labelledby="msH">
+      <h2 class="ms-h" id="msH">More stories</h2>
+      <ul class="ms-list" id="moreList"></ul>
+    </aside>
+  </div>
 </main>
 
 <footer class="foot">
@@ -504,37 +691,91 @@ function renderChips() {
   }).join("");
 }
 
+const CARDS = 12, SIDE = 6, PAGE = 12;
+const fullFmt = new Intl.DateTimeFormat("en-US", { month: "long", day: "numeric", year: "numeric" });
+const PULSE = '<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#0A0A0A" stroke-width="3" stroke-linecap="square" aria-hidden="true"><path d="M3 12h4l3-8 4 16 3-8h4"/></svg>';
+
+function cardHTML(d) {
+  const dt = new Date(d.published);
+  const img = d.image ? `<img src="${esc(d.image)}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">` : "";
+  return `<li class="cd"><a href="${esc(d.url)}" target="_blank" rel="noopener">
+    <span class="cd-img" style="--fb:${catColor(d.category)}">
+      <span class="cd-fb">${PULSE}<i>${esc(d.source)}</i><b>${esc(d.category)}</b></span>${img}
+    </span>
+    <span class="cd-tags"><span class="tag" style="background:${catColor(d.category)}">${esc(d.category)}</span></span>
+    <span class="cd-t">${esc(d.title)}</span>
+    <span class="cd-s">${esc(d.summary)}</span>
+    <span class="cd-m"><time datetime="${esc(d.published)}">${fullFmt.format(dt)}</time><span>${esc(d.source)}</span></span>
+  </a></li>`;
+}
+
+function sideHTML(d) {
+  return `<li><a href="${esc(d.url)}" target="_blank" rel="noopener">
+    <span class="ms-meta"><span class="ms-dot" style="background:${catColor(d.category)}"></span><time datetime="${esc(d.published)}">${fullFmt.format(new Date(d.published))}</time></span>
+    <span class="ms-t">${esc(d.title)}</span>
+    <span class="ms-src">${esc(d.source)}</span>
+  </a></li>`;
+}
+
+let sideN = 6;
+
+// Fill "More stories" until it runs as long as the card grid beside it.
+function fitSide(filtered) {
+  const list = $("moreList"), main = $("feedList");
+  list.innerHTML = "";
+  if (window.matchMedia("(max-width: 1080px)").matches) {          // stacked layout: a short list is enough
+    list.innerHTML = filtered.slice(CARDS, CARDS + 6).map(sideHTML).join("");
+    return Math.min(6, Math.max(0, filtered.length - CARDS));
+  }
+  const target = main.getBoundingClientRect().height;
+  const ms = $("ms");
+  let n = 0;
+  while (CARDS + n < filtered.length) {
+    list.insertAdjacentHTML("beforeend", sideHTML(filtered[CARDS + n]));
+    n++;
+    if (ms.getBoundingClientRect().height >= target) {
+      if (ms.getBoundingClientRect().height > target + 40 && n > 1) { list.lastElementChild.remove(); n--; }
+      break;
+    }
+  }
+  return n;
+}
+
 function renderFeed() {
   const filtered = state.items.filter((d) =>
     (state.cat === "All" || d.category === state.cat) && matchesSource(d) && matchesQuery(d));
-  const visible = filtered.slice(0, state.shown);
-
+  const extra = Math.max(0, state.shown - CONFIG.pageSize);
 
   if (!state.items.length) {
     $("feedList").innerHTML = `<li class="empty"><p>No stories yet. The feed updates every hour; check back soon.</p></li>`;
-  } else if (!filtered.length) {
+    $("moreList").innerHTML = ""; $("loadMore").hidden = true; return;
+  }
+  if (!filtered.length) {
     $("feedList").innerHTML = `<li class="empty"><p>Nothing matches those filters.</p>
       <button type="button" class="btn-brut" id="resetBtn">Clear filters</button></li>`;
     $("resetBtn").onclick = resetFilters;
-  } else {
-    $("feedList").innerHTML = visible.map((d) => {
-      const dt = new Date(d.published);
-      const external = d.url && d.url !== "#";
-      return `<li><a class="row" href="${esc(d.url || "#")}" ${external ? 'target="_blank" rel="noopener"' : ""}>
-        <div class="body">
-          <div class="meta">
-            <span class="tag" style="background:${catColor(d.category)}">${esc(d.category)}</span>
-            <span class="src">${esc(d.source)}</span>
-            <time class="sector" datetime="${esc(d.published)}">· ${dateFmt.format(dt)}</time>
-          </div>
-          <h3 class="hl">${esc(d.title)}</h3>
-          <p class="sum">${esc(d.summary)}</p>
-        </div>
-        <span class="chev" aria-hidden="true">›</span>
-      </a></li>`;
-    }).join("");
+    $("moreList").innerHTML = ""; $("fg").classList.add("solo"); $("loadMore").hidden = true; return;
   }
-  $("loadMore").hidden = filtered.length <= state.shown;
+  $("fg").classList.toggle("solo", filtered.length <= CARDS);
+  $("feedList").innerHTML = filtered.slice(0, CARDS).map(cardHTML).join("");
+  sideN = fitSide(filtered);
+  const more = filtered.slice(CARDS + sideN, CARDS + sideN + extra);
+  $("feedList").insertAdjacentHTML("beforeend", more.map(cardHTML).join(""));
+  $("loadMore").hidden = filtered.length <= CARDS + sideN + extra;
+}
+
+let fitTimer;
+addEventListener("resize", () => { clearTimeout(fitTimer); fitTimer = setTimeout(renderFeed, 150); });
+
+function renderWeek() {
+  const cutoff = Date.now() - 7 * 864e5;
+  const week = state.items.filter((d) => new Date(d.published).getTime() >= cutoff);
+  const rows = CATEGORIES.map((c) => ({ ...c, n: week.filter((d) => d.category === c.name).length }))
+    .sort((a, b) => b.n - a.n);
+  const max = Math.max(1, ...rows.map((r) => r.n));
+  $("wkList").innerHTML = rows.map((r) => `<li><span>${esc(r.name)}</span>
+    <span class="wk-bar"><i style="width:${(r.n / max) * 100}%;background:${r.color}"></i></span><b>${r.n}</b></li>`).join("");
+  $("wkNote").textContent = `${week.length} ${week.length === 1 ? "story" : "stories"} in the last 7 days`;
 }
 
 function render() { renderChips(); renderFeed(); }
@@ -597,7 +838,7 @@ const howModal = $("howModal");
 $("openHow").addEventListener("click", () => howModal.showModal());
 $("closeHow").addEventListener("click", () => howModal.close());
 howModal.addEventListener("click", (e) => { if (e.target === howModal) howModal.close(); });
-$("loadMore").addEventListener("click", () => { state.shown += CONFIG.pageSize; renderFeed(); });
+$("loadMore").addEventListener("click", () => { state.shown += PAGE; renderFeed(); });
 $("copyRss")?.addEventListener("click", async (e) => {
   const btn = e.currentTarget;
   try { await navigator.clipboard.writeText(CONFIG.rssUrl); btn.textContent = "COPIED ✓"; }
@@ -611,6 +852,7 @@ $("dateline").textContent = new Intl.DateTimeFormat("en-US", { weekday: "long", 
   const data = await loadFeed();
   state.items = data.slice().sort((a, b) => new Date(b.published) - new Date(a.published));
   initStatic();
+  renderWeek();
   render();
 })();
 </script>
