@@ -6,7 +6,15 @@
     <description>The OT security news aggregator</description>
     <language>en-us</language>
     <atom:link href="https://otnewswire.com/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 18 Dec 2026 09:52:54 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 10:39:00 +0000</lastBuildDate>
+    <item>
+      <title>Never-before-seen cyberweapon used in US water system attacks</title>
+      <link>https://www.theregister.com/security/2026/12/19/never-before-seen-cyberweapon-used-in-us-water-system-attacks/5317848</link>
+      <guid isPermaLink="true">https://www.theregister.com/security/2026/12/19/never-before-seen-cyberweapon-used-in-us-water-system-attacks/5317848</guid>
+      <pubDate>Sat, 19 Dec 2026 10:39:00 +0000</pubDate>
+      <category>Research</category>
+      <description>A previously unseen cyberweapon has reportedly been used in attacks on US water systems, with details tied to the Turntag activity now being analyzed by researchers. (Source: The Register)</description>
+    </item>
     <item>
       <title>Global cyber agencies urge cautious adoption of agentic AI services, warn of privilege and supply chain risks</title>
       <link>https://industrialcyber.co/threats-attacks/global-cyber-agencies-urge-cautious-adoption-of-agentic-ai-services-warn-of-privilege-and-supply-chain-risks/</link>
