@@ -1,5 +1,15 @@
 [
   {
+    "url": "https://finance.biggo.com/news/c265f2f3-4ab4-4343-b885-6e4320c49610",
+    "published": "2026-12-20T11:25:00Z",
+    "category": "Incidents",
+    "source": "BigGo Finance",
+    "sector": "Electric",
+    "title": "South Korea's Korea Hydro & Nuclear Power Suffers Cyberattack, Personal Data of 17,000 Employees Leaked; Nuclear Control Network Physically Isolated",
+    "summary": "Korea Hydro & Nuclear Power suffered a cyberattack that leaked personal data of about 17,000 employees, with its nuclear control network reportedly physically isolated afterward.",
+    "image": "https://img.biggo.com/79GdVxyh2WqRzeHyy6cTBC0qHKUKduL78OAMe_PHPQk/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2FpX2dlbmVyYXRlZC8yMDI2LTEyL2MyNjVmMmYzLTRhYjQtNDM0My1iODg1LTZlNDMyMGM0OTYxMF8xNzk3NzY2MjM1X2RlZmF1bHQuanBn.jpg"
+  },
+  {
     "url": "https://www.theregister.com/security/2026/12/19/never-before-seen-cyberweapon-used-in-us-water-system-attacks/5317848",
     "published": "2026-12-19T10:39:00Z",
     "category": "Research",

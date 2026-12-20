@@ -6,7 +6,15 @@
     <description>The OT security news aggregator</description>
     <language>en-us</language>
     <atom:link href="https://otnewswire.com/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sat, 19 Dec 2026 10:39:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 11:25:00 +0000</lastBuildDate>
+    <item>
+      <title>South Korea's Korea Hydro &amp; Nuclear Power Suffers Cyberattack, Personal Data of 17,000 Employees Leaked; Nuclear Control Network Physically Isolated</title>
+      <link>https://finance.biggo.com/news/c265f2f3-4ab4-4343-b885-6e4320c49610</link>
+      <guid isPermaLink="true">https://finance.biggo.com/news/c265f2f3-4ab4-4343-b885-6e4320c49610</guid>
+      <pubDate>Sun, 20 Dec 2026 11:25:00 +0000</pubDate>
+      <category>Incidents</category>
+      <description>Korea Hydro &amp; Nuclear Power suffered a cyberattack that leaked personal data of about 17,000 employees, with its nuclear control network reportedly physically isolated afterward. (Source: BigGo Finance)</description>
+    </item>
     <item>
       <title>Never-before-seen cyberweapon used in US water system attacks</title>
       <link>https://www.theregister.com/security/2026/12/19/never-before-seen-cyberweapon-used-in-us-water-system-attacks/5317848</link>
