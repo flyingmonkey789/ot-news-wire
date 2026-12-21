@@ -1,5 +1,65 @@
 [
   {
+    "url": "https://industrialcyber.co/ai/australias-ci-isac-raises-critical-infrastructure-cyber-threat-level-to-high-amid-six-week-attack-wave/",
+    "published": "2026-12-21T08:17:02Z",
+    "category": "Policy",
+    "source": "Industrial Cyber",
+    "sector": "Cross-sector",
+    "title": "Australia’s CI-ISAC raises critical infrastructure cyber threat level to High amid six-week attack wave",
+    "summary": "Australia's CI-ISAC raised the national critical infrastructure cyber threat level to High after a six-week wave of attacks, signaling heightened risk for operators.",
+    "image": ""
+  },
+  {
+    "url": "https://industrialcyber.co/industrial-cyber-attacks/dragos-outlines-four-eras-of-ot-cyber-threats-as-ai-is-lowering-barriers-for-attackers-raising-critical-infrastructure-exposure/",
+    "published": "2026-12-21T08:15:52Z",
+    "category": "Research",
+    "source": "Industrial Cyber",
+    "sector": "Cross-sector",
+    "title": "Dragos outlines four eras of OT cyber threats, as AI is lowering barriers for attackers raising critical infrastructure exposure",
+    "summary": "Dragos describes four eras of OT threats and argues AI is lowering attacker barriers, increasing exposure for critical infrastructure operators.",
+    "image": "https://industrialcyber.co/wp-content/uploads/2026/12/2026.12.21-Dragos-outlines-four-eras-of-OT-cyber-threats-as-AI-is-lowering-barriers-for-attackers-raising-critical-infrastructure-exposure.webp"
+  },
+  {
+    "url": "https://www.nst.com.my/news/nation/2026/12/1603511/critical-infrastructure-operators-told-shut-down-risk-systems",
+    "published": "2026-12-21T07:49:45Z",
+    "category": "Policy",
+    "source": "NST Online",
+    "sector": "Cross-sector",
+    "title": "Critical infrastructure operators told to shut down at-risk systems",
+    "summary": "Critical infrastructure operators were told to shut down at-risk systems, a directive that signals an active and serious threat to operational environments.",
+    "image": "https://storage.googleapis.com/origin-awsassets.nst.com.my/images/socialmedia/ADB932F629A3BA9EA3A133BBFD1C0012_data_0.jpg"
+  },
+  {
+    "url": "https://propakistani.pk/2026/12/21/fire-forces-pakistan-refinery-to-shut-down-key-units/amp/",
+    "published": "2026-12-21T06:33:22Z",
+    "category": "Incidents",
+    "source": "ProPakistani",
+    "sector": "Oil & Gas",
+    "title": "Fire Forces Pakistan Refinery to Shut Down Key Units",
+    "summary": "A fire forced a Pakistan refinery to shut down key units, an operational disruption with unclear cause in the available report.",
+    "image": "https://propakistani.pk/wp-content/uploads/2026/12/pakistan-refinery-limited-karachi-fire.jpg"
+  },
+  {
+    "url": "https://pulse2.com/sablefell-raises-7-million-pre-seed/",
+    "published": "2026-12-21T02:40:18Z",
+    "category": "Technology",
+    "source": "Pulse 2.0",
+    "sector": "Cross-sector",
+    "title": "Sablefell Raises $7 Million Pre-Seed To Build AI Cyber Defenses For Critical Infrastructure",
+    "summary": "Sablefell raised $7 million in pre-seed funding to build AI-driven cyber defenses for critical infrastructure, a startup launch relevant to OT defenders.",
+    "image": ""
+  },
+  {
+    "url": "https://www.dawn.com/news/2052629",
+    "published": "2026-12-21T01:45:17Z",
+    "category": "Incidents",
+    "source": "Dawn",
+    "sector": "Oil & Gas",
+    "title": "Terrorists blow up gas pipeline in Lakki Marwat",
+    "summary": "Militants bombed a gas pipeline in Lakki Marwat, Pakistan, a physical attack on energy infrastructure.",
+    "image": "https://i.dawn.com/large/2025/08/13143338d5ab760.jpg"
+  },
+  {
     "url": "https://www.democrata.es/en/international/the-houthis-attack-a-station-of-the-saudi-east-west-pipeline-and-two-ports/",
     "published": "2026-12-20T18:44:28Z",
     "category": "Incidents",

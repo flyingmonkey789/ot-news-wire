@@ -6,7 +6,55 @@
     <description>The OT security news aggregator</description>
     <language>en-us</language>
     <atom:link href="https://otnewswire.com/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sun, 20 Dec 2026 18:44:28 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 08:17:02 +0000</lastBuildDate>
+    <item>
+      <title>Australia’s CI-ISAC raises critical infrastructure cyber threat level to High amid six-week attack wave</title>
+      <link>https://industrialcyber.co/ai/australias-ci-isac-raises-critical-infrastructure-cyber-threat-level-to-high-amid-six-week-attack-wave/</link>
+      <guid isPermaLink="true">https://industrialcyber.co/ai/australias-ci-isac-raises-critical-infrastructure-cyber-threat-level-to-high-amid-six-week-attack-wave/</guid>
+      <pubDate>Mon, 21 Dec 2026 08:17:02 +0000</pubDate>
+      <category>Policy</category>
+      <description>Australia's CI-ISAC raised the national critical infrastructure cyber threat level to High after a six-week wave of attacks, signaling heightened risk for operators. (Source: Industrial Cyber)</description>
+    </item>
+    <item>
+      <title>Dragos outlines four eras of OT cyber threats, as AI is lowering barriers for attackers raising critical infrastructure exposure</title>
+      <link>https://industrialcyber.co/industrial-cyber-attacks/dragos-outlines-four-eras-of-ot-cyber-threats-as-ai-is-lowering-barriers-for-attackers-raising-critical-infrastructure-exposure/</link>
+      <guid isPermaLink="true">https://industrialcyber.co/industrial-cyber-attacks/dragos-outlines-four-eras-of-ot-cyber-threats-as-ai-is-lowering-barriers-for-attackers-raising-critical-infrastructure-exposure/</guid>
+      <pubDate>Mon, 21 Dec 2026 08:15:52 +0000</pubDate>
+      <category>Research</category>
+      <description>Dragos describes four eras of OT threats and argues AI is lowering attacker barriers, increasing exposure for critical infrastructure operators. (Source: Industrial Cyber)</description>
+    </item>
+    <item>
+      <title>Critical infrastructure operators told to shut down at-risk systems</title>
+      <link>https://www.nst.com.my/news/nation/2026/12/1603511/critical-infrastructure-operators-told-shut-down-risk-systems</link>
+      <guid isPermaLink="true">https://www.nst.com.my/news/nation/2026/12/1603511/critical-infrastructure-operators-told-shut-down-risk-systems</guid>
+      <pubDate>Mon, 21 Dec 2026 07:49:45 +0000</pubDate>
+      <category>Policy</category>
+      <description>Critical infrastructure operators were told to shut down at-risk systems, a directive that signals an active and serious threat to operational environments. (Source: NST Online)</description>
+    </item>
+    <item>
+      <title>Fire Forces Pakistan Refinery to Shut Down Key Units</title>
+      <link>https://propakistani.pk/2026/12/21/fire-forces-pakistan-refinery-to-shut-down-key-units/amp/</link>
+      <guid isPermaLink="true">https://propakistani.pk/2026/12/21/fire-forces-pakistan-refinery-to-shut-down-key-units/amp/</guid>
+      <pubDate>Mon, 21 Dec 2026 06:33:22 +0000</pubDate>
+      <category>Incidents</category>
+      <description>A fire forced a Pakistan refinery to shut down key units, an operational disruption with unclear cause in the available report. (Source: ProPakistani)</description>
+    </item>
+    <item>
+      <title>Sablefell Raises $7 Million Pre-Seed To Build AI Cyber Defenses For Critical Infrastructure</title>
+      <link>https://pulse2.com/sablefell-raises-7-million-pre-seed/</link>
+      <guid isPermaLink="true">https://pulse2.com/sablefell-raises-7-million-pre-seed/</guid>
+      <pubDate>Mon, 21 Dec 2026 02:40:18 +0000</pubDate>
+      <category>Technology</category>
+      <description>Sablefell raised $7 million in pre-seed funding to build AI-driven cyber defenses for critical infrastructure, a startup launch relevant to OT defenders. (Source: Pulse 2.0)</description>
+    </item>
+    <item>
+      <title>Terrorists blow up gas pipeline in Lakki Marwat</title>
+      <link>https://www.dawn.com/news/2052629</link>
+      <guid isPermaLink="true">https://www.dawn.com/news/2052629</guid>
+      <pubDate>Mon, 21 Dec 2026 01:45:17 +0000</pubDate>
+      <category>Incidents</category>
+      <description>Militants bombed a gas pipeline in Lakki Marwat, Pakistan, a physical attack on energy infrastructure. (Source: Dawn)</description>
+    </item>
     <item>
       <title>The Houthis attack a station of the Saudi East-West Pipeline and two ports</title>
       <link>https://www.democrata.es/en/international/the-houthis-attack-a-station-of-the-saudi-east-west-pipeline-and-two-ports/</link>
