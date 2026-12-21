@@ -6,7 +6,39 @@
     <description>The OT security news aggregator</description>
     <language>en-us</language>
     <atom:link href="https://otnewswire.com/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 21 Dec 2026 08:17:02 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 18:44:41 +0000</lastBuildDate>
+    <item>
+      <title>Cyberattack disrupts Polish grid operator website — RMF24</title>
+      <link>https://ua.news/en/world/kiberataka-sprichinila-vidkliuchennia-saitu-operatora-elektromerezh-polshchi-rmf24</link>
+      <guid isPermaLink="true">https://ua.news/en/world/kiberataka-sprichinila-vidkliuchennia-saitu-operatora-elektromerezh-polshchi-rmf24</guid>
+      <pubDate>Mon, 21 Dec 2026 18:44:41 +0000</pubDate>
+      <category>Incidents</category>
+      <description>A cyberattack forced Poland's power grid operator to take its website offline, while grid system management was reported unaffected. (Source: UA.NEWS)</description>
+    </item>
+    <item>
+      <title>Dragos Exposes Turntag: Two 400-Line Python Scripts Targeted Over 2,000 Industrial Controllers and 100 U.S. Water Utilities Without a Single Exploit</title>
+      <link>https://www.gadgetreview.com/dragos-exposes-turntag-two-400-line-python-scripts-targeted-over-2000-industrial-controllers-and-100-u-s-water-utilities-without-a-single-exploit</link>
+      <guid isPermaLink="true">https://www.gadgetreview.com/dragos-exposes-turntag-two-400-line-python-scripts-targeted-over-2000-industrial-controllers-and-100-u-s-water-utilities-without-a-single-exploit</guid>
+      <pubDate>Mon, 21 Dec 2026 18:13:42 +0000</pubDate>
+      <category>Research</category>
+      <description>Dragos described Turntag, a low-sophistication attack using two short Python scripts that reportedly targeted over 2,000 internet-exposed industrial controllers and about 100 US water utilities without exploits. (Source: Gadget Review)</description>
+    </item>
+    <item>
+      <title>Cyberattacks hit two Polish energy firms, causing service disruptions and possible data theft</title>
+      <link>https://www.helpnetsecurity.com/2026/12/21/poland-energy-companies-cyberattacks-orlen-tauron/</link>
+      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/21/poland-energy-companies-cyberattacks-orlen-tauron/</guid>
+      <pubDate>Mon, 21 Dec 2026 12:59:31 +0000</pubDate>
+      <category>Incidents</category>
+      <description>Cyberattacks on Polish energy firms Orlen and Tauron disrupted fuel deliveries and card payments and may have exposed customer data, though refineries kept running. (Source: Help Net Security)</description>
+    </item>
+    <item>
+      <title>EAK: Hundreds of exposed photovoltaic and substation control systems</title>
+      <link>https://www.secnews.gr/en/760900/each-household-photovoltaic-system/</link>
+      <guid isPermaLink="true">https://www.secnews.gr/en/760900/each-household-photovoltaic-system/</guid>
+      <pubDate>Mon, 21 Dec 2026 10:54:52 +0000</pubDate>
+      <category>Advisory</category>
+      <description>Hundreds of photovoltaic and substation control systems are reported exposed online, according to a Greek security report, raising risk for electric grid operators. (Source: SecNews.gr)</description>
+    </item>
     <item>
       <title>Australia’s CI-ISAC raises critical infrastructure cyber threat level to High amid six-week attack wave</title>
       <link>https://industrialcyber.co/ai/australias-ci-isac-raises-critical-infrastructure-cyber-threat-level-to-high-amid-six-week-attack-wave/</link>
