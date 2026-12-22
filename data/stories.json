@@ -1,5 +1,22 @@
 [
   {
+    "id": "S234",
+    "url": "https://www.dragos.com/blog/safe-active-asset-discovery-xot",
+    "published": "2026-12-21T22:46:55Z",
+    "category": "Technology",
+    "source": "Dragos",
+    "sector": "Cross-sector",
+    "title": "Dragos Active Discovery for xOT: Safe, Accurate, Purpose-Built",
+    "summary": "Dragos launches Active Discovery for xOT, a purpose-built asset discovery capability for operational technology environments.",
+    "score": 6,
+    "source_type": "research",
+    "is_primary": true,
+    "vendor_key": "dragos",
+    "origin": "query:ot-vendor-sites",
+    "added_at": "2026-12-22T01:29:28Z",
+    "image": "https://dragos.brightspotcdn.com/dims4/default/9a6885e/2147483647/strip/true/crop/1854x1043+73+0/resize/1440x810!/format/webp/quality/90/?url=https%3A%2F%2Fdragos-production-dragos.s3.us-west-2.amazonaws.com%2Fbrightspot%2F00%2Fcc%2F964dfbed4356bc6a0202adb93bf3%2Fresources-hero-asset-visibility-monitoring-8-25.webp"
+  },
+  {
     "id": "S230",
     "url": "https://ua.news/en/world/kiberataka-sprichinila-vidkliuchennia-saitu-operatora-elektromerezh-polshchi-rmf24",
     "published": "2026-12-21T18:44:41Z",
@@ -32,6 +49,23 @@
     "origin": "query:operational-technology",
     "added_at": "2026-12-21T19:03:41Z",
     "image": "https://www.gadgetreview.com/wp-content/uploads/A-400-Line-Script-Hit-Over-100-U.S.-Water-Utilitie.jpg"
+  },
+  {
+    "id": "S235",
+    "url": "https://smallbiztrends.com/google-unveils-fairwind-beacon-to-enhance-critical-infrastructure-cybersecurity/",
+    "published": "2026-12-21T15:59:00Z",
+    "category": "Technology",
+    "source": "Small Business Trends",
+    "sector": "Cross-sector",
+    "title": "Google Unveils Fairwind Beacon to Enhance Critical Infrastructure Cybersecurity",
+    "summary": "Google introduces Fairwind Beacon, a new offering aimed at critical infrastructure cybersecurity, per trade press coverage.",
+    "score": 6,
+    "source_type": "media",
+    "is_primary": false,
+    "vendor_key": "google",
+    "origin": "query:ci-policy",
+    "added_at": "2026-12-22T01:29:28Z",
+    "image": ""
   },
   {
     "id": "S232",

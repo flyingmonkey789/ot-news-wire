@@ -6,7 +6,15 @@
     <description>The OT security news aggregator</description>
     <language>en-us</language>
     <atom:link href="https://otnewswire.com/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 21 Dec 2026 18:44:41 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 22:46:55 +0000</lastBuildDate>
+    <item>
+      <title>Dragos Active Discovery for xOT: Safe, Accurate, Purpose-Built</title>
+      <link>https://www.dragos.com/blog/safe-active-asset-discovery-xot</link>
+      <guid isPermaLink="true">https://www.dragos.com/blog/safe-active-asset-discovery-xot</guid>
+      <pubDate>Mon, 21 Dec 2026 22:46:55 +0000</pubDate>
+      <category>Technology</category>
+      <description>Dragos launches Active Discovery for xOT, a purpose-built asset discovery capability for operational technology environments. (Source: Dragos)</description>
+    </item>
     <item>
       <title>Cyberattack disrupts Polish grid operator website — RMF24</title>
       <link>https://ua.news/en/world/kiberataka-sprichinila-vidkliuchennia-saitu-operatora-elektromerezh-polshchi-rmf24</link>
@@ -22,6 +30,14 @@
       <pubDate>Mon, 21 Dec 2026 18:13:42 +0000</pubDate>
       <category>Research</category>
       <description>Dragos described Turntag, a low-sophistication attack using two short Python scripts that reportedly targeted over 2,000 internet-exposed industrial controllers and about 100 US water utilities without exploits. (Source: Gadget Review)</description>
+    </item>
+    <item>
+      <title>Google Unveils Fairwind Beacon to Enhance Critical Infrastructure Cybersecurity</title>
+      <link>https://smallbiztrends.com/google-unveils-fairwind-beacon-to-enhance-critical-infrastructure-cybersecurity/</link>
+      <guid isPermaLink="true">https://smallbiztrends.com/google-unveils-fairwind-beacon-to-enhance-critical-infrastructure-cybersecurity/</guid>
+      <pubDate>Mon, 21 Dec 2026 15:59:00 +0000</pubDate>
+      <category>Technology</category>
+      <description>Google introduces Fairwind Beacon, a new offering aimed at critical infrastructure cybersecurity, per trade press coverage. (Source: Small Business Trends)</description>
     </item>
     <item>
       <title>Cyberattacks hit two Polish energy firms, causing service disruptions and possible data theft</title>
