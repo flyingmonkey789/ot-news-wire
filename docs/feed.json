@@ -20,12 +20,12 @@
     "image": "https://cdn-cabinet.ua.news/uploads/images/cyberattack_pse_website_poland_1797877974513.webp"
   },
   {
-    "url": "https://www.gadgetreview.com/dragos-exposes-turntag-two-400-line-python-scripts-targeted-over-2000-industrial-controllers-and-100-u-s-water-utilities-without-a-single-exploit",
+    "url": "https://pasqualepillitteri.it/en/news/44945/turntag-ics-malware-us-water-systems",
     "published": "2026-12-21T18:13:42Z",
     "category": "Research",
-    "source": "Gadget Review",
+    "source": "Pasquale Pillitteri",
     "sector": "Water",
-    "title": "Dragos Exposes Turntag: Two 400-Line Python Scripts Targeted Over 2,000 Industrial Controllers and 100 U.S. Water Utilities Without a Single Exploit",
+    "title": "TURNTAG, new industrial malware used in US water system attacks",
     "summary": "Dragos described Turntag, a low-sophistication attack using two short Python scripts that reportedly targeted over 2,000 internet-exposed industrial controllers and about 100 US water utilities without exploits.",
     "image": "https://www.gadgetreview.com/wp-content/uploads/A-400-Line-Script-Hit-Over-100-U.S.-Water-Utilitie.jpg"
   },
