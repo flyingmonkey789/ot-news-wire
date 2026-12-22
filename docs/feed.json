@@ -1,5 +1,15 @@
 [
   {
+    "url": "https://dysruptionhub.com/glens-falls-wastewater-cyber-incident/",
+    "published": "2026-12-22T13:30:00Z",
+    "category": "Incidents",
+    "source": "DysruptionHub",
+    "sector": "Water",
+    "title": "Glens Falls, New York, mayor links wastewater plant failure to cyber incident",
+    "summary": "The mayor of Glens Falls, New York, attributes a wastewater plant failure to a cyber incident, disrupting plant operations.",
+    "image": "https://dysruptionhub.com/cdn-cgi/image/width=1200,height=630,fit=cover,format=jpeg,quality=82,metadata=none/https://dysruptionhub.com/content/images/2026/12/glens-falls-city-hall-doug-kerr.webp"
+  },
+  {
     "url": "https://www.dragos.com/blog/safe-active-asset-discovery-xot",
     "published": "2026-12-21T22:46:55Z",
     "category": "Technology",
@@ -10,12 +20,12 @@
     "image": "https://dragos.brightspotcdn.com/dims4/default/9a6885e/2147483647/strip/true/crop/1854x1043+73+0/resize/1440x810!/format/webp/quality/90/?url=https%3A%2F%2Fdragos-production-dragos.s3.us-west-2.amazonaws.com%2Fbrightspot%2F00%2Fcc%2F964dfbed4356bc6a0202adb93bf3%2Fresources-hero-asset-visibility-monitoring-8-25.webp"
   },
   {
-    "url": "https://ua.news/en/world/kiberataka-sprichinila-vidkliuchennia-saitu-operatora-elektromerezh-polshchi-rmf24",
+    "url": "https://www.aa.com.tr/en/europe/polish-power-grid-operator-hit-by-cyberattack/4167034",
     "published": "2026-12-21T18:44:41Z",
     "category": "Incidents",
-    "source": "UA.NEWS",
+    "source": "Anadolu Ajansı",
     "sector": "Electric",
-    "title": "Cyberattack disrupts Polish grid operator website — RMF24",
+    "title": "Polish power grid operator hit by cyberattack",
     "summary": "A cyberattack forced Poland's power grid operator to take its website offline, while grid system management was reported unaffected.",
     "image": "https://cdn-cabinet.ua.news/uploads/images/cyberattack_pse_website_poland_1797877974513.webp"
   },
