@@ -6,7 +6,15 @@
     <description>The OT security news aggregator</description>
     <language>en-us</language>
     <atom:link href="https://otnewswire.com/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 23 Dec 2026 08:30:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 16:56:42 +0000</lastBuildDate>
+    <item>
+      <title>Congress tees up cybersecurity help for water utilities in two major bills</title>
+      <link>https://www.cybersecuritydive.com/news/water-cybersecurity-congress-legislation-usda-epa-waterisac/886717/</link>
+      <guid isPermaLink="true">https://www.cybersecuritydive.com/news/water-cybersecurity-congress-legislation-usda-epa-waterisac/886717/</guid>
+      <pubDate>Wed, 23 Dec 2026 16:56:42 +0000</pubDate>
+      <category>Policy</category>
+      <description>Two pending major bills in Congress would include cybersecurity assistance for US water utilities, a sector facing ongoing attacks on exposed systems. (Source: Cybersecurity Dive)</description>
+    </item>
     <item>
       <title>Cyberattacks: Whistleblower says crucial Sydney utility at risk of hacking</title>
       <link>https://www.smh.com.au/national/nsw/whistleblower-says-crucial-sydney-utility-at-risk-of-hacking-20261223-p61oi8.html</link>
@@ -56,12 +64,12 @@
       <description>A cyberattack forced Poland's power grid operator to take its website offline, while grid system management was reported unaffected. (Source: Anadolu Ajansı)</description>
     </item>
     <item>
-      <title>TURNTAG, new industrial malware used in US water system attacks</title>
-      <link>https://pasqualepillitteri.it/en/news/44945/turntag-ics-malware-us-water-systems</link>
-      <guid isPermaLink="true">https://pasqualepillitteri.it/en/news/44945/turntag-ics-malware-us-water-systems</guid>
+      <title>Dragos identifies simple malware that interfered with over 300 controllers at water and industrial sites</title>
+      <link>https://smartwatermagazine.com/news/smart-water-magazine/dragos-identifies-simple-malware-that-interfered-with-over-300-controllers-at-water-and-industrial-sites</link>
+      <guid isPermaLink="true">https://smartwatermagazine.com/news/smart-water-magazine/dragos-identifies-simple-malware-that-interfered-with-over-300-controllers-at-water-and-industrial-sites</guid>
       <pubDate>Mon, 21 Dec 2026 18:13:42 +0000</pubDate>
       <category>Research</category>
-      <description>Dragos described Turntag, a low-sophistication attack using two short Python scripts that reportedly targeted over 2,000 internet-exposed industrial controllers and about 100 US water utilities without exploits. (Source: Pasquale Pillitteri)</description>
+      <description>Dragos described Turntag, a low-sophistication attack using two short Python scripts that reportedly targeted over 2,000 internet-exposed industrial controllers and about 100 US water utilities without exploits. (Source: Smart Water Magazine)</description>
     </item>
     <item>
       <title>Google Unveils Fairwind Beacon to Enhance Critical Infrastructure Cybersecurity</title>
