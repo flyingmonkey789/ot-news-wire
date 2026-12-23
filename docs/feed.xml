@@ -6,7 +6,15 @@
     <description>The OT security news aggregator</description>
     <language>en-us</language>
     <atom:link href="https://otnewswire.com/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 22 Dec 2026 13:30:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 00:27:00 +0000</lastBuildDate>
+    <item>
+      <title>Hacks of 100 US water utilities expose risks of leaving critical equipment accessible online</title>
+      <link>https://www.thecooldown.com/green-tech/turntag-malware-us-water-utility-attacks/</link>
+      <guid isPermaLink="true">https://www.thecooldown.com/green-tech/turntag-malware-us-water-utility-attacks/</guid>
+      <pubDate>Wed, 23 Dec 2026 00:27:00 +0000</pubDate>
+      <category>Incidents</category>
+      <description>Reports describe hacks of around 100 US water utilities, highlighting the risk of critical equipment left reachable over the internet. (Source: The Cool Down)</description>
+    </item>
     <item>
       <title>Glens Falls, New York, mayor links wastewater plant failure to cyber incident</title>
       <link>https://dysruptionhub.com/glens-falls-wastewater-cyber-incident/</link>

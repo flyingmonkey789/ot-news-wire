@@ -1,5 +1,22 @@
 [
   {
+    "id": "S237",
+    "url": "https://www.thecooldown.com/green-tech/turntag-malware-us-water-utility-attacks/",
+    "published": "2026-12-23T00:27:00Z",
+    "category": "Incidents",
+    "source": "The Cool Down",
+    "sector": "Water",
+    "title": "Hacks of 100 US water utilities expose risks of leaving critical equipment accessible online",
+    "summary": "Reports describe hacks of around 100 US water utilities, highlighting the risk of critical equipment left reachable over the internet.",
+    "score": 6,
+    "source_type": "media",
+    "is_primary": false,
+    "vendor_key": null,
+    "origin": "query:ics-scada",
+    "added_at": "2026-12-23T02:26:58Z",
+    "image": "https://www.thecooldown.com/wp-content/uploads/2026/12/Malware-attacks-US-water-utilitiesimage-recdeXDdIzqpTMfNy-1.jpg"
+  },
+  {
     "id": "S236",
     "url": "https://dysruptionhub.com/glens-falls-wastewater-cyber-incident/",
     "published": "2026-12-22T13:30:00Z",
