@@ -6,7 +6,23 @@
     <description>The OT security news aggregator</description>
     <language>en-us</language>
     <atom:link href="https://otnewswire.com/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 23 Dec 2026 00:27:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 08:30:00 +0000</lastBuildDate>
+    <item>
+      <title>Cyberattacks: Whistleblower says crucial Sydney utility at risk of hacking</title>
+      <link>https://www.smh.com.au/national/nsw/whistleblower-says-crucial-sydney-utility-at-risk-of-hacking-20261223-p61oi8.html</link>
+      <guid isPermaLink="true">https://www.smh.com.au/national/nsw/whistleblower-says-crucial-sydney-utility-at-risk-of-hacking-20261223-p61oi8.html</guid>
+      <pubDate>Wed, 23 Dec 2026 08:30:00 +0000</pubDate>
+      <category>Incidents</category>
+      <description>A whistleblower reports that a major Sydney utility remains exposed to hacking, raising concerns about OT security readiness at critical water or energy operations. (Source: SMH.com.au)</description>
+    </item>
+    <item>
+      <title>Global Security Experts and Omron Digital Partner to Support DX and Cyber Defense Across Factory IT and OT</title>
+      <link>https://finance.biggo.com/news/1709f1ba-e30c-41ab-a1bf-34e217204a55</link>
+      <guid isPermaLink="true">https://finance.biggo.com/news/1709f1ba-e30c-41ab-a1bf-34e217204a55</guid>
+      <pubDate>Wed, 23 Dec 2026 04:35:00 +0000</pubDate>
+      <category>Technology</category>
+      <description>Omron and a security services firm announced a partnership to support cyber defense across factory IT and OT environments. (Source: BigGo Finance)</description>
+    </item>
     <item>
       <title>Hacks of 100 US water utilities expose risks of leaving critical equipment accessible online</title>
       <link>https://www.thecooldown.com/green-tech/turntag-malware-us-water-utility-attacks/</link>
