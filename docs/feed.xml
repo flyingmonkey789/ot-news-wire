@@ -6,7 +6,15 @@
     <description>The OT security news aggregator</description>
     <language>en-us</language>
     <atom:link href="https://otnewswire.com/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 23 Dec 2026 16:56:42 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 13:34:00 +0000</lastBuildDate>
+    <item>
+      <title>Trump Proposes New Rules To Shield US Power Grid From Cyberattacks</title>
+      <link>https://www.newsweek.com/trump-energy-power-grid-foreign-parts-cyberattacks-12867719</link>
+      <guid isPermaLink="true">https://www.newsweek.com/trump-energy-power-grid-foreign-parts-cyberattacks-12867719</guid>
+      <pubDate>Thu, 24 Dec 2026 13:34:00 +0000</pubDate>
+      <category>Policy</category>
+      <description>Trump administration proposes new rules to protect the US power grid from cyberattacks, a policy development that would affect electric utility security obligations if finalized. (Source: Newsweek)</description>
+    </item>
     <item>
       <title>Congress tees up cybersecurity help for water utilities in two major bills</title>
       <link>https://www.cybersecuritydive.com/news/water-cybersecurity-congress-legislation-usda-epa-waterisac/886717/</link>
