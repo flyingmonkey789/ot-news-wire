@@ -1,5 +1,22 @@
 [
   {
+    "id": "S242",
+    "url": "https://dailybeirut.com/en/lebanon-news/cyberattack-targets-rafic-hariri-international-airport-website-hezbollah-role/",
+    "published": "2026-12-26T06:49:52Z",
+    "category": "Incidents",
+    "source": "Daily Beirut",
+    "sector": "Government",
+    "title": "Rafic Hariri Airport Hacked: Hezbollah Logo Appears",
+    "summary": "Rafic Hariri International Airport in Beirut was reportedly hacked, with a Hezbollah logo displayed, an incident affecting critical transportation infrastructure.",
+    "score": 7,
+    "source_type": "media",
+    "is_primary": false,
+    "vendor_key": null,
+    "origin": "query:transport",
+    "added_at": "2026-12-26T13:14:22Z",
+    "image": "https://dailybeirut.com/wp-content/uploads/2025/05/beirut-airport-780x470-1.png"
+  },
+  {
     "id": "S241",
     "url": "https://www.newsweek.com/trump-energy-power-grid-foreign-parts-cyberattacks-12867719",
     "published": "2026-12-24T13:34:00Z",
