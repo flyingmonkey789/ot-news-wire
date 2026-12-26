@@ -14647,34 +14647,74 @@
     "u:80371bc048c49d13": "2026-12-26T13:14:22Z",
     "t:4a9dbbb06f340e31": "2026-12-26T13:14:22Z",
     "u:4e7200ad9cb2aba3": "2026-12-26T13:14:22Z",
-    "t:c7d1b0bc3cebd745": "2026-12-26T13:14:22Z"
+    "t:c7d1b0bc3cebd745": "2026-12-26T13:14:22Z",
+    "u:a0736b3e1d478989": "2026-12-26T18:10:49Z",
+    "t:a309f9f91c5268ae": "2026-12-26T18:10:49Z",
+    "u:9b2c4d7d0ff59c80": "2026-12-26T18:10:49Z",
+    "t:3efc27e899d5ae1f": "2026-12-26T18:10:49Z",
+    "t:258da67895be6bea": "2026-12-26T18:10:49Z",
+    "u:a9693e80f52c50fc": "2026-12-26T18:10:49Z",
+    "t:303c1b0aa0901538": "2026-12-26T18:10:49Z",
+    "u:e6d373c958a6a0ec": "2026-12-26T18:10:49Z",
+    "t:9a8d62c2337cd262": "2026-12-26T18:10:49Z",
+    "u:b780a4ffb9e18830": "2026-12-26T18:10:49Z",
+    "t:f7f194d47df7d1a8": "2026-12-26T18:10:49Z",
+    "u:e6b44b6dbec3f8e5": "2026-12-26T18:10:49Z",
+    "t:a36d9e5e68612971": "2026-12-26T18:10:49Z",
+    "u:bfc63f597b3fc871": "2026-12-26T18:10:49Z",
+    "t:47dccc58f5ae0ca3": "2026-12-26T18:10:49Z",
+    "u:d2e2b966bc7cd443": "2026-12-26T18:10:49Z",
+    "u:6e8bd7f7012ba836": "2026-12-26T18:10:49Z",
+    "t:2536ec717a0cc01c": "2026-12-26T18:10:49Z",
+    "u:40c7e4cb1ce2ec52": "2026-12-26T18:10:49Z",
+    "t:49a48923ad880616": "2026-12-26T18:10:49Z",
+    "t:760958bbca725016": "2026-12-26T18:10:49Z",
+    "u:3348c0f60700d834": "2026-12-26T18:10:49Z",
+    "t:ef0d8492322b8c49": "2026-12-26T18:10:49Z",
+    "u:6a5943d9ea2466d6": "2026-12-26T18:10:49Z",
+    "t:4333a9fbf429a77b": "2026-12-26T18:10:49Z",
+    "u:96bfb18edf8f9582": "2026-12-26T18:10:49Z",
+    "t:2dedb3444b51833c": "2026-12-26T18:10:49Z",
+    "u:a1777638c4b3c1e7": "2026-12-26T18:10:49Z",
+    "u:e0efdef9c48e563a": "2026-12-26T18:10:49Z",
+    "t:f98d1fcccaa61faf": "2026-12-26T18:10:49Z",
+    "t:f4db304152c45b76": "2026-12-26T18:10:49Z",
+    "u:636006066974d87b": "2026-12-26T18:10:49Z",
+    "t:fc9a68c22bb85872": "2026-12-26T18:10:49Z",
+    "u:25621c4cd5dd7502": "2026-12-26T18:10:49Z",
+    "u:20806eab3327c8b8": "2026-12-26T18:10:49Z",
+    "t:538a4cdc1a446afa": "2026-12-26T18:10:49Z",
+    "u:a8ee66d99a4f01f1": "2026-12-26T18:10:49Z",
+    "t:bb6f6bb19fc51871": "2026-12-26T18:10:49Z",
+    "t:1bd81ee365dd75bb": "2026-12-26T18:10:49Z",
+    "u:764428eebff50a46": "2026-12-26T18:10:49Z"
   },
   "gnews_cache": {
     "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdjBEaV9Mc3F5SEk3MnB2OEpYM3FnTlNabFlfNTB6bmpzRWpoT1NTS2ZmV2F2d3N2UHpjYm1ZTHlWMWJSWEhqck9qN2hTV2IyaUlOV05rWnRUR1ZUR1UzR2I3eHFYZTQ0MWZ1eDdzeXZfdHpQX2ZXMlBFR0hYOHFyOFJIZW1RSUZMX0drYUtwQVpuRGlrY1gzYmUwS1hMTTJSWDR5dWVlY09UbTh4dkcwc1JJcnhIelFvSnc?oc=5": "https://dailybeirut.com/en/lebanon-news/cyberattack-targets-rafic-hariri-international-airport-website-hezbollah-role/"
   },
   "feeds": {
     "feed:cisa-ics": {
-      "last_success": "2026-12-26T13:14:22Z",
+      "last_success": "2026-12-26T18:10:49Z",
       "last_count": 30
     },
     "feed:cisa-advisories": {
-      "last_success": "2026-12-26T13:14:22Z",
+      "last_success": "2026-12-26T18:10:49Z",
       "last_count": 10
     },
     "feed:cisa-alerts": {
-      "last_success": "2026-12-26T13:14:22Z",
+      "last_success": "2026-12-26T18:10:49Z",
       "last_count": 30
     },
     "feed:cisa-news": {
-      "last_success": "2026-12-26T13:14:22Z",
+      "last_success": "2026-12-26T18:10:49Z",
       "last_count": 10
     },
     "feed:ncsc-uk": {
-      "last_success": "2026-12-26T13:14:22Z",
+      "last_success": "2026-12-26T18:10:49Z",
       "last_count": 20
     },
     "feed:cccs": {
-      "last_success": "2026-12-26T13:14:22Z",
+      "last_success": "2026-12-26T18:10:49Z",
       "last_count": 50
     },
     "feed:acsc-alerts": {
@@ -14688,163 +14728,163 @@
       "issue": 2
     },
     "feed:cert-eu": {
-      "last_success": "2026-12-26T13:14:22Z",
+      "last_success": "2026-12-26T18:10:49Z",
       "last_count": 10
     },
     "feed:ms-isac": {
-      "last_success": "2026-12-26T13:14:22Z",
+      "last_success": "2026-12-26T18:10:49Z",
       "last_count": 50
     },
     "feed:forescout": {
-      "last_success": "2026-12-26T13:14:22Z",
+      "last_success": "2026-12-26T18:10:49Z",
       "last_count": 10
     },
     "feed:kaspersky-ics": {
-      "last_success": "2026-12-26T13:14:22Z",
+      "last_success": "2026-12-26T18:10:49Z",
       "last_count": 478
     },
     "feed:waterfall": {
-      "last_success": "2026-12-26T13:14:22Z",
+      "last_success": "2026-12-26T18:10:49Z",
       "last_count": 10
     },
     "feed:talos": {
-      "last_success": "2026-12-26T13:14:22Z",
+      "last_success": "2026-12-26T18:10:49Z",
       "last_count": 15
     },
     "feed:unit42": {
-      "last_success": "2026-12-26T13:14:22Z",
+      "last_success": "2026-12-26T18:10:49Z",
       "last_count": 15
     },
     "feed:microsoft-security": {
-      "last_success": "2026-12-26T13:14:22Z",
+      "last_success": "2026-12-26T18:10:49Z",
       "last_count": 10
     },
     "feed:eset": {
-      "last_success": "2026-12-26T13:14:22Z",
+      "last_success": "2026-12-26T18:10:49Z",
       "last_count": 100
     },
     "feed:rapid7": {
-      "last_success": "2026-12-26T13:14:22Z",
+      "last_success": "2026-12-26T18:10:49Z",
       "last_count": 20
     },
     "feed:industrial-cyber": {
-      "last_success": "2026-12-26T13:14:22Z",
+      "last_success": "2026-12-26T18:10:49Z",
       "last_count": 9
     },
     "feed:securityweek-ics": {
-      "last_success": "2026-12-26T13:14:22Z",
+      "last_success": "2026-12-26T18:10:49Z",
       "last_count": 10
     },
     "feed:the-record": {
-      "last_success": "2026-12-26T13:14:22Z",
+      "last_success": "2026-12-26T18:10:49Z",
       "last_count": 5
     },
     "feed:bleepingcomputer": {
-      "last_success": "2026-12-26T13:14:22Z",
+      "last_success": "2026-12-26T18:10:49Z",
       "last_count": 15
     },
     "feed:dark-reading": {
-      "last_success": "2026-12-26T13:14:22Z",
+      "last_success": "2026-12-26T18:10:49Z",
       "last_count": 50
     },
     "feed:cybersecurity-dive": {
-      "last_success": "2026-12-26T13:14:22Z",
+      "last_success": "2026-12-26T18:10:49Z",
       "last_count": 10
     },
     "feed:utility-dive": {
-      "last_success": "2026-12-26T13:14:22Z",
+      "last_success": "2026-12-26T18:10:49Z",
       "last_count": 10
     },
     "feed:helpnetsecurity": {
-      "last_success": "2026-12-26T13:14:22Z",
+      "last_success": "2026-12-26T18:10:49Z",
       "last_count": 10
     },
     "feed:the-hacker-news": {
-      "last_success": "2026-12-26T13:14:22Z",
+      "last_success": "2026-12-26T18:10:49Z",
       "last_count": 50
     },
     "feed:security-affairs": {
-      "last_success": "2026-12-26T13:14:22Z",
+      "last_success": "2026-12-26T18:10:49Z",
       "last_count": 10
     },
     "query:ot-security": {
-      "last_success": "2026-12-26T13:14:22Z",
-      "last_count": 1
-    },
-    "query:operational-technology": {
-      "last_success": "2026-12-26T13:14:22Z",
-      "last_count": 9
-    },
-    "query:ics-scada": {
-      "last_success": "2026-12-26T13:14:22Z",
+      "last_success": "2026-12-26T18:10:49Z",
       "last_count": 2
     },
+    "query:operational-technology": {
+      "last_success": "2026-12-26T18:10:49Z",
+      "last_count": 8
+    },
+    "query:ics-scada": {
+      "last_success": "2026-12-26T18:10:49Z",
+      "last_count": 0
+    },
     "query:plc": {
-      "last_success": "2026-12-26T13:14:22Z",
+      "last_success": "2026-12-26T18:10:49Z",
       "last_count": 0
     },
     "query:cyber-physical": {
-      "last_success": "2026-12-26T13:14:22Z",
+      "last_success": "2026-12-26T18:10:49Z",
       "last_count": 0
     },
     "query:water": {
-      "last_success": "2026-12-26T13:14:22Z",
-      "last_count": 2
-    },
-    "query:energy": {
-      "last_success": "2026-12-26T13:14:22Z",
-      "last_count": 6
-    },
-    "query:oil-gas": {
-      "last_success": "2026-12-26T13:14:22Z",
-      "last_count": 3
-    },
-    "query:manufacturing": {
-      "last_success": "2026-12-26T13:14:22Z",
-      "last_count": 6
-    },
-    "query:transport": {
-      "last_success": "2026-12-26T13:14:22Z",
-      "last_count": 21
-    },
-    "query:threat-actors": {
-      "last_success": "2026-12-26T13:14:22Z",
-      "last_count": 5
-    },
-    "query:ot-malware": {
-      "last_success": "2026-12-26T13:14:22Z",
-      "last_count": 2
-    },
-    "query:ci-policy": {
-      "last_success": "2026-12-26T13:14:22Z",
-      "last_count": 10
-    },
-    "query:frameworks": {
-      "last_success": "2026-12-26T13:14:22Z",
+      "last_success": "2026-12-26T18:10:49Z",
       "last_count": 1
     },
+    "query:energy": {
+      "last_success": "2026-12-26T18:10:49Z",
+      "last_count": 5
+    },
+    "query:oil-gas": {
+      "last_success": "2026-12-26T18:10:49Z",
+      "last_count": 2
+    },
+    "query:manufacturing": {
+      "last_success": "2026-12-26T18:10:49Z",
+      "last_count": 4
+    },
+    "query:transport": {
+      "last_success": "2026-12-26T18:10:49Z",
+      "last_count": 19
+    },
+    "query:threat-actors": {
+      "last_success": "2026-12-26T18:10:49Z",
+      "last_count": 3
+    },
+    "query:ot-malware": {
+      "last_success": "2026-12-26T18:10:49Z",
+      "last_count": 1
+    },
+    "query:ci-policy": {
+      "last_success": "2026-12-26T18:10:49Z",
+      "last_count": 8
+    },
+    "query:frameworks": {
+      "last_success": "2026-12-26T18:10:49Z",
+      "last_count": 2
+    },
     "query:ot-vendors-business": {
-      "last_success": "2026-12-26T13:14:22Z",
+      "last_success": "2026-12-26T18:10:49Z",
       "last_count": 100
     },
     "query:ot-security-market": {
-      "last_success": "2026-12-26T13:14:22Z",
-      "last_count": 0
+      "last_success": "2026-12-26T18:10:49Z",
+      "last_count": 1
     },
     "query:ot-research": {
-      "last_success": "2026-12-26T13:14:22Z",
+      "last_success": "2026-12-26T18:10:49Z",
       "last_count": 0
     },
     "query:ot-vendor-sites": {
-      "last_success": "2026-12-26T13:14:22Z",
+      "last_success": "2026-12-26T18:10:49Z",
       "last_count": 0
     },
     "query:ot-product-launches": {
-      "last_success": "2026-12-26T13:14:22Z",
-      "last_count": 56
+      "last_success": "2026-12-26T18:10:49Z",
+      "last_count": 57
     },
     "query:automation-vendor-security": {
-      "last_success": "2026-12-26T13:14:22Z",
+      "last_success": "2026-12-26T18:10:49Z",
       "last_count": 0
     }
   },
