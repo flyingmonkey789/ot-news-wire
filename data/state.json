@@ -14545,34 +14545,58 @@
     "t:a193a31889ce8bbd": "2026-12-26T21:55:41Z",
     "u:1cb656ea5bc2077b": "2026-12-26T21:55:41Z",
     "u:340bd0b84a494fe8": "2026-12-26T21:55:41Z",
-    "t:0162a6475ba84174": "2026-12-26T21:55:41Z"
+    "t:0162a6475ba84174": "2026-12-26T21:55:41Z",
+    "t:08c9a418d13e68fd": "2026-12-27T01:34:47Z",
+    "u:3bf82791df2638ce": "2026-12-27T01:34:47Z",
+    "u:4d9fd839c79bdfc9": "2026-12-27T01:34:47Z",
+    "t:f51e8fb7298fbd3a": "2026-12-27T01:34:47Z",
+    "t:2b449c53fd0dee8f": "2026-12-27T01:34:47Z",
+    "u:16e025b3d45b40d0": "2026-12-27T01:34:47Z",
+    "u:d0bde1a0ea3fa471": "2026-12-27T01:34:47Z",
+    "t:5a26fb1ee3e13131": "2026-12-27T01:34:47Z",
+    "u:c159957b8c1a8106": "2026-12-27T01:34:47Z",
+    "t:c0619f3c08994ffb": "2026-12-27T01:34:47Z",
+    "t:4756992ab32f7b4f": "2026-12-27T01:34:47Z",
+    "u:bd78c0affa76d8b5": "2026-12-27T01:34:47Z",
+    "t:f0d8006d1ca3c206": "2026-12-27T01:34:47Z",
+    "u:0bf1881fdc1d1322": "2026-12-27T01:34:47Z",
+    "u:160035e060dd586d": "2026-12-27T01:34:47Z",
+    "t:7ecba4d1c8a3fb39": "2026-12-27T01:34:47Z",
+    "u:4ea89b6c0eeee2db": "2026-12-27T01:34:47Z",
+    "t:e485f9f7fbd736c9": "2026-12-27T01:34:47Z",
+    "t:971e9eb5b7602fa2": "2026-12-27T01:34:47Z",
+    "u:371c82d2c3ad8854": "2026-12-27T01:34:47Z",
+    "t:397d446d02e36fc4": "2026-12-27T01:34:47Z",
+    "u:77858f8d3fc73304": "2026-12-27T01:34:47Z",
+    "u:18541c4777b96b1a": "2026-12-27T01:34:47Z",
+    "t:0431b66f7a42da83": "2026-12-27T01:34:47Z"
   },
   "gnews_cache": {
     "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdjBEaV9Mc3F5SEk3MnB2OEpYM3FnTlNabFlfNTB6bmpzRWpoT1NTS2ZmV2F2d3N2UHpjYm1ZTHlWMWJSWEhqck9qN2hTV2IyaUlOV05rWnRUR1ZUR1UzR2I3eHFYZTQ0MWZ1eDdzeXZfdHpQX2ZXMlBFR0hYOHFyOFJIZW1RSUZMX0drYUtwQVpuRGlrY1gzYmUwS1hMTTJSWDR5dWVlY09UbTh4dkcwc1JJcnhIelFvSnc?oc=5": "https://dailybeirut.com/en/lebanon-news/cyberattack-targets-rafic-hariri-international-airport-website-hezbollah-role/"
   },
   "feeds": {
     "feed:cisa-ics": {
-      "last_success": "2026-12-26T21:55:41Z",
+      "last_success": "2026-12-27T01:34:47Z",
       "last_count": 30
     },
     "feed:cisa-advisories": {
-      "last_success": "2026-12-26T21:55:41Z",
+      "last_success": "2026-12-27T01:34:47Z",
       "last_count": 10
     },
     "feed:cisa-alerts": {
-      "last_success": "2026-12-26T21:55:41Z",
+      "last_success": "2026-12-27T01:34:47Z",
       "last_count": 30
     },
     "feed:cisa-news": {
-      "last_success": "2026-12-26T21:55:41Z",
+      "last_success": "2026-12-27T01:34:47Z",
       "last_count": 10
     },
     "feed:ncsc-uk": {
-      "last_success": "2026-12-26T21:55:41Z",
+      "last_success": "2026-12-27T01:34:47Z",
       "last_count": 20
     },
     "feed:cccs": {
-      "last_success": "2026-12-26T21:55:41Z",
+      "last_success": "2026-12-27T01:34:47Z",
       "last_count": 50
     },
     "feed:acsc-alerts": {
@@ -14586,165 +14610,163 @@
       "issue": 2
     },
     "feed:cert-eu": {
-      "last_success": "2026-12-26T21:55:41Z",
+      "last_success": "2026-12-27T01:34:47Z",
       "last_count": 10
     },
     "feed:ms-isac": {
-      "last_success": "2026-12-26T21:55:41Z",
+      "last_success": "2026-12-27T01:34:47Z",
       "last_count": 50
     },
     "feed:forescout": {
-      "last_success": "2026-12-26T21:55:41Z",
+      "last_success": "2026-12-27T01:34:47Z",
       "last_count": 10
     },
     "feed:kaspersky-ics": {
-      "last_success": "2026-12-26T18:10:49Z",
-      "last_count": 478,
-      "last_error": "ConnectTimeout: HTTPSConnectionPool(host='ics-cert.kaspersky.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='ics-cert.kaspersky.com', port=443) at 0x7fb63c17b020>, 'Connection to ics-cert.kaspersky.com timed out. (connect timeout=25)'))",
-      "failing_since": "2026-12-26T21:55:41Z"
+      "last_success": "2026-12-27T01:34:47Z",
+      "last_count": 478
     },
     "feed:waterfall": {
-      "last_success": "2026-12-26T21:55:41Z",
+      "last_success": "2026-12-27T01:34:47Z",
       "last_count": 10
     },
     "feed:talos": {
-      "last_success": "2026-12-26T21:55:41Z",
+      "last_success": "2026-12-27T01:34:47Z",
       "last_count": 15
     },
     "feed:unit42": {
-      "last_success": "2026-12-26T21:55:41Z",
+      "last_success": "2026-12-27T01:34:47Z",
       "last_count": 15
     },
     "feed:microsoft-security": {
-      "last_success": "2026-12-26T21:55:41Z",
+      "last_success": "2026-12-27T01:34:47Z",
       "last_count": 10
     },
     "feed:eset": {
-      "last_success": "2026-12-26T21:55:41Z",
+      "last_success": "2026-12-27T01:34:47Z",
       "last_count": 100
     },
     "feed:rapid7": {
-      "last_success": "2026-12-26T21:55:41Z",
+      "last_success": "2026-12-27T01:34:47Z",
       "last_count": 20
     },
     "feed:industrial-cyber": {
-      "last_success": "2026-12-26T21:55:41Z",
+      "last_success": "2026-12-27T01:34:47Z",
       "last_count": 9
     },
     "feed:securityweek-ics": {
-      "last_success": "2026-12-26T21:55:41Z",
+      "last_success": "2026-12-27T01:34:47Z",
       "last_count": 10
     },
     "feed:the-record": {
-      "last_success": "2026-12-26T21:55:41Z",
+      "last_success": "2026-12-27T01:34:47Z",
       "last_count": 5
     },
     "feed:bleepingcomputer": {
-      "last_success": "2026-12-26T21:55:41Z",
+      "last_success": "2026-12-27T01:34:47Z",
       "last_count": 15
     },
     "feed:dark-reading": {
-      "last_success": "2026-12-26T21:55:41Z",
+      "last_success": "2026-12-27T01:34:47Z",
       "last_count": 50
     },
     "feed:cybersecurity-dive": {
-      "last_success": "2026-12-26T21:55:41Z",
+      "last_success": "2026-12-27T01:34:47Z",
       "last_count": 10
     },
     "feed:utility-dive": {
-      "last_success": "2026-12-26T21:55:41Z",
+      "last_success": "2026-12-27T01:34:47Z",
       "last_count": 10
     },
     "feed:helpnetsecurity": {
-      "last_success": "2026-12-26T21:55:41Z",
+      "last_success": "2026-12-27T01:34:47Z",
       "last_count": 10
     },
     "feed:the-hacker-news": {
-      "last_success": "2026-12-26T21:55:41Z",
+      "last_success": "2026-12-27T01:34:47Z",
       "last_count": 50
     },
     "feed:security-affairs": {
-      "last_success": "2026-12-26T21:55:41Z",
+      "last_success": "2026-12-27T01:34:47Z",
       "last_count": 10
     },
     "query:ot-security": {
-      "last_success": "2026-12-26T21:55:41Z",
+      "last_success": "2026-12-27T01:34:47Z",
       "last_count": 2
     },
     "query:operational-technology": {
-      "last_success": "2026-12-26T21:55:41Z",
-      "last_count": 8
+      "last_success": "2026-12-27T01:34:47Z",
+      "last_count": 7
     },
     "query:ics-scada": {
-      "last_success": "2026-12-26T21:55:41Z",
+      "last_success": "2026-12-27T01:34:47Z",
       "last_count": 0
     },
     "query:plc": {
-      "last_success": "2026-12-26T21:55:41Z",
+      "last_success": "2026-12-27T01:34:47Z",
       "last_count": 0
     },
     "query:cyber-physical": {
-      "last_success": "2026-12-26T21:55:41Z",
+      "last_success": "2026-12-27T01:34:47Z",
       "last_count": 0
     },
     "query:water": {
-      "last_success": "2026-12-26T21:55:41Z",
-      "last_count": 1
+      "last_success": "2026-12-27T01:34:47Z",
+      "last_count": 2
     },
     "query:energy": {
-      "last_success": "2026-12-26T21:55:41Z",
+      "last_success": "2026-12-27T01:34:47Z",
       "last_count": 4
     },
     "query:oil-gas": {
-      "last_success": "2026-12-26T21:55:41Z",
+      "last_success": "2026-12-27T01:34:47Z",
       "last_count": 2
     },
     "query:manufacturing": {
-      "last_success": "2026-12-26T21:55:41Z",
-      "last_count": 5
+      "last_success": "2026-12-27T01:34:47Z",
+      "last_count": 3
     },
     "query:transport": {
-      "last_success": "2026-12-26T21:55:41Z",
-      "last_count": 19
+      "last_success": "2026-12-27T01:34:47Z",
+      "last_count": 22
     },
     "query:threat-actors": {
-      "last_success": "2026-12-26T21:55:41Z",
-      "last_count": 2
+      "last_success": "2026-12-27T01:34:47Z",
+      "last_count": 3
     },
     "query:ot-malware": {
-      "last_success": "2026-12-26T21:55:41Z",
+      "last_success": "2026-12-27T01:34:47Z",
       "last_count": 1
     },
     "query:ci-policy": {
-      "last_success": "2026-12-26T21:55:41Z",
+      "last_success": "2026-12-27T01:34:47Z",
       "last_count": 7
     },
     "query:frameworks": {
-      "last_success": "2026-12-26T21:55:41Z",
+      "last_success": "2026-12-27T01:34:47Z",
       "last_count": 1
     },
     "query:ot-vendors-business": {
-      "last_success": "2026-12-26T21:55:41Z",
+      "last_success": "2026-12-27T01:34:47Z",
       "last_count": 100
     },
     "query:ot-security-market": {
-      "last_success": "2026-12-26T21:55:41Z",
+      "last_success": "2026-12-27T01:34:47Z",
       "last_count": 1
     },
     "query:ot-research": {
-      "last_success": "2026-12-26T21:55:41Z",
+      "last_success": "2026-12-27T01:34:47Z",
       "last_count": 0
     },
     "query:ot-vendor-sites": {
-      "last_success": "2026-12-26T21:55:41Z",
+      "last_success": "2026-12-27T01:34:47Z",
       "last_count": 0
     },
     "query:ot-product-launches": {
-      "last_success": "2026-12-26T21:55:41Z",
-      "last_count": 56
+      "last_success": "2026-12-27T01:34:47Z",
+      "last_count": 54
     },
     "query:automation-vendor-security": {
-      "last_success": "2026-12-26T21:55:41Z",
+      "last_success": "2026-12-27T01:34:47Z",
       "last_count": 0
     }
   },
