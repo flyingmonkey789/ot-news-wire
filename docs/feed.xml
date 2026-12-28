@@ -6,7 +6,31 @@
     <description>The OT security news aggregator</description>
     <language>en-us</language>
     <atom:link href="https://otnewswire.com/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sat, 26 Dec 2026 06:49:52 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 02:32:33 +0000</lastBuildDate>
+    <item>
+      <title>Energy Department moves to block foreign power grid gear over sabotage fears</title>
+      <link>https://bushwickdaily.com/news/energy-department-moves-to-block-foreign-power-grid-gear-over-sabotage-fears/</link>
+      <guid isPermaLink="true">https://bushwickdaily.com/news/energy-department-moves-to-block-foreign-power-grid-gear-over-sabotage-fears/</guid>
+      <pubDate>Mon, 28 Dec 2026 02:32:33 +0000</pubDate>
+      <category>Policy</category>
+      <description>The U.S. Energy Department is moving to block foreign-made power grid equipment over concerns it could be used for sabotage, a measure with direct implications for utility procurement and supply chains. (Source: Bushwick Daily)</description>
+    </item>
+    <item>
+      <title>Cyber threats to industrial control systems rise, led by East Asia</title>
+      <link>https://biz.chosun.com/en/en-it/2026/12/28/XYWWUOVBIBF6BNYFF2XJCP2TRE/</link>
+      <guid isPermaLink="true">https://biz.chosun.com/en/en-it/2026/12/28/XYWWUOVBIBF6BNYFF2XJCP2TRE/</guid>
+      <pubDate>Mon, 28 Dec 2026 01:05:00 +0000</pubDate>
+      <category>Research</category>
+      <description>A report finds cyber threats to industrial control systems are rising, with East Asia the most affected region, which is relevant for regional OT defenders. (Source: Chosunbiz)</description>
+    </item>
+    <item>
+      <title>Proclamation on Cybersecurity of Critical Infrastructure Ratified</title>
+      <link>https://ebc.et/english/Home/NewsDetails?NewsId=5386</link>
+      <guid isPermaLink="true">https://ebc.et/english/Home/NewsDetails?NewsId=5386</guid>
+      <pubDate>Sun, 27 Dec 2026 09:16:46 +0000</pubDate>
+      <category>Policy</category>
+      <description>Ethiopia has ratified a proclamation on cybersecurity of critical infrastructure, setting new legal obligations for operators of national critical infrastructure. (Source: Ethiopian Broadcasting Corporation)</description>
+    </item>
     <item>
       <title>Rafic Hariri Airport Hacked: Hezbollah Logo Appears</title>
       <link>https://dailybeirut.com/en/lebanon-news/cyberattack-targets-rafic-hariri-international-airport-website-hezbollah-role/</link>
