@@ -6,7 +6,15 @@
     <description>The OT security news aggregator</description>
     <language>en-us</language>
     <atom:link href="https://otnewswire.com/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 28 Dec 2026 02:32:33 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 11:35:30 +0000</lastBuildDate>
+    <item>
+      <title>LockBit 3.0 Ransomware Attack Disrupts BESCOM’s Rooftop Solar Platform, Exposing Cybersecurity Risks in Digital Utility Services</title>
+      <link>https://www.cxodigitalpulse.com/lockbit-3-0-ransomware-attack-disrupts-bescoms-rooftop-solar-platform-exposing-cybersecurity-risks-in-digital-utility-services/</link>
+      <guid isPermaLink="true">https://www.cxodigitalpulse.com/lockbit-3-0-ransomware-attack-disrupts-bescoms-rooftop-solar-platform-exposing-cybersecurity-risks-in-digital-utility-services/</guid>
+      <pubDate>Mon, 28 Dec 2026 11:35:30 +0000</pubDate>
+      <category>Incidents</category>
+      <description>LockBit 3.0 ransomware reportedly disrupted BESCOM's rooftop solar platform, an Indian electricity utility's digital service, highlighting exposure of utility customer-facing systems. (Source: CXO Digitalpulse)</description>
+    </item>
     <item>
       <title>Energy Department moves to block foreign power grid gear over sabotage fears</title>
       <link>https://bushwickdaily.com/news/energy-department-moves-to-block-foreign-power-grid-gear-over-sabotage-fears/</link>

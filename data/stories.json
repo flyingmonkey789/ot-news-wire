@@ -1,5 +1,22 @@
 [
   {
+    "id": "S246",
+    "url": "https://www.cxodigitalpulse.com/lockbit-3-0-ransomware-attack-disrupts-bescoms-rooftop-solar-platform-exposing-cybersecurity-risks-in-digital-utility-services/",
+    "published": "2026-12-28T11:35:30Z",
+    "category": "Incidents",
+    "source": "CXO Digitalpulse",
+    "sector": "Electric",
+    "title": "LockBit 3.0 Ransomware Attack Disrupts BESCOM’s Rooftop Solar Platform, Exposing Cybersecurity Risks in Digital Utility Services",
+    "summary": "LockBit 3.0 ransomware reportedly disrupted BESCOM's rooftop solar platform, an Indian electricity utility's digital service, highlighting exposure of utility customer-facing systems.",
+    "score": 6,
+    "source_type": "media",
+    "is_primary": false,
+    "vendor_key": null,
+    "origin": "query:operational-technology",
+    "added_at": "2026-12-28T20:04:33Z",
+    "image": "https://www.cxodigitalpulse.com/wp-content/uploads/2026/12/bescom_905x471.webp"
+  },
+  {
     "id": "S243",
     "url": "https://bushwickdaily.com/news/energy-department-moves-to-block-foreign-power-grid-gear-over-sabotage-fears/",
     "published": "2026-12-28T02:32:33Z",
