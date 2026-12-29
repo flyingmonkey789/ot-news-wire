@@ -1,5 +1,15 @@
 [
   {
+    "url": "https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack/",
+    "published": "2026-12-29T08:22:46Z",
+    "category": "Incidents",
+    "source": "SecurityWeek",
+    "sector": "Manufacturing",
+    "title": "Industrial Automation Giant Phoenix Contact Hit by Cyberattack",
+    "summary": "Industrial automation vendor Phoenix Contact has taken IT systems offline after hackers stole data, apparently in preparation for ransomware.",
+    "image": "https://www.securityweek.com/wp-content/uploads/2023/01/Cybersecurity_News-SecurityWeek.jpg"
+  },
+  {
     "url": "https://www.cxodigitalpulse.com/lockbit-3-0-ransomware-attack-disrupts-bescoms-rooftop-solar-platform-exposing-cybersecurity-risks-in-digital-utility-services/",
     "published": "2026-12-28T11:35:30Z",
     "category": "Incidents",
