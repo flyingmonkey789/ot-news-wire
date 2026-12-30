@@ -6,7 +6,15 @@
     <description>The OT security news aggregator</description>
     <language>en-us</language>
     <atom:link href="https://otnewswire.com/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 29 Dec 2026 08:22:46 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 04:00:04 +0000</lastBuildDate>
+    <item>
+      <title>IEI Integration : Receives IEC 62443-4-1 Certification from DEKRA</title>
+      <link>https://www.marketscreener.com/quote/stock/IEI-INTEGRATION-CORP-6495499/news/IEI-Integration-Receives-IEC-62443-4-1-Certification-from-DEKRA-55025573/?utm_medium=RSS&amp;utm_source=googlenews&amp;utm_content=20261229</link>
+      <guid isPermaLink="true">https://www.marketscreener.com/quote/stock/IEI-INTEGRATION-CORP-6495499/news/IEI-Integration-Receives-IEC-62443-4-1-Certification-from-DEKRA-55025573/?utm_medium=RSS&amp;utm_source=googlenews&amp;utm_content=20261229</guid>
+      <pubDate>Wed, 30 Dec 2026 04:00:04 +0000</pubDate>
+      <category>Technology</category>
+      <description>IEI Integration received IEC 62443-4-1 secure development lifecycle certification from DEKRA, a credential relevant to buyers assessing industrial product security. (Source: www.marketscreener.com)</description>
+    </item>
     <item>
       <title>Industrial Automation Giant Phoenix Contact Hit by Cyberattack</title>
       <link>https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack/</link>

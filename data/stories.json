@@ -1,5 +1,22 @@
 [
   {
+    "id": "S248",
+    "url": "https://www.marketscreener.com/quote/stock/IEI-INTEGRATION-CORP-6495499/news/IEI-Integration-Receives-IEC-62443-4-1-Certification-from-DEKRA-55025573/?utm_medium=RSS&utm_source=googlenews&utm_content=20261229",
+    "published": "2026-12-30T04:00:04Z",
+    "category": "Technology",
+    "source": "www.marketscreener.com",
+    "sector": "Manufacturing",
+    "title": "IEI Integration : Receives IEC 62443-4-1 Certification from DEKRA",
+    "summary": "IEI Integration received IEC 62443-4-1 secure development lifecycle certification from DEKRA, a credential relevant to buyers assessing industrial product security.",
+    "score": 6,
+    "source_type": "media",
+    "is_primary": true,
+    "vendor_key": "iei integration",
+    "origin": "query:frameworks",
+    "added_at": "2026-12-30T07:57:58Z",
+    "image": ""
+  },
+  {
     "id": "S247",
     "url": "https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack/",
     "published": "2026-12-29T08:22:46Z",
