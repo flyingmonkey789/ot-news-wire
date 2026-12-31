@@ -6,7 +6,15 @@
     <description>The OT security news aggregator</description>
     <language>en-us</language>
     <atom:link href="https://otnewswire.com/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 30 Dec 2026 09:10:58 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 08:35:00 +0000</lastBuildDate>
+    <item>
+      <title>ASE's Kaohsiung Plant Sets Semiconductor Industry First with Direct IEC 62443-2-4 ML3 Process Certification</title>
+      <link>https://finance.biggo.com/news/a73d1ac2-6b06-4be9-8196-e2e980a88b62</link>
+      <guid isPermaLink="true">https://finance.biggo.com/news/a73d1ac2-6b06-4be9-8196-e2e980a88b62</guid>
+      <pubDate>Thu, 31 Dec 2026 08:35:00 +0000</pubDate>
+      <category>Technology</category>
+      <description>ASE's Kaohsiung semiconductor plant received direct IEC 62443-2-4 ML3 process certification, a notable security certification for an industrial manufacturing process. (Source: BigGo Finance)</description>
+    </item>
     <item>
       <title>NIST Releases New Guide to Help Manufacturers Restore Operations After Cyberattacks</title>
       <link>https://www.hstoday.us/subject-matter-areas/cybersecurity/nist-releases-new-guide-to-help-manufacturers-restore-operations-after-cyberattacks/</link>
