@@ -1,5 +1,22 @@
 [
   {
+    "id": "S251",
+    "url": "https://www.cybersecuritydive.com/news/encryption-ai-vulnerable-algorithms-government-warning/886812/",
+    "published": "2026-12-31T13:27:00Z",
+    "category": "Policy",
+    "source": "Cybersecurity Dive",
+    "sector": "Cross-sector",
+    "title": "US authorities urge abandonment of older encryption algorithms that AI can crack",
+    "summary": "US authorities urge critical infrastructure operators to retire older encryption algorithms that AI-driven cryptanalysis could break, even though they are rarely used today.",
+    "score": 6,
+    "source_type": "media",
+    "is_primary": false,
+    "vendor_key": null,
+    "origin": "feed:cybersecurity-dive",
+    "added_at": "2026-12-31T14:55:38Z",
+    "image": ""
+  },
+  {
     "id": "S250",
     "url": "https://finance.biggo.com/news/a73d1ac2-6b06-4be9-8196-e2e980a88b62",
     "published": "2026-12-31T08:35:00Z",
