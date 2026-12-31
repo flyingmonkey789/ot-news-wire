@@ -160,3 +160,13 @@ story published that day and adds it to the Notion database **OT Social Posts �
 - Backfill: Actions → Social posts → Run workflow → days = 7.
 - Needs repo secret `NOTION_TOKEN` (a Notion internal integration with access to the
   OT Social Posts page).
+
+## Weekly recap
+
+`pipeline/recap.py` builds a static recap page for each Friday–Thursday week at
+`docs/recap/<friday>/`, and `docs/recap/` always shows the newest one. Each page has the
+week's top three stories (highest editor score), every other story grouped by category,
+each category's share of the week, and links to past recaps. The **Weekly recap** workflow
+runs it every Friday morning; run `python -m pipeline.recap --backfill` locally to build
+any missing weeks still in `data/stories.json`. Pages are kept once written, since
+`stories.json` only holds recent stories.

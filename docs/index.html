@@ -655,6 +655,11 @@
 
   /* keep the How it works intro clear of the close button */
   #howModal .modal-sub { max-width: 540px; }
+
+  /* Recap: third, yellow nav button */
+  .fp-btns a.mini-btn { display: inline-flex; align-items: center; text-decoration: none; color: var(--black); }
+  .recap-btn { background: var(--yellow) !important; border-color: var(--black) !important; color: var(--black) !important; }
+  .recap-btn:hover { box-shadow: 3px 3px 0 var(--black); transform: translate(-1px, -1px); }
 </style>
 </head>
 <body>
@@ -667,6 +672,7 @@
     <div class="fp-btns">
       <button type="button" class="mini-btn how-btn" id="openHow" aria-haspopup="dialog">How it works</button>
       <button type="button" class="mini-btn how-btn" id="openFollow" aria-haspopup="dialog">Take it with you</button>
+      <a class="mini-btn how-btn recap-btn" href="/recap/">Recap</a>
     </div>
   </header>
   <div class="fp-rule" role="presentation"></div>
