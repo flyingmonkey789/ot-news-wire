@@ -69,3 +69,4 @@
 {"ts": "2026-12-31T02:47:19Z", "fetched": 1362, "new": 37, "prefiltered_out": 33, "reviewed": 4, "published": 0, "regrouped": 0, "failing_feeds": 2, "api_calls": 1, "input_tokens": 3438, "output_tokens": 257, "feed_size": 247}
 {"ts": "2026-12-31T11:04:54Z", "fetched": 1351, "new": 60, "prefiltered_out": 56, "reviewed": 4, "published": 1, "regrouped": 0, "failing_feeds": 2, "api_calls": 1, "input_tokens": 3353, "output_tokens": 338, "feed_size": 248}
 {"ts": "2026-12-31T14:55:38Z", "fetched": 1348, "new": 45, "prefiltered_out": 43, "reviewed": 2, "published": 1, "regrouped": 0, "failing_feeds": 2, "api_calls": 1, "input_tokens": 3278, "output_tokens": 207, "feed_size": 249}
+{"ts": "2026-12-31T18:50:04Z", "fetched": 1351, "new": 47, "prefiltered_out": 41, "reviewed": 6, "published": 0, "regrouped": 0, "failing_feeds": 2, "api_calls": 1, "input_tokens": 3638, "output_tokens": 379, "feed_size": 249}
