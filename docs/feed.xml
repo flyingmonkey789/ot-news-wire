@@ -6,7 +6,15 @@
     <description>The OT security news aggregator</description>
     <language>en-us</language>
     <atom:link href="https://otnewswire.com/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 31 Dec 2026 13:27:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 11:34:47 +0000</lastBuildDate>
+    <item>
+      <title>Cyberattacks Disrupt Services of European Banks</title>
+      <link>https://securityaffairs.com/206979/cyber-crime/cyberattacks-disrupt-services-of-european-banks.html</link>
+      <guid isPermaLink="true">https://securityaffairs.com/206979/cyber-crime/cyberattacks-disrupt-services-of-european-banks.html</guid>
+      <pubDate>Fri, 01 Jan 2027 11:34:47 +0000</pubDate>
+      <category>Incidents</category>
+      <description>Tens of European banks have restricted online services over two weeks after AI-powered cyberattacks, with some confirming breaches across six countries; banking rather than industrial operations are affected. (Source: Security Affairs)</description>
+    </item>
     <item>
       <title>US authorities urge abandonment of older encryption algorithms that AI can crack</title>
       <link>https://www.cybersecuritydive.com/news/encryption-ai-vulnerable-algorithms-government-warning/886812/</link>
