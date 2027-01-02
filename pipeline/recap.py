@@ -269,7 +269,7 @@ def build_page(start: date, stories: list[dict], all_starts: list[date], tz: Zon
 <div class="fp">
   <header class="fp-top">
     <div class="fp-id">
-      <p class="fp-name"><a href="/"><mark class="hilite">OT</mark> News Wire</a></p>
+      <p class="fp-name"><a href="/"><mark class="hilite">OT/ICS</mark> Security News</a></p>
       <p class="byline">Maintained by <a href="https://www.linkedin.com/in/kschewitz/" target="_blank" rel="noopener">Kamden Schewitz</a></p>
     </div>
     <div class="fp-btns">
