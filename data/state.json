@@ -14429,32 +14429,66 @@
     "t:eda08b8bd7a61225": "2027-01-02T02:02:04Z",
     "u:9dfefb0acf597e7a": "2027-01-02T02:02:04Z",
     "u:ec42518e8b0c8b65": "2027-01-02T02:02:04Z",
-    "t:4466b3df2b99faea": "2027-01-02T02:02:04Z"
+    "t:4466b3df2b99faea": "2027-01-02T02:02:04Z",
+    "u:6f107b622ae4a9c3": "2027-01-02T06:31:25Z",
+    "t:59bf25ffd453b4c4": "2027-01-02T06:31:25Z",
+    "u:bd3a2e7978726ebf": "2027-01-02T06:31:25Z",
+    "t:05a1df29a45a59dd": "2027-01-02T06:31:25Z",
+    "t:e3e01451ab603f93": "2027-01-02T06:31:25Z",
+    "u:c13a1c38fda53199": "2027-01-02T06:31:25Z",
+    "t:54a501e55d5cf1e5": "2027-01-02T06:31:25Z",
+    "u:ac2b22be2fa693d6": "2027-01-02T06:31:25Z",
+    "t:2f08a4fccd7cbfa2": "2027-01-02T06:31:25Z",
+    "u:60f083f842360eaf": "2027-01-02T06:31:25Z",
+    "u:922bd642050b4087": "2027-01-02T06:31:25Z",
+    "t:5899f2abc093a271": "2027-01-02T06:31:25Z",
+    "t:b31ace972f0b82bd": "2027-01-02T06:31:25Z",
+    "u:7620b2af19aa77fb": "2027-01-02T06:31:25Z",
+    "u:57681a436d382d94": "2027-01-02T06:31:25Z",
+    "t:1d251fa68adaf83b": "2027-01-02T06:31:25Z",
+    "u:ad470ce58fa99191": "2027-01-02T06:31:25Z",
+    "t:b0e50ba19085a185": "2027-01-02T06:31:25Z",
+    "u:ca25d23f5b16017b": "2027-01-02T06:31:25Z",
+    "t:7b7a471ee15db54b": "2027-01-02T06:31:25Z",
+    "u:d28b8452213e1ef4": "2027-01-02T06:31:25Z",
+    "t:4b3e6cfb327b6841": "2027-01-02T06:31:25Z",
+    "t:53a717523b726750": "2027-01-02T06:31:25Z",
+    "u:7c1991ec170605c7": "2027-01-02T06:31:25Z",
+    "t:b69ce5f1ae885295": "2027-01-02T06:31:25Z",
+    "u:4981869a07b067f8": "2027-01-02T06:31:25Z",
+    "t:35836f158552e342": "2027-01-02T06:31:25Z",
+    "u:280822e999f20479": "2027-01-02T06:31:25Z",
+    "t:9d9313fc34568c43": "2027-01-02T06:31:25Z",
+    "u:1b263171750c8c5d": "2027-01-02T06:31:25Z",
+    "t:5ef40c45fea2fbe9": "2027-01-02T06:31:25Z",
+    "u:082aa1c10a98d9d4": "2027-01-02T06:31:25Z",
+    "t:fb4f3ac0eb0d46ac": "2027-01-02T06:31:25Z",
+    "u:6dc2bd380944685e": "2027-01-02T06:31:25Z"
   },
   "gnews_cache": {},
   "feeds": {
     "feed:cisa-ics": {
-      "last_success": "2027-01-02T02:02:04Z",
+      "last_success": "2027-01-02T06:31:25Z",
       "last_count": 30
     },
     "feed:cisa-advisories": {
-      "last_success": "2027-01-02T02:02:04Z",
+      "last_success": "2027-01-02T06:31:25Z",
       "last_count": 10
     },
     "feed:cisa-alerts": {
-      "last_success": "2027-01-02T02:02:04Z",
+      "last_success": "2027-01-02T06:31:25Z",
       "last_count": 30
     },
     "feed:cisa-news": {
-      "last_success": "2027-01-02T02:02:04Z",
+      "last_success": "2027-01-02T06:31:25Z",
       "last_count": 10
     },
     "feed:ncsc-uk": {
-      "last_success": "2027-01-02T02:02:04Z",
+      "last_success": "2027-01-02T06:31:25Z",
       "last_count": 20
     },
     "feed:cccs": {
-      "last_success": "2027-01-02T02:02:04Z",
+      "last_success": "2027-01-02T06:31:25Z",
       "last_count": 50
     },
     "feed:acsc-alerts": {
@@ -14468,165 +14502,163 @@
       "issue": 2
     },
     "feed:cert-eu": {
-      "last_success": "2027-01-02T02:02:04Z",
+      "last_success": "2027-01-02T06:31:25Z",
       "last_count": 10
     },
     "feed:ms-isac": {
-      "last_success": "2027-01-02T02:02:04Z",
+      "last_success": "2027-01-02T06:31:25Z",
       "last_count": 50
     },
     "feed:forescout": {
-      "last_success": "2027-01-02T02:02:04Z",
+      "last_success": "2027-01-02T06:31:25Z",
       "last_count": 10
     },
     "feed:kaspersky-ics": {
-      "last_success": "2027-01-01T23:45:11Z",
-      "last_count": 479,
-      "last_error": "ConnectTimeout: HTTPSConnectionPool(host='ics-cert.kaspersky.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='ics-cert.kaspersky.com', port=443) at 0x7f52a0b51e20>, 'Connection to ics-cert.kaspersky.com timed out. (connect timeout=25)'))",
-      "failing_since": "2027-01-02T02:02:04Z"
+      "last_success": "2027-01-02T06:31:25Z",
+      "last_count": 479
     },
     "feed:waterfall": {
-      "last_success": "2027-01-02T02:02:04Z",
+      "last_success": "2027-01-02T06:31:25Z",
       "last_count": 10
     },
     "feed:talos": {
-      "last_success": "2027-01-02T02:02:04Z",
+      "last_success": "2027-01-02T06:31:25Z",
       "last_count": 15
     },
     "feed:unit42": {
-      "last_success": "2027-01-02T02:02:04Z",
+      "last_success": "2027-01-02T06:31:25Z",
       "last_count": 15
     },
     "feed:microsoft-security": {
-      "last_success": "2027-01-02T02:02:04Z",
+      "last_success": "2027-01-02T06:31:25Z",
       "last_count": 10
     },
     "feed:eset": {
-      "last_success": "2027-01-02T02:02:04Z",
+      "last_success": "2027-01-02T06:31:25Z",
       "last_count": 100
     },
     "feed:rapid7": {
-      "last_success": "2027-01-02T02:02:04Z",
+      "last_success": "2027-01-02T06:31:25Z",
       "last_count": 20
     },
     "feed:industrial-cyber": {
-      "last_success": "2027-01-02T02:02:04Z",
+      "last_success": "2027-01-02T06:31:25Z",
       "last_count": 9
     },
     "feed:securityweek-ics": {
-      "last_success": "2027-01-02T02:02:04Z",
+      "last_success": "2027-01-02T06:31:25Z",
       "last_count": 10
     },
     "feed:the-record": {
-      "last_success": "2027-01-02T02:02:04Z",
+      "last_success": "2027-01-02T06:31:25Z",
       "last_count": 5
     },
     "feed:bleepingcomputer": {
-      "last_success": "2027-01-02T02:02:04Z",
+      "last_success": "2027-01-02T06:31:25Z",
       "last_count": 15
     },
     "feed:dark-reading": {
-      "last_success": "2027-01-02T02:02:04Z",
+      "last_success": "2027-01-02T06:31:25Z",
       "last_count": 50
     },
     "feed:cybersecurity-dive": {
-      "last_success": "2027-01-02T02:02:04Z",
+      "last_success": "2027-01-02T06:31:25Z",
       "last_count": 10
     },
     "feed:utility-dive": {
-      "last_success": "2027-01-02T02:02:04Z",
+      "last_success": "2027-01-02T06:31:25Z",
       "last_count": 10
     },
     "feed:helpnetsecurity": {
-      "last_success": "2027-01-02T02:02:04Z",
+      "last_success": "2027-01-02T06:31:25Z",
       "last_count": 10
     },
     "feed:the-hacker-news": {
-      "last_success": "2027-01-02T02:02:04Z",
+      "last_success": "2027-01-02T06:31:25Z",
       "last_count": 50
     },
     "feed:security-affairs": {
-      "last_success": "2027-01-02T02:02:04Z",
+      "last_success": "2027-01-02T06:31:25Z",
       "last_count": 10
     },
     "query:ot-security": {
-      "last_success": "2027-01-02T02:02:04Z",
-      "last_count": 4
+      "last_success": "2027-01-02T06:31:25Z",
+      "last_count": 3
     },
     "query:operational-technology": {
-      "last_success": "2027-01-02T02:02:04Z",
+      "last_success": "2027-01-02T06:31:25Z",
       "last_count": 5
     },
     "query:ics-scada": {
-      "last_success": "2027-01-02T02:02:04Z",
+      "last_success": "2027-01-02T06:31:25Z",
       "last_count": 0
     },
     "query:plc": {
-      "last_success": "2027-01-02T02:02:04Z",
+      "last_success": "2027-01-02T06:31:25Z",
       "last_count": 0
     },
     "query:cyber-physical": {
-      "last_success": "2027-01-02T02:02:04Z",
-      "last_count": 1
+      "last_success": "2027-01-02T06:31:25Z",
+      "last_count": 3
     },
     "query:water": {
-      "last_success": "2027-01-02T02:02:04Z",
+      "last_success": "2027-01-02T06:31:25Z",
       "last_count": 0
     },
     "query:energy": {
-      "last_success": "2027-01-02T02:02:04Z",
-      "last_count": 3
+      "last_success": "2027-01-02T06:31:25Z",
+      "last_count": 2
     },
     "query:oil-gas": {
-      "last_success": "2027-01-02T02:02:04Z",
-      "last_count": 11
+      "last_success": "2027-01-02T06:31:25Z",
+      "last_count": 9
     },
     "query:manufacturing": {
-      "last_success": "2027-01-02T02:02:04Z",
-      "last_count": 5
+      "last_success": "2027-01-02T06:31:25Z",
+      "last_count": 3
     },
     "query:transport": {
-      "last_success": "2027-01-02T02:02:04Z",
-      "last_count": 26
+      "last_success": "2027-01-02T06:31:25Z",
+      "last_count": 32
     },
     "query:threat-actors": {
-      "last_success": "2027-01-02T02:02:04Z",
+      "last_success": "2027-01-02T06:31:25Z",
       "last_count": 5
     },
     "query:ot-malware": {
-      "last_success": "2027-01-02T02:02:04Z",
+      "last_success": "2027-01-02T06:31:25Z",
       "last_count": 1
     },
     "query:ci-policy": {
-      "last_success": "2027-01-02T02:02:04Z",
-      "last_count": 18
+      "last_success": "2027-01-02T06:31:25Z",
+      "last_count": 15
     },
     "query:frameworks": {
-      "last_success": "2027-01-02T02:02:04Z",
+      "last_success": "2027-01-02T06:31:25Z",
       "last_count": 1
     },
     "query:ot-vendors-business": {
-      "last_success": "2027-01-02T02:02:04Z",
+      "last_success": "2027-01-02T06:31:25Z",
       "last_count": 100
     },
     "query:ot-security-market": {
-      "last_success": "2027-01-02T02:02:04Z",
+      "last_success": "2027-01-02T06:31:25Z",
       "last_count": 0
     },
     "query:ot-research": {
-      "last_success": "2027-01-02T02:02:04Z",
+      "last_success": "2027-01-02T06:31:25Z",
       "last_count": 0
     },
     "query:ot-vendor-sites": {
-      "last_success": "2027-01-02T02:02:04Z",
+      "last_success": "2027-01-02T06:31:25Z",
       "last_count": 0
     },
     "query:ot-product-launches": {
-      "last_success": "2027-01-02T02:02:04Z",
+      "last_success": "2027-01-02T06:31:25Z",
       "last_count": 53
     },
     "query:automation-vendor-security": {
-      "last_success": "2027-01-02T02:02:04Z",
+      "last_success": "2027-01-02T06:31:25Z",
       "last_count": 2
     }
   },
